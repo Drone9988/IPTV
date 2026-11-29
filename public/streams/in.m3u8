@@ -2,6 +2,9 @@
 #PLAYLIST:Free IPTV - IN
 #EXT-X-VERSION:3
 
+#EXTINF:-1 tvg-id="[ABP Majha](https://marathi.abplive.com)" tvg-name="ABP Majha" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/ABP_Majha_logo.svg/500px-ABP_Majha_logo.svg.png" group-title="General" tvg-country="IN" tvg-quality="720p HD",ABP Majha [720p HD]
+#EXTGRP:General
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/majha-livetv/master.m3u8
 #EXTINF:-1 tvg-id="[ABP News](https://abplive.com)" tvg-name="ABP News" tvg-logo="https://i.imgur.com/DKHUFVQ.png" group-title="General" tvg-country="IN" tvg-quality="720p HD",ABP News [720p HD]
 #EXTGRP:General
 https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8
