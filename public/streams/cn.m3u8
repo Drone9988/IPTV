@@ -4,10 +4,19 @@
 
 #EXTINF:-1 tvg-id="CCTV1.cn" tvg-name="CCTV-1 综合" tvg-logo="https://i.imgur.com/uHU6Vc0.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-1 综合 [720p HD]
 #EXTGRP:General
-http://204.12.234.154:88/applive/105.m3u8?u=172.200.223.72&t=1796451733&k=99cace188107ef7a123e1d47dd5aa5bb&a=zjstream2
+http://74.91.26.218:81/live/cctv1md.m3u8?tm=1796500677&key=80cc73e49fa9f6f2f1d7bdafaa5eba31
+#EXTINF:-1 tvg-id="CCTV10.cn" tvg-name="CCTV-10 科教" tvg-logo="https://i.imgur.com/W8JNs1s.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-10 科教 [720p HD]
+#EXTGRP:General
+http://63.141.239.226:81/live/cctv10md.m3u8?tm=1796500677&key=951610234139f340450ed179a781c697
 #EXTINF:-1 tvg-id="CCTV12.cn" tvg-name="CCTV-12 社会与法" tvg-logo="https://i.imgur.com/gZNwF1a.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-12 社会与法 [720p HD]
 #EXTGRP:General
-http://204.12.234.154:88/applive/yss.m3u8?u=172.200.223.72&t=1796451733&k=66be19bc936a8484fbc5dbca31e11a9c&a=zjstream2
+http://74.91.26.218:81/live/cctv12md.m3u8?tm=1796500677&key=bae8ace66a695c49d821cdac3a71d349
+#EXTINF:-1 tvg-id="CCTV17.cn" tvg-name="CCTV-17 农业农村" tvg-logo="https://i.imgur.com/XMsoHut.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-17 农业农村 [720p HD]
+#EXTGRP:General
+http://107.150.50.82:81/live/cctv17.m3u8?tm=1796500677&key=b986f9c2ce3876d229f9291673e46794
+#EXTINF:-1 tvg-id="CCTV2.cn" tvg-name="CCTV-2 财经" tvg-logo="https://i.imgur.com/6C9JEYt.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-2 财经 [720p HD]
+#EXTGRP:General
+http://192.187.115.106:81/live/cctv2md.m3u8?tm=1796500677&key=1fbab38bd7446bfdce082796061a06f5
 #EXTINF:-1 tvg-id="CCTV4Europe.cn" tvg-name="CCTV-4 中文国际（欧）" tvg-logo="https://i.imgur.com/kx8metk.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-4 中文国际（欧） [720p HD]
 #EXTGRP:General
 https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
@@ -16,13 +25,16 @@ https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 https://global.cgtn.cicc.media.caton.cloud/master/cgtn-america.m3u8
 #EXTINF:-1 tvg-id="CCTV7.cn" tvg-name="CCTV-7 国防军事" tvg-logo="https://i.imgur.com/GhXlUpM.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-7 国防军事 [720p HD]
 #EXTGRP:General
-http://204.12.234.154:88/applive/byt.m3u8?u=172.200.223.72&t=1796451733&k=3389786ca5746bc2b7074d32e6f72db9&a=zjstream2
+http://192.187.115.106:81/live/cctv7md.m3u8?tm=1796500677&key=b02a8b28324de9740d469a7ea1e0eb82
 #EXTINF:-1 tvg-id="CCTV8.cn" tvg-name="CCTV-8 电视剧" tvg-logo="https://i.imgur.com/Qg1opg9.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-8 电视剧 [720p HD]
 #EXTGRP:General
-http://204.12.234.154:88/applive/mkt.m3u8?u=172.200.223.72&t=1796451733&k=a8443f62168883f804d5009e30a67087&a=zjstream2
+http://192.187.115.106:81/live/cctv8md.m3u8?tm=1796500677&key=beb57f3d4c37cc3e46713bf2b7cc8c94
+#EXTINF:-1 tvg-id="CCTV9.cn" tvg-name="CCTV-9 纪录" tvg-logo="https://i.imgur.com/Ruyzhu5.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-9 纪录 [720p HD]
+#EXTGRP:General
+http://74.91.26.218:81/live/cctv9md.m3u8?tm=1796500677&key=48831ebb22aaf23a00dd878e6488e253
 #EXTINF:-1 tvg-id="FZTV1.cn" tvg-name="FZTV-1 News 新闻综合频道" tvg-logo="https://i.imgur.com/QvBxGw3.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",FZTV-1 News 新闻综合频道 [720p HD]
 #EXTGRP:General
-https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
+http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 #EXTINF:-1 tvg-id="FZTV3.cn" tvg-name="FZTV-3 Lifestyle Channel 生活频道" tvg-logo="https://i.imgur.com/jt7CWDT.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",FZTV-3 Lifestyle Channel 生活频道 [720p HD]
 #EXTGRP:General
 http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
