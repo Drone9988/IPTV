@@ -17,9 +17,6 @@ https://vod.tv7.fi/tv7-se/_definst_/smil:tv7-se.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Jim.fi" tvg-name="Jim" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Jim_color_RGB.png" group-title="General" tvg-country="FI" tvg-quality="720p HD",Jim [720p HD]
 #EXTGRP:General
 https://live-fi.tvkaista.net/jim/live.m3u8?src=freetv
-#EXTINF:-1 tvg-id="Kutonen.fi" tvg-name="Kutonen" tvg-logo="https://i.imgur.com/4giVyxb.png" group-title="General" tvg-country="FI" tvg-quality="720p HD",Kutonen [720p HD]
-#EXTGRP:General
-https://live-fi.tvkaista.net/kutonen/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="Liv.fi" tvg-name="Liv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/Liv_color_RGB.png" group-title="General" tvg-country="FI" tvg-quality="720p HD",Liv [720p HD]
 #EXTGRP:General
 https://live-fi.tvkaista.net/liv/live.m3u8?src=freetv
