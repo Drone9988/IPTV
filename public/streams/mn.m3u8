@@ -32,6 +32,9 @@ https://cdn4.skygo.mn/live/disk1/CinemaTV/HLSv3-FTA/CinemaTV.m3u8
 #EXTINF:-1 tvg-id="EagleNews.mn" tvg-name="Eagle News HD" tvg-logo="" group-title="General" tvg-country="MN" tvg-quality="720p HD",Eagle News HD [720p HD]
 #EXTGRP:General
 https://cdn4.skygo.mn/live/disk1/Eagle/HLSv3-FTA/Eagle.m3u8
+#EXTINF:-1 tvg-id="EdutainmentTV.mn" tvg-name="Education TV" tvg-logo="" group-title="General" tvg-country="MN" tvg-quality="720p HD",Education TV [720p HD]
+#EXTGRP:General
+https://cdn4.skygo.mn/live/disk1/Education/HLSv3-FTA/Education.m3u8
 #EXTINF:-1 tvg-id="ETV.mn" tvg-name="ETV" tvg-logo="" group-title="General" tvg-country="MN" tvg-quality="720p HD",ETV [720p HD]
 #EXTGRP:General
 https://cdn4.skygo.mn/live/disk1/ETV/HLSv3-FTA/ETV.m3u8
@@ -86,6 +89,9 @@ https://cdn4.skygo.mn/live/disk1/TV7/HLS-FTA/TV7.m3u8
 #EXTINF:-1 tvg-id="SoyonGegeeruulegchTV.mn" tvg-name="Soyon Geegerulch" tvg-logo="" group-title="General" tvg-country="MN" tvg-quality="720p HD",Soyon Geegerulch [720p HD]
 #EXTGRP:General
 https://cdn4.skygo.mn/live/disk1/SoyonGegeeruulegch/HLSv3-FTA/SoyonGegeeruulegch.m3u8
+#EXTINF:-1 tvg-id="StarTV.mn" tvg-name="Star TV" tvg-logo="" group-title="General" tvg-country="MN" tvg-quality="720p HD",Star TV [720p HD]
+#EXTGRP:General
+https://cdn4.skygo.mn/live/disk1/Star/HLSv3-FTA/Star.m3u8
 #EXTINF:-1 tvg-id="SuldTV.mn" tvg-name="Suld TV" tvg-logo="" group-title="General" tvg-country="MN" tvg-quality="720p HD",Suld TV [720p HD]
 #EXTGRP:General
 https://cdn4.skygo.mn/live/disk1/SuldTV/HLSv3-FTA/SuldTV.m3u8

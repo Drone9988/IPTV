@@ -23,9 +23,6 @@ http://live.streams.ovh:1935/tvcreta/tvcreta/playlist.m3u8
 #EXTINF:-1 tvg-id="DeltaTV.gr" tvg-name="Delta Evros" tvg-logo="https://i.imgur.com/PDfSkRF.png" group-title="General" tvg-country="GR" tvg-quality="720p HD",Delta Evros [720p HD]
 #EXTGRP:General
 http://81.171.10.42:1935/liveD/DStream.sdp/chunklist_w819085920.m3u8
-#EXTINF:-1 tvg-id="egnatiatv.gr" tvg-name="Egnatia" tvg-logo="https://i.imgur.com/zuyYIca.png" group-title="General" tvg-country="GR" tvg-quality="720p HD",Egnatia [720p HD]
-#EXTGRP:General
-https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u
 #EXTINF:-1 tvg-id="epsilon.gr" tvg-name="Epsilon" tvg-logo="https://i.imgur.com/vUQSDvZ.png" group-title="General" tvg-country="GR" tvg-quality="720p HD",Epsilon [720p HD]
 #EXTGRP:General
 https://neon.streams.gr:8081/epsilontv/index.m3u8
@@ -65,9 +62,6 @@ https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
 #EXTINF:-1 tvg-id="pellatv.gr" tvg-name="Pella" tvg-logo="https://i.imgur.com/pwUkkGL.jpeg" group-title="General" tvg-country="GR" tvg-quality="720p HD",Pella [720p HD]
 #EXTGRP:General
 https://video.streams.ovh:1936/pellatv/pellatv/playlist.m3u8
-#EXTINF:-1 tvg-id="CenterTV.gr" tvg-name="Samiaki TV" tvg-logo="https://i.imgur.com/aV5QoNG.png" group-title="General" tvg-country="GR" tvg-quality="720p HD",Samiaki TV [720p HD]
-#EXTGRP:General
-http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8
 #EXTINF:-1 tvg-id="SkaiTV.gr" tvg-name="Skai TV" tvg-logo="https://i.imgur.com/TSg7B8X.png" group-title="General" tvg-country="GR" tvg-quality="720p HD",Skai TV [720p HD]
 #EXTGRP:General
 http://skai-live.siliconweb.com/media/cambria4/index.m3u8
