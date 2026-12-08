@@ -65,6 +65,9 @@ https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
 #EXTINF:-1 tvg-id="pellatv.gr" tvg-name="Pella" tvg-logo="https://i.imgur.com/pwUkkGL.jpeg" group-title="General" tvg-country="GR" tvg-quality="720p HD",Pella [720p HD]
 #EXTGRP:General
 https://video.streams.ovh:1936/pellatv/pellatv/playlist.m3u8
+#EXTINF:-1 tvg-id="CenterTV.gr" tvg-name="Samiaki TV" tvg-logo="https://i.imgur.com/aV5QoNG.png" group-title="General" tvg-country="GR" tvg-quality="720p HD",Samiaki TV [720p HD]
+#EXTGRP:General
+http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8
 #EXTINF:-1 tvg-id="SkaiTV.gr" tvg-name="Skai TV" tvg-logo="https://i.imgur.com/TSg7B8X.png" group-title="General" tvg-country="GR" tvg-quality="720p HD",Skai TV [720p HD]
 #EXTGRP:General
 http://skai-live.siliconweb.com/media/cambria4/index.m3u8
