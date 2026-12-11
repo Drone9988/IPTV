@@ -4,7 +4,10 @@
 
 #EXTINF:-1 tvg-id="N1BosniaHerzegovina.ba" tvg-name="N1 Bosna i Hercegovina" tvg-logo="https://i.imgur.com/72oMSWz.png" group-title="General" tvg-country="BA" tvg-quality="720p HD",N1 Bosna i Hercegovina [720p HD]
 #EXTGRP:General
-https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1bos&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8
+https://n1-bg-ku-r1-2.umn.cdn.united.cloud/stream/?i=WjL0YVa4jCHfyV4GJZjvyQ&a=jKJY_-8ntC_J5X-_2ENjMI9g11vmfR4qPxKw7JcJupusFnMXBGaKSdDAiN3-B3g62hk9cbE7lWYaZ7pyG7PW3GZciIrp_XUHmoG-MCp8Wcp1hWEjsc7vRKEr_6c68Y_RoXYgDl3FGlF-D7tug6S1F8AiY6loKGsF2GW8E92gJBad569SF_FVRMzDAlwqfQjU_2HToSyKS-6c5bstp13HaA&sp=n1info&u=n1info&player=m3u8
+#EXTINF:-1 tvg-id="RTRSplus.ba" tvg-name="RTRS PLUS Ⓢ" tvg-logo="https://i.imgur.com/k06WvYl.png" group-title="General" tvg-country="BA" tvg-quality="720p HD",RTRS PLUS Ⓢ [720p HD]
+#EXTGRP:General
+https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
 #EXTINF:-1 tvg-id="BNTV.ba" tvg-name="RTV BN" tvg-logo="https://i.imgur.com/DUBvfWb.png" group-title="General" tvg-country="BA" tvg-quality="720p HD",RTV BN [720p HD]
 #EXTGRP:General
 https://stream2.rtvbn.tv:8080/live_1935/bnstream/index.m3u8
