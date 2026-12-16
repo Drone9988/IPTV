@@ -2,9 +2,6 @@
 #PLAYLIST:Free IPTV - MK
 #EXT-X-VERSION:3
 
-#EXTINF:-1 tvg-id="CoolTV.mk" tvg-name="Cool TV" tvg-logo="https://i.imgur.com/2tFrjUz.png" group-title="General" tvg-country="MK" tvg-quality="720p HD",Cool TV [720p HD]
-#EXTGRP:General
-https://stream.nasatv.com.mk/cooltv/hls/cooltv_live.m3u8
 #EXTINF:-1 tvg-id="Kanal5.mk" tvg-name="Kanal 5 Ⓢ Ⓖ" tvg-logo="https://i.imgur.com/Qw7N3S2.png" group-title="General" tvg-country="MK" tvg-quality="720p HD",Kanal 5 Ⓢ Ⓖ [720p HD]
 #EXTGRP:General
 https://teve.mk/tvstanici/2/playlist.m3u8
@@ -35,3 +32,6 @@ http://tvorbis.hugo.mk:1935/live/orbis/index.m3u8
 #EXTINF:-1 tvg-id="Zdravkin" tvg-name="Телевизија Здравкин" tvg-logo="https://i.imgur.com/kSmcAER.png" group-title="General" tvg-country="MK" tvg-quality="720p HD",Телевизија Здравкин [720p HD]
 #EXTGRP:General
 http://zdravkin.hugo.mk:1935/live/zdravkin/playlist.m3u8
+#EXTINF:-1 tvg-id="Hugo2.mk" tvg-name="Хуго 2" tvg-logo="https://i.imgur.com/yb3xjOZ.png" group-title="General" tvg-country="MK" tvg-quality="720p HD",Хуго 2 [720p HD]
+#EXTGRP:General
+http://fta.hugo.mk:1935/live/tvhugo/stream/2.m3u8
