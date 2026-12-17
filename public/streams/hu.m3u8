@@ -73,7 +73,7 @@ http://193.225.32.62:8890/live.m3u8
 https://cloudfront44.lexanetwork.com:1344/relay01/broadcast002.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="PannonRTV.hu" tvg-name="Pannon RTV" tvg-logo="https://i.imgur.com/iD5tCjX.png" group-title="General" tvg-country="HU" tvg-quality="720p HD",Pannon RTV [720p HD]
 #EXTGRP:General
-https://stream2.nmih.hu:4102/hls/19259dd104f2cdf7fadb342f6a9694e8/live.m3u8
+https://stream2.nmih.hu:4102/hls/8e0e62a7ce046faaa514e8720f65f073/live.m3u8
 #EXTINF:-1 tvg-id="Parlamentikzvetts.hu" tvg-name="Parlamenti közvetítés" tvg-logo="" group-title="General" tvg-country="HU" tvg-quality="720p HD",Parlamenti közvetítés [720p HD]
 #EXTGRP:General
 https://plenaris.parlament.hu:446/edgelive/smil:mkogyplen.smil/playlist.m3u8
@@ -103,7 +103,7 @@ https://budapest-cache-1.antik.sk/live/slager/index.m3u8
 https://budapest-cache-1.antik.sk/live/spirit_fm/index.m3u8
 #EXTINF:-1 tvg-id="TVEger.hu" tvg-name="TV Eger" tvg-logo="https://i.imgur.com/GUVW073.png" group-title="General" tvg-country="HU" tvg-quality="720p HD",TV Eger [720p HD]
 #EXTGRP:General
-http://stream.tveger.hu:8010/hls/c2eb3eb40cfcdfefc54380ea0f994d77/live.m3u8
+http://stream.tveger.hu:8010/hls/b4a8e3da49e9ef5aae241167c905ffa6/live.m3u8
 #EXTINF:-1 tvg-id="TV7Bkscsaba.hu" tvg-name="TV7 Békéscsaba" tvg-logo="https://i.imgur.com/G9Ib5K3.png" group-title="General" tvg-country="HU" tvg-quality="720p HD",TV7 Békéscsaba [720p HD]
 #EXTGRP:General
 https://stream.y5.hu/stream/stream_bekescsaba/stream.m3u8
@@ -115,4 +115,4 @@ https://stream.vasarhelyitelevizio.hu/stream/stream.m3u8
 https://cloudfront44.lexanetwork.com:1344/freerelay/zegtv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="OzdiVarosiTV.hu" tvg-name="Ózdi Városi TV" tvg-logo="https://i.imgur.com/5cOpdRp.jpg" group-title="General" tvg-country="HU" tvg-quality="720p HD",Ózdi Városi TV [720p HD]
 #EXTGRP:General
-http://stream.nmih.hu:7980/hls/5ea7071444c772ba841d56088baa295e/live.m3u8
+http://stream.nmih.hu:7980/hls/7ce720fd9ce57a70d519fdd8b16f6742/live.m3u8
