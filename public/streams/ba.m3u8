@@ -4,16 +4,16 @@
 
 #EXTINF:-1 tvg-id="N1BosniaHerzegovina.ba" tvg-name="N1 Bosna i Hercegovina" tvg-logo="https://i.imgur.com/72oMSWz.png" group-title="General" tvg-country="BA" tvg-quality="720p HD",N1 Bosna i Hercegovina [720p HD]
 #EXTGRP:General
-https://n1-bg-ku-r1-1.umn.cdn.united.cloud/stream/?i=CYXda3-ik_Qrp5EWMo8pMA&a=Vz-SWCsVAC73edQg1VGhbekSppvz1LhPgMB51auDDWXkqsqnb3vhRQTSPHZY46ruYuWWmOQweOLtCHEclzColm9lNgSOk3Cr12i0y-g3rs4CCmho-MO2NH150JmVGD4YYWS2Rbmv_aKZcTaDRPYmyin0w3dPdwnXg6ZXtYrTzWmfZ2jxQ9PVXWNCLOti6cUTumJzm6Yk7wWSF6A538-OBA&sp=n1info&u=n1info&player=m3u8
+https://n1-bg-ku-r1-1.umn.cdn.united.cloud/stream/?i=KuC4wSrLKZ0QNxG8q_QfyQ&a=nNmQHMdsFZwIFyONy1G9f_8yj3nf60-RVmecTNXvsHKzQbGCDx__b9OoSWJuEWuK4HNIX_TNe6AGzB-uPPfobB8R-MSzfroichQ_fU5DWZ6VpgUXC_dAU3ZiR4ePCfCgTgryAlZ8WiD_9h8JAtco_oL-FWjfLmXb_K9VKGwmf-r_BrH2CGtAsBTf6IhPbwLySEtEWl8F5GKgLdJvbELNWw&sp=n1info&u=n1info&player=m3u8
 #EXTINF:-1 tvg-id="BNTV.ba" tvg-name="RTV BN" tvg-logo="https://i.imgur.com/DUBvfWb.png" group-title="General" tvg-country="BA" tvg-quality="720p HD",RTV BN [720p HD]
 #EXTGRP:General
 https://stream2.rtvbn.tv:8080/live_1935/bnstream/index.m3u8
 #EXTINF:-1 tvg-id="RTVHB.ba" tvg-name="RTV HB Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/60/Logo_of_TV_Herceg-Bosne.png" group-title="General" tvg-country="BA" tvg-quality="720p HD",RTV HB Ⓢ [720p HD]
 #EXTGRP:General
 https://prd-hometv-live-open.spectar.tv/ERO_1_083/playlist.m3u8
-#EXTINF:-1 tvg-id="RTVZenica.ba" tvg-name="RTV ZE Ⓢ" tvg-logo="https://i.imgur.com/TKUaflB.png" group-title="General" tvg-country="BA" tvg-quality="720p HD",RTV ZE Ⓢ [720p HD]
-#EXTGRP:General
-https://stream.rtvze.ba/live/123/123.m3u8
 #EXTINF:-1 tvg-id="Televizija5.ba" tvg-name="Televizija 5" tvg-logo="https://i.imgur.com/znpvJys.png" group-title="General" tvg-country="BA" tvg-quality="720p HD",Televizija 5 [720p HD]
 #EXTGRP:General
 https://balkanmedia.dynu.net/hls/tv5web.m3u8
+#EXTINF:-1 tvg-id="RTRSTV.ba" tvg-name="Televizija Republike Srpske (RTRS)" tvg-logo="https://i.imgur.com/2Sgs5gM.png" group-title="General" tvg-country="BA" tvg-quality="720p HD",Televizija Republike Srpske (RTRS) [720p HD]
+#EXTGRP:General
+https://parh.rtrs.tv/tv/live/playlist.m3u8
