@@ -38,9 +38,6 @@ http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
 #EXTINF:-1 tvg-id="Moskva24.ru" tvg-name="Москва 24" tvg-logo="https://i.imgur.com/gXbUMVy.png" group-title="General" tvg-country="RU" tvg-quality="720p HD",Москва 24 [720p HD]
 #EXTGRP:General
 https://stream.smotrim.ru/hls/moscow_24/playlist.m3u8?entity=channel&id=76&sign=e8e1bc15ce94ee7718ef8948500e5d21
-#EXTINF:-1 tvg-id="NizhniyNovgorod24.ru" tvg-name="Нижний Новгород 24" tvg-logo="https://i.imgur.com/ZWgPVIC.png" group-title="General" tvg-country="RU" tvg-quality="720p HD",Нижний Новгород 24 [720p HD]
-#EXTGRP:General
-https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Россия 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png" group-title="General" tvg-country="RU" tvg-quality="720p HD",Россия 1 [720p HD]
 #EXTGRP:General
 https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
