@@ -4,10 +4,7 @@
 
 #EXTINF:-1 tvg-id="N1BosniaHerzegovina.ba" tvg-name="N1 Bosna i Hercegovina" tvg-logo="https://i.imgur.com/72oMSWz.png" group-title="General" tvg-country="BA" tvg-quality="720p HD",N1 Bosna i Hercegovina [720p HD]
 #EXTGRP:General
-https://n1-bg-ku-r1-1.umn.cdn.united.cloud/stream/?i=SwDvBzVG_zzr5tBJvySClg&a=6WrlvInWudfGLqvplBzNXz652Rap-rfvreBFk56YPceaPYOrX2qdl2Tt2ufWHfxyO9F6syN-GreXBww896-8yT_6mkQglmA6Kk6zyl6RReJUrCWt2ou0HhmMedhWh8A2fiQVeahGNFtBq615fFyoaCNUvnl5IvoQ26GoDaIz_IbNRUiuxow-4sD6vJqJw3jfF0a_ORrouE381aM6Ro4Lfg&sp=n1info&u=n1info&player=m3u8
-#EXTINF:-1 tvg-id="RTRSplus.ba" tvg-name="RTRS PLUS Ⓢ" tvg-logo="https://i.imgur.com/k06WvYl.png" group-title="General" tvg-country="BA" tvg-quality="720p HD",RTRS PLUS Ⓢ [720p HD]
-#EXTGRP:General
-https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
+https://n1-bg-ku-r1-1.umn.cdn.united.cloud/stream/?i=RfYX_N-vfcmzH6r_lIa4VQ&a=rhXs8qEby9p0gTl2IxrbNtCAEDA-eI7Ur72OfR_O3MzHpLCKeLrNZypTkiqPC_WHqjCWPS9mmQ3QixJnoxoaY4uGSHeDwnhGewGLlk2uUs8LmepBfgjG5Xsv2I6toYRMD0RtRY6xv5wB2Eo5h_WCqelgRZ-oogs85f2CkRkiitrfXJZwiUxjgFPvmOfYNTYTxEMmMP-oqguKyxp-2btAPw&sp=n1info&u=n1info&player=m3u8
 #EXTINF:-1 tvg-id="BNTV.ba" tvg-name="RTV BN" tvg-logo="https://i.imgur.com/DUBvfWb.png" group-title="General" tvg-country="BA" tvg-quality="720p HD",RTV BN [720p HD]
 #EXTGRP:General
 https://stream2.rtvbn.tv:8080/live_1935/bnstream/index.m3u8
@@ -17,3 +14,6 @@ https://prd-hometv-live-open.spectar.tv/ERO_1_083/playlist.m3u8
 #EXTINF:-1 tvg-id="Televizija5.ba" tvg-name="Televizija 5" tvg-logo="https://i.imgur.com/znpvJys.png" group-title="General" tvg-country="BA" tvg-quality="720p HD",Televizija 5 [720p HD]
 #EXTGRP:General
 https://balkanmedia.dynu.net/hls/tv5web.m3u8
+#EXTINF:-1 tvg-id="RTRSTV.ba" tvg-name="Televizija Republike Srpske (RTRS)" tvg-logo="https://i.imgur.com/2Sgs5gM.png" group-title="General" tvg-country="BA" tvg-quality="720p HD",Televizija Republike Srpske (RTRS) [720p HD]
+#EXTGRP:General
+https://parh.rtrs.tv/tv/live/playlist.m3u8

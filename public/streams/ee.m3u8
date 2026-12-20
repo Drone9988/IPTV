@@ -19,10 +19,7 @@ https://lifetv.bitflip.ee/live/stream2.m3u8
 https://lifetv.bitflip.ee/live/stream1.m3u8
 #EXTINF:-1 tvg-id="Riigikogu.ee" tvg-name="Riigikogu" tvg-logo="https://i.imgur.com/7uWaZLF.png" group-title="General" tvg-country="EE" tvg-quality="720p HD",Riigikogu [720p HD]
 #EXTGRP:General
-https://le303.euddn.net/ee4641291565b66af4ebf18f453a42d278b75073871aa6f18418e44ad0c754631ddc8308fa837b009ffdf627f42c47b77c88d2379a747e480b823e1b7ffdbf8b6f8131f10b6b3e05f55ad55d6234060ac581391330a0aa5291fb3fd47ba38a1936c170ea8e991302d700460ea87259eb9c22ca910ff2c9973f5cece102529019ea22b0bfe4700f15f5fbf110291b36c3aa9106a4b67dd75efdd3a5b4d4302f781f34ab70383ffb871e3007d96bd4bf82/smil:rk_live_1.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TaevasTV7.fi" tvg-name="Taevas TV7" tvg-logo="https://i.imgur.com/usXedIj.png" group-title="General" tvg-country="EE" tvg-quality="720p HD",Taevas TV7 [720p HD]
-#EXTGRP:General
-https://vod.tv7.fi/tv7-ee/_definst_/smil:tv7-ee.smil/playlist.m3u8
+https://le305.euddn.net/dc5071a07a07f1cb21df98ae2c6df52cd96588dd6f1c465ca0e27791b6bace4296aab85da72550e487a80af37160bb51b8b8764b04acfebe3f8b9168701cfa8cb72d61af4a4d597026dbf57b90908309ffed05b021a26e69ec6a979e0b56b72ba9843ce33e7f7e3223872ed5acca56f08bc0609348d9704a5bda1ead56e01cb555e5fd7242e2fa456284388fb518dea0c12b43da5fd3143928d8a4cec62b755f1fa791e925f5c04e94ff1e54869fe57e/smil:rk_live_1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TBNBaltia.ee" tvg-name="TBN Baltia" tvg-logo="https://i.imgur.com/rKBaK56.png" group-title="General" tvg-country="EE" tvg-quality="720p HD",TBN Baltia [720p HD]
 #EXTGRP:General
 http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8
