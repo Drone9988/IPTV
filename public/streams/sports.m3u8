@@ -37,13 +37,10 @@ http://74.91.26.218:82/live/cctv16hd.m3u8
 http://cdn5.163189.xyz/163189/cctv5p
 #EXTINF:-1 tvg-id="CCTVBilliards.cn@HD" tvg-name="CCTV-Billiards (1080p)" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",CCTV-Billiards (1080p) [1080p FHD]
 #EXTGRP:Sports
-http://142.54.178.42:82/live/ystq.m3u8?jsbt=1797946540&jsbk=39bded54875db5f7ca9906c480432765
+http://173.208.177.34:82/live/ystq.m3u8?jsbt=1797979637&jsbk=98783c1f840a2a15282327f32af9c479
 #EXTINF:-1 tvg-id="CCTVGolfTennis.cn@HD" tvg-name="CCTV-Golf & Tennis (1080p)" tvg-logo="https://i.imgur.com/iqJJTmH.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",CCTV-Golf & Tennis (1080p) [1080p FHD]
 #EXTGRP:Sports
-http://204.12.207.154:82/live/gefwq.m3u8?jsbt=1797946540&jsbk=40047cc3bb18ba24ecb18e4ced5511f7
-#EXTINF:-1 tvg-id="CCTVStormFootball.cn@HD" tvg-name="CCTV-Storm Football (1080p)" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",CCTV-Storm Football (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://173.208.187.18:82/live/fyzq.m3u8?jsbt=1797946540&jsbk=c7d2bfe3052da700f9f97bf356ecd476
+http://107.150.55.138:88/applive/102.m3u8?u=20.102.216.204&t=1797979638&k=5257dbe2b1c87c55bc9f0baebadc01b8&a=zjstream1
 #EXTINF:-1 tvg-id="ClaroSports.mx@SD" tvg-name="Claro Sports (1080p)" tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Claro Sports (1080p) [1080p FHD]
 #EXTGRP:Sports
 http://45.171.64.30:6060/play/a00w/index.m3u8
@@ -67,7 +64,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurosport1.fr@Turkiye" tvg-name="Eurosport 1 Turkiye (1080p)" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Eurosport 1 Turkiye (1080p) [1080p FHD]
 #EXTGRP:Sports
-http://109.205.187.150:8008/sunshine/lsdCys1GqKkhBtBwKGVCd666-NkoZmJepIDLb4vy6ebtD1U3UJ2gOUTyY7MtOjKOlpdsbFKvwhp_8ucprS993b6HeERrR9Dexldv6vHF4FB0sGmt4_TgVwah4ztao-HN8sKf65gjj0U5-Ycui-piHxj1gVDtkbUVGJEv_BBGx18YippWuYho--dQhHi4iFLuZNh-nfnyeeeCI2u2l7S5316ivANWKtOtdu5ZHGGnzvJcaxJkFvxzi99XzHcdgFyOMYMyycnkcHTpyj_kAuYnxjtyVFoKUICAzUuSjF8sk2JvHsqlNYQTJSYUayl1xgG6LwIK0AozXDD5dUmtJZEWbH4XxeRbEmGbM1GE5-gCjOw/hls/index.m3u8
+http://31.43.191.202:8008/sunshine/s_pg51fF8sMVjCe7Y5cvCP9YdX0CwM9jLmB5kVAbjn--INXqv5rxRkxNDEx8VUj1d06Q40FnIWD0Lof5eNo4Mc9vrdbY5J3NnMC_EijawMtW80QpRzd_D_ZnYAr3W47nSVerB2Xhs6vKYnrZiNR723k8vFs7-7lzHpNvfPzwEb2C0S1rAvKHyplpODzkOZu-jxoOTnhx1hxIsSqvyuo7F1vvHXRPGvkMi-CnKd0o7L0wngrLcFkobeoId0_VyGZWi82mdPom3RI4Xmh2Wh19uWuAVsMhFJvNJnbefgFaQns/hls/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport2.fr@France" tvg-name="Eurosport 2 (1080p)" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Eurosport 2 (1080p) [1080p FHD]
 #EXTGRP:Sports
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
@@ -104,9 +101,6 @@ https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fuel
 #EXTINF:-1 tvg-id="InterTV.it@SD" tvg-name="Inter TV (1080p)" tvg-logo="https://i.imgur.com/FUTqh2L.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Inter TV (1080p) [1080p FHD]
 #EXTGRP:Sports
 https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
-#EXTINF:-1 tvg-id="KTVSportPlus.kw@SD" tvg-name="KTV Sport Plus (1080p)" tvg-logo="https://i.imgur.com/l4oX0gf.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",KTV Sport Plus (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="L1Max.pe@SD" tvg-name="L1 Max (1080p)" tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",L1 Max (1080p) [1080p FHD]
 #EXTGRP:Sports
 http://190.93.224.42/LIGA-1-MAX/index.m3u8
@@ -170,6 +164,9 @@ http://85.117.61.84/setanta2/index.m3u8
 #EXTINF:-1 tvg-id="SOSKanalPlus.rs@SD" tvg-name="SOS Kanal Plus (1080p)" tvg-logo="https://i.imgur.com/9SD40uH.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",SOS Kanal Plus (1080p) [1080p FHD]
 #EXTGRP:Sports
 https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-name="Sportitalia Solocalcio (1080p)" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Sportitalia Solocalcio (1080p) [1080p FHD]
+#EXTGRP:Sports
+https://origin-001.streamup.eu/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="StarSportsKhel.in@SD" tvg-name="Star Sports Khel (1080p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Star Sports Khel (1080p) [1080p FHD]
 #EXTGRP:Sports
 http://103.175.73.12:8080/live/151/151_0.m3u8
@@ -191,15 +188,12 @@ https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TSNTheOcho.ca@SD" tvg-name="TSN The Ocho (1080p)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",TSN The Ocho (1080p) [1080p FHD]
 #EXTGRP:Sports
 https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
-#EXTINF:-1 tvg-id="TVPSport.pl@SD" tvg-name="TVP Sport (1080p)" tvg-logo="https://i.imgur.com/JUZDOCO.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",TVP Sport (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://tvpi.bartek.lol/tvpsport.m3u8
 #EXTINF:-1 tvg-id="TyCSports.ar@SD" tvg-name="TyC Sports (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",TyC Sports (1080p) [1080p FHD]
 #EXTGRP:Sports
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-id="VarzeshTV.ir@SD" tvg-name="Varzesh TV (1082p)" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",Varzesh TV (1082p) [720p HD]
 #EXTGRP:Sports
-https://live-aburayhan1102.telewebion.ir/ek/varzesh/live/playlist.m3u8?isp=NA&city=NA
+https://live-aburayhan1105.telewebion.ir/ek/varzesh/live/playlist.m3u8?isp=NA&city=NA
 #EXTINF:-1 tvg-id="VinxTV.es@SD" tvg-name="Vinx TV (1080p)" tvg-logo="https://i.imgur.com/6EGV2eo.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Vinx TV (1080p) [1080p FHD]
 #EXTGRP:Sports
 https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
