@@ -23,3 +23,6 @@ https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SkyNewsArabia.ae" tvg-name="Sky News Arabia" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="General" tvg-country="AE" tvg-quality="720p HD",Sky News Arabia [720p HD]
 #EXTGRP:General
 https://stream.skynewsarabia.com/hls/sna.m3u8
+#EXTINF:-1 tvg-id="Wanasah.ae" tvg-name="Wanasah" tvg-logo="https://i.imgur.com/nLtiXNf.png" group-title="General" tvg-country="AE" tvg-quality="720p HD",Wanasah [720p HD]
+#EXTGRP:General
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8
