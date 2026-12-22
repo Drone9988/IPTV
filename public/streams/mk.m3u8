@@ -23,9 +23,6 @@ https://t2.tvmak.com/tv/TV21MK.m3u8?QScgsh2FfM
 #EXTINF:-1 tvg-id="NasaTV.mk" tvg-name="Наша ТВ" tvg-logo="https://i.imgur.com/EOLrXvB.png" group-title="General" tvg-country="MK" tvg-quality="720p HD",Наша ТВ [720p HD]
 #EXTGRP:General
 https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
-#EXTINF:-1 tvg-id="TV Orbis" tvg-name="Орбис" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/Orbis-logo.png" group-title="General" tvg-country="MK" tvg-quality="720p HD",Орбис [720p HD]
-#EXTGRP:General
-http://tvorbis.hugo.mk:1935/live/orbis/index.m3u8
 #EXTINF:-1 tvg-id="Zdravkin" tvg-name="Телевизија Здравкин" tvg-logo="https://i.imgur.com/kSmcAER.png" group-title="General" tvg-country="MK" tvg-quality="720p HD",Телевизија Здравкин [720p HD]
 #EXTGRP:General
 http://zdravkin.hugo.mk:1935/live/zdravkin/playlist.m3u8
