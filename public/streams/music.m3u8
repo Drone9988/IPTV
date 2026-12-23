@@ -4,49 +4,250 @@
 
 #EXTINF:-1 tvg-id="13Festival.cl@SD" tvg-name="13 Festival (1080p)" tvg-logo="https://i.imgur.com/Ymk6j5o.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",13 Festival (1080p) [1080p FHD]
 #EXTGRP:Music
-https://dai.google.com/linear/hls/pa/event/Nftd0fM2SXasfDlRphvUsg/stream/39a26593-0836-4fc8-aade-5bd2f43d1352:CHS/master.m3u8
+https://dai.google.com/linear/hls/pa/event/Nftd0fM2SXasfDlRphvUsg/stream/c38c3542-831b-416e-9987-77cc28eda7ee:TUL/master.m3u8
+#EXTINF:-1 tvg-id="30AMusic.us@SD" tvg-name="30A Music (720p)" tvg-logo="https://i.imgur.com/gNWg9tl.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",30A Music (720p) [720p HD]
+#EXTGRP:Music
+https://30a-tv.com/music.m3u8
+#EXTINF:-1 tvg-id="360TuneBox.nl@SD" tvg-name="360TuneBox (1080p)" tvg-logo="https://i.imgur.com/1Fyezng.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",360TuneBox (1080p) [1080p FHD]
+#EXTGRP:Music
+https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="3ABNPraiseHimMusicNetwork.us@SD" tvg-name="3ABN Praise Him Music Network (720p)" tvg-logo="https://i.imgur.com/iBcqT8L.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",3ABN Praise Him Music Network (720p) [720p HD]
 #EXTGRP:Music
 https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="4FunTV.pl@SD" tvg-name="4 Fun TV (288p)" tvg-logo="https://i.imgur.com/rI1wo2l.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",4 Fun TV (288p) [720p HD]
+#EXTGRP:Music
+https://stream.4fun.tv:8888/hd/4fun.m3u8
+#EXTINF:-1 tvg-id="4Music.fr@SD" tvg-name="4 Music" tvg-logo="" group-title="Music" tvg-country="INT" tvg-quality="720p HD",4 Music [720p HD]
+#EXTGRP:Music
+https://musichls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="4Kurd.fr@SD" tvg-name="4Kurd" tvg-logo="https://www.aparatchi.com/images/chanells-logo/4kurd.svg" group-title="Music" tvg-country="INT" tvg-quality="720p HD",4Kurd [720p HD]
+#EXTGRP:Music
+https://4kuhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="51RadioTV.it@SD" tvg-name="51 Radio TV (480p) [Geo-blocked]" tvg-logo="https://www.51news.it/images/loghi/logo_tv_radio_51news.png" group-title="Music" tvg-country="INT" tvg-quality="SD",51 Radio TV (480p) [Geo-blocked] [SD]
+#EXTGRP:Music
+http://wms.shared.streamshow.it/canale51/canale51/playlist.m3u8
+#EXTINF:-1 tvg-id="7RadioVisione.it@HD" tvg-name="7 RadioVisione (720p)" tvg-logo="https://radio7note.com/img/favicon/android-icon-192x192.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",7 RadioVisione (720p) [720p HD]
+#EXTGRP:Music
+https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="7080TV.it@SD" tvg-name="70-80 TV (1080p)" tvg-logo="https://i.imgur.com/y4kNV3Q.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",70-80 TV (1080p) [1080p FHD]
+#EXTGRP:Music
+https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8
+#EXTINF:-1 tvg-id="7SMusic.in@SD" tvg-name="7S Music (576p)" tvg-logo="https://i.imgur.com/zDiIhdN.png" group-title="Music" tvg-country="INT" tvg-quality="SD",7S Music (576p) [SD]
+#EXTGRP:Music
+https://cdn.pishow.tv/ott/live/1257/master.m3u8
 #EXTINF:-1 tvg-id="7XMusic.in@SD" tvg-name="7X Music (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/7X_Music.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",7X Music (1080p) [1080p FHD]
 #EXTGRP:Music
 https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8
+#EXTINF:-1 tvg-id="88Stereo.cr@SD" tvg-name="88 Stereo (720p)" tvg-logo="https://i.imgur.com/i3YwORV.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",88 Stereo (720p) [720p HD]
+#EXTGRP:Music
+http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
+#EXTINF:-1 tvg-id="981PearlFM.sx@SD" tvg-name="98.1 Pearl FM (720p)" tvg-logo="https://i.imgur.com/GY750xh.jpg" group-title="Music" tvg-country="INT" tvg-quality="720p HD",98.1 Pearl FM (720p) [720p HD]
+#EXTGRP:Music
+https://live2.tensila.com/pearl-v-1.pearlfm/hls/live/mystream.m3u8
 #EXTINF:-1 tvg-id="9XJhakaas.in@SD" tvg-name="9X Jhakaas (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png?lock=720x540" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",9X Jhakaas (1080p) [1080p FHD]
 #EXTGRP:Music
 https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="9XTashan.in@SD" tvg-name="9X Tashan (1080p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9X_TASHAN/images/LOGO_HD/image.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",9X Tashan (1080p) [1080p FHD]
 #EXTGRP:Music
 https://amg01281-9xmediapvtltd-9xtashan-samsungin-xz1sd.amagi.tv/playlist/amg01281-9xmediapvtltd-9xtashan-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="A1.ru@SD" tvg-name="A1 (576p)" tvg-logo="https://i.imgur.com/2pAHdAi.png" group-title="Music" tvg-country="INT" tvg-quality="SD",A1 (576p) [SD]
+#EXTGRP:Music
+http://58.147.140.106:8000/play/a0ji/index.m3u8
+#EXTINF:-1 tvg-id="A2iMusic.sn@SD" tvg-name="A2i Music (720p)" tvg-logo="https://i.imgur.com/Fykhzxh.jpg" group-title="Music" tvg-country="INT" tvg-quality="720p HD",A2i Music (720p) [720p HD]
+#EXTGRP:Music
+https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="AaryaaTV.in@SD" tvg-name="Aaryaa TV (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/aryatvtamil.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Aaryaa TV (1080p) [1080p FHD]
 #EXTGRP:Music
 https://stream.ottlive.co.in/aryatvtamil/index.m3u8
+#EXTINF:-1 tvg-id="AbdulmajeedAbdullah.sa@SD" tvg-name="Abdulmajeed Abdullah (1080p)" tvg-logo="https://assets.mbcmood.com/channels/1720184087Abdullah%20Majeed%20Abdullah%20banner.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Abdulmajeed Abdullah (1080p) [1080p FHD]
+#EXTGRP:Music
+https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8
+#EXTINF:-1 tvg-id="ACECountryRadio.us@KPVMLD" tvg-name="ACE Country Radio KPVM-LD (480p)" tvg-logo="https://i.imgur.com/iPtuku6.png" group-title="Music" tvg-country="INT" tvg-quality="SD",ACE Country Radio KPVM-LD (480p) [SD]
+#EXTGRP:Music
+https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8
+#EXTINF:-1 tvg-id="ActivaTV.es@SD" tvg-name="Activa TV (720p)" tvg-logo="https://i.imgur.com/VCUZKiw.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Activa TV (720p) [720p HD]
+#EXTGRP:Music
+https://streamtv.mediasector.es/hls/activatv/index.m3u8
+#EXTINF:-1 tvg-id="AFNTV.ir@SD" tvg-name="AFN TV (720p)" tvg-logo="https://i.imgur.com/LctanF8.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",AFN TV (720p) [720p HD]
+#EXTGRP:Music
+https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8
+#EXTINF:-1 tvg-id="AfrobeatTVEntertainment.uk@SD" tvg-name="Afrobeat TV Entertainment (1080p)" tvg-logo="https://i.imgur.com/232ndRK.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Afrobeat TV Entertainment (1080p) [1080p FHD]
+#EXTGRP:Music
+https://stream.ecable.tv/afrobeats/index.m3u8
+#EXTINF:-1 tvg-id="AghaniAghaniTV.lb@SD" tvg-name="Aghani Aghani TV (1080p)" tvg-logo="https://i.imgur.com/o6HSfNg.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Aghani Aghani TV (1080p) [1080p FHD]
+#EXTGRP:Music
+https://cdn.streamlane.tv/hls/aghanitv/index.m3u8
 #EXTINF:-1 tvg-id="AlbKanaleMusicTV.al@HD" tvg-name="AlbKanale Music TV HD (1080p)" tvg-logo="https://i.imgur.com/JdKxscs.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",AlbKanale Music TV HD (1080p) [1080p FHD]
 #EXTGRP:Music
 https://albportal.net/albkanalemusic.m3u8
 #EXTINF:-1 tvg-id="AMC.af@SD" tvg-name="AMC (1080p)" tvg-logo="https://i.imgur.com/yj8RNnG.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",AMC (1080p) [1080p FHD]
 #EXTGRP:Music
 https://amchls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AntenneKaernten.at@SD" tvg-name="Antenne Kaernten (720p)" tvg-logo="https://i.imgur.com/nUKFDsb.jpeg" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Antenne Kaernten (720p) [720p HD]
+#EXTGRP:Music
+https://60efd7a2b4d02.streamlock.net/a_kaernten/ngrp:livestream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="AntenneSteiermark.at@SD" tvg-name="Antenne Steiermark (720p)" tvg-logo="https://i.imgur.com/qnappvd.jpeg" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Antenne Steiermark (720p) [720p HD]
+#EXTGRP:Music
+https://60efd7a2b4d02.streamlock.net/a_steiermark/ngrp:livestream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="AtomicAcademyTV.ro@SD" tvg-name="Atomic Academy TV (480p)" tvg-logo="https://i.imgur.com/ZbrDIbZ.png" group-title="Music" tvg-country="INT" tvg-quality="SD",Atomic Academy TV (480p) [SD]
+#EXTGRP:Music
+https://atomic.streamnet.ro/academia.m3u8
+#EXTINF:-1 tvg-id="AtomicTV.ro@SD" tvg-name="Atomic TV (360p)" tvg-logo="https://i.imgur.com/O4uI0Uy.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Atomic TV (360p) [720p HD]
+#EXTGRP:Music
+https://atomic.streamnet.ro/atomictv.m3u8
 #EXTINF:-1 tvg-id="Audiokiss.bo@SD" tvg-name="Audiokiss (1080p)" tvg-logo="https://www.audiokiss.com/audiokiss/wp-content/uploads/sites/4/2021/02/Audio_kiss800-768x405.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Audiokiss (1080p) [1080p FHD]
 #EXTGRP:Music
 https://master.tucableip.com/audiokisstv/index.m3u8
+#EXTINF:-1 tvg-id="AvangTV.us@SD" tvg-name="Avang TV (1080p)" tvg-logo="https://i.imgur.com/3I1n7fO.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Avang TV (1080p) [1080p FHD]
+#EXTGRP:Music
+https://hls.avang.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AzaharesRadiovisualMultimedia.ar@SD" tvg-name="Azahares Radiovisual Multimedia (720p)" tvg-logo="https://i.imgur.com/g1BFoSs.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Azahares Radiovisual Multimedia (720p) [720p HD]
+#EXTGRP:Music
+https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
+#EXTINF:-1 tvg-id="B4UMusic.in@India" tvg-name="B4U Music (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540" group-title="Music" tvg-country="INT" tvg-quality="SD",B4U Music (576p) [SD]
+#EXTGRP:Music
+http://163.61.226.31:9981/stream/channelid/494430938?profile=pass
 #EXTINF:-1 tvg-id="BalleBalle.in@SD" tvg-name="Balle Balle (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Balle Balle (1080p) [1080p FHD]
 #EXTGRP:Music
 https://mcncdndigital.com/worldpunjabitv/index.m3u8
+#EXTINF:-1 tvg-id="BalleBalle.in@HD" tvg-name="Balle Balle HD (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Balle Balle HD (1080p) [1080p FHD]
+#EXTGRP:Music
+https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="Bandamax.mx@SD" tvg-name="Bandamax (1080p)" tvg-logo="https://i.imgur.com/4DfnOTA.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Bandamax (1080p) [1080p FHD]
+#EXTGRP:Music
+http://181.78.106.127:5000/play/ca064/index.m3u8
 #EXTINF:-1 tvg-id="BarazaTV.gr@SD" tvg-name="Baraza TV (1080p)" tvg-logo="https://i.imgur.com/TZ1unwF.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Baraza TV (1080p) [1080p FHD]
 #EXTGRP:Music
 https://eco.streams.ovh:8081/barazatv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BarazaTVDeepHouse.gr@SD" tvg-name="Baraza TV Deep House (720p)" tvg-logo="https://i.imgur.com/TZ1unwF.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Baraza TV Deep House (720p) [720p HD]
+#EXTGRP:Music
+https://rtmp.streams.ovh:1936/barazarelax/barazazararelax/barazarelax/playlist.m3u8
+#EXTINF:-1 tvg-id="BarazaTVRelaxing.gr@SD" tvg-name="Baraza TV Relaxing (720p)" tvg-logo="https://i.imgur.com/TZ1unwF.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Baraza TV Relaxing (720p) [720p HD]
+#EXTGRP:Music
+https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8
+#EXTINF:-1 tvg-id="BeatsRadio.ar@SD" tvg-name="Beats Radio (480p)" tvg-logo="https://i.imgur.com/zkNUO5p.png" group-title="Music" tvg-country="INT" tvg-quality="SD",Beats Radio (480p) [SD]
+#EXTGRP:Music
+https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
 #EXTINF:-1 tvg-id="BestofDanceTV.ee@SD" tvg-name="Best of Dance TV (1080p)" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dt-logo-ARVwXaV7R0NW1kmXYBxN0OA78sD706.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Best of Dance TV (1080p) [1080p FHD]
 #EXTGRP:Music
 https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
+#EXTINF:-1 tvg-id="BibelTVMusik.de@SD" tvg-name="Bibel TV Musik (720p)" tvg-logo="https://i.imgur.com/yIqOcP5.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Bibel TV Musik (720p) [720p HD]
+#EXTGRP:Music
+https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3u8
+#EXTINF:-1 tvg-id="BOKTV.za@SD" tvg-name="BOKTV (720p)" tvg-logo="https://i.imgur.com/mcNjuuO.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",BOKTV (720p) [720p HD]
+#EXTGRP:Music
+https://livestream2.bokradio.co.za/hls/Bok5c.m3u8
+#EXTINF:-1 tvg-id="BoogleBollywood.in@SD" tvg-name="Boogle Bollywood (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Boogle_Bollywood.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Boogle Bollywood (720p) [720p HD]
+#EXTGRP:Music
+https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 tvg-id="BoomTV.ro@HD" tvg-name="Boom TV (1080p)" tvg-logo="https://live.radioboom.ro/live-tv/poster.jpg" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Boom TV (1080p) [1080p FHD]
+#EXTGRP:Music
+https://tvboom.ro/live-tv/live.m3u8
+#EXTINF:-1 tvg-id="BotflixRadioo.us@HD" tvg-name="Botflix Radioo (1080p)" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Botflix Radioo (1080p) [1080p FHD]
+#EXTGRP:Music
+https://hls.botflix.tv/radioo/index.m3u8
+#EXTINF:-1 tvg-id="BPXTVRadio.us@SD" tvg-name="BPX TV Radio (720p)" tvg-logo="https://i.imgur.com/86VXni8.jpeg" group-title="Music" tvg-country="INT" tvg-quality="720p HD",BPX TV Radio (720p) [720p HD]
+#EXTGRP:Music
+https://video1.getstreamhosting.com:1936/8212/8212/playlist.m3u8
+#EXTINF:-1 tvg-id="BRIDGE.ru@SD" tvg-name="BRIDGE (576p)" tvg-logo="https://i.imgur.com/qYObfrG.png" group-title="Music" tvg-country="INT" tvg-quality="SD",BRIDGE (576p) [SD]
+#EXTGRP:Music
+http://178.134.1.158:8081/BRIDGE/index.m3u8
+#EXTINF:-1 tvg-id="BRIDGERock.ru@SD" tvg-name="BRIDGE Rock (576p)" tvg-logo="https://i.imgur.com/MHuwct2.png" group-title="Music" tvg-country="INT" tvg-quality="SD",BRIDGE Rock (576p) [SD]
+#EXTGRP:Music
+http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
+#EXTINF:-1 tvg-id="BTATV.ve@SD" tvg-name="BTA TV (720p)" tvg-logo="https://i.imgur.com/vygOosC.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",BTA TV (720p) [720p HD]
+#EXTGRP:Music
+https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
+#EXTINF:-1 tvg-id="BuenisimaRadioTV.co@SD" tvg-name="Buenisima Radio TV" tvg-logo="https://i.imgur.com/URKDlOZ.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Buenisima Radio TV [720p HD]
+#EXTGRP:Music
+https://canal.mediaserver.com.co/live/buenisimatv.m3u8
+#EXTINF:-1 tvg-id="BusuiocTV.md@SD" tvg-name="Busuioc TV (1080p)" tvg-logo="https://i.imgur.com/CQtfBPu.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Busuioc TV (1080p) [1080p FHD]
+#EXTGRP:Music
+https://live.busuioctv.md/hls/busuioctv/index.m3u8
+#EXTINF:-1 tvg-id="CaliforniaMusicChannel.us@SD" tvg-name="California Music Channel (1080p)" tvg-logo="https://i.imgur.com/FyNot5W.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",California Music Channel (1080p) [1080p FHD]
+#EXTGRP:Music
+https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV11.cn@SD" tvg-name="CCTV-11 (720p)" tvg-logo="https://i.imgur.com/CjOWx7L.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",CCTV-11 (720p) [720p HD]
+#EXTGRP:Music
+http://63.141.239.226:81/live/cctv11md.m3u8?tm=1798001951&key=795633d371ae454393e9efc90f57cd6c
+#EXTINF:-1 tvg-id="CCTV15.cn@SD" tvg-name="CCTV-15 (720p)" tvg-logo="https://i.imgur.com/CCV0eRG.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",CCTV-15 (720p) [720p HD]
+#EXTGRP:Music
+http://107.150.50.82:81/live/cctv15.m3u8?tm=1798001951&key=5b46e76e540b093adbf4eb42a6177740
 #EXTINF:-1 tvg-id="CCTVStormMusic.cn@HD" tvg-name="CCTV-Storm Music (1080p)" tvg-logo="https://i.imgur.com/IiiRmrf.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",CCTV-Storm Music (1080p) [1080p FHD]
 #EXTGRP:Music
-http://107.150.55.138:88/applive/102.m3u8?u=20.102.216.204&t=1797979651&k=6c5d6f3ae05216ba2590dae53ebb8689&a=zjstream1
+http://173.208.212.130:82/live/fyyy.m3u8?jsbt=1798001951&jsbk=58cf2d2fda6a63d15c2f68a753f64599
+#EXTINF:-1 tvg-id="ChamameTV.ar@SD" tvg-name="Chamame TV" tvg-logo="https://i.imgur.com/JigzJck.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Chamame TV [720p HD]
+#EXTGRP:Music
+https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
+#EXTINF:-1 tvg-id="ChocolateFM.cl@SD" tvg-name="Chocolate FM (720p)" tvg-logo="https://cdn.m3u.cl/logo/382_ChocolateFM.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Chocolate FM (720p) [720p HD]
+#EXTGRP:Music
+https://5eaccbab48461.streamlock.net:1936/8180/8180/playlist.m3u8
+#EXTINF:-1 tvg-id="CityEdenBirmaPlay.ru@HD" tvg-name="City Eden Birma Play" tvg-logo="https://i.imgur.com/38Q5L5W.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",City Eden Birma Play [720p HD]
+#EXTGRP:Music
+https://cityeden.catcast.tv/content/34364/index.m3u8
+#EXTINF:-1 tvg-id="CityEdenClassicMusic.ru@HD" tvg-name="City Eden Classic Music" tvg-logo="https://i.imgur.com/l7BE8l6.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",City Eden Classic Music [720p HD]
+#EXTGRP:Music
+https://cityeden.catcast.tv/content/47400/index.m3u8
+#EXTINF:-1 tvg-id="CityEdenPlay.ru@HD" tvg-name="City Eden Play" tvg-logo="https://i.imgur.com/ozEqob9.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",City Eden Play [720p HD]
+#EXTGRP:Music
+https://cityeden.catcast.tv/content/34100/index.m3u8
+#EXTINF:-1 tvg-id="CityEdenSirtakiTV.ru@HD" tvg-name="City Eden Sirtaki TV" tvg-logo="https://i.imgur.com/V3MTfyc.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",City Eden Sirtaki TV [720p HD]
+#EXTGRP:Music
+https://cityeden.catcast.tv/content/46421/index.m3u8
+#EXTINF:-1 tvg-id="CityTV.bg@SD" tvg-name="City TV (Bulgaria) (576p)" tvg-logo="https://i.imgur.com/mFL452f.png" group-title="Music" tvg-country="INT" tvg-quality="SD",City TV (Bulgaria) (576p) [SD]
+#EXTGRP:Music
+https://tv.city.bg/play/tshls/citytv/index.m3u8
+#EXTINF:-1 tvg-id="CKNOFM.ca@SD" tvg-name="CKNO-FM (616p)" tvg-logo="https://i.imgur.com/sF2g7KE.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",CKNO-FM (616p) [720p HD]
+#EXTGRP:Music
+https://videostream.jpbgdigital.com/NOWTV.m3u8
 #EXTINF:-1 tvg-id="ClaroMusicaTV.co@SD" tvg-name="Claro Musica TV (1080p)" tvg-logo="https://i.imgur.com/vrSFUwv.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Claro Musica TV (1080p) [1080p FHD]
 #EXTGRP:Music
 http://45.171.64.30:6060/play/a010
+#EXTINF:-1 tvg-id="Classica.us@SD" tvg-name="Classica (720p)" tvg-logo="https://i.imgur.com/bLjmQTU.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Classica (720p) [720p HD]
+#EXTGRP:Music
+https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/5f779951372da90007fd45e8/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjM0OWQxYzExLWEyNTMtNDdhMy1hNTZjLWM1N2RiZGIyN2FiNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJjMTNlOTQ2ZS1mZTY3LTExZjEtOGI3Zi1mZTUyMWI5OTFmZDgiLCJjbGllbnRJUCI6IjE4NS4yMzYuMjAwLjE3MiIsImNpdHkiOiJMb3MgQW5nZWxlcyIsInBvc3RhbENvZGUiOiI5MDAxMSIsImNvdW50cnkiOiJVUyIsImRtYSI6ODAzLCJhY3RpdmVSZWdpb24iOiJVUyIsImRldmljZUxhdCI6MzQuMDA5OTk4MzIxNTMzMiwiZGV2aWNlTG9uIjotMTE4LjI2MDAwMjEzNjIzMDQ3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiNGJkY2MxOTYtNTlmNS00NjJlLWFkMTMtMjQ0ODY3YWQ2ZjBkIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTG9zX0FuZ2VsZXMiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7ImFkTG9hZCI6eyJjb2hvcnQiOiIifSwibXVsdGlBdWRpbyI6eyJlbmFibGVkIjp0cnVlfSwibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6IjRiZGNjMTk2LTU5ZjUtNDYyZS1hZDEzLTI0NDg2N2FkNmYwZCIsImZ3VmNJRDJDb3BwYSI6IjRiZGNjMTk2LTU5ZjUtNDYyZS1hZDEzLTI0NDg2N2FkNmYwZCIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiNGJkY2MxOTYtNTlmNS00NjJlLWFkMTMtMjQ0ODY3YWQ2ZjBkIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiIiwiX2Z3XzNQX1VJRCI6IiIsImZtc19ydWxlaWQiOiIxMDAwMCwxMDAwOSJ9fSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5Nzk4NTcwMDIzOCwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlVTOk5HSmtZMk14T1RZdE5UbG1OUzAwTmpKbExXRmtNVE10TWpRME9EWTNZV1EyWmpCayIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTgwNzIxMDAsImlhdCI6MTc5Nzk4NTcwMCwianRpIjoiMWMyOTgxN2QtODA0NS00NThiLWFkYjAtMjdlNmNhN2MxNjk5In0.Ge-C8kEAbQxv7xa3uh7cVS5SVzF3o0zfCCjgbN-f1kw&includeExtendedEvents=true
+#EXTINF:-1 tvg-id="ClubbingTV.us@UK" tvg-name="Clubbing TV UK (720p)" tvg-logo="https://i.imgur.com/MyiA92q.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Clubbing TV UK (720p) [720p HD]
+#EXTGRP:Music
+https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="CMCTV.hr@SD" tvg-name="CMC TV (1080p)" tvg-logo="https://i.imgur.com/FCb7Ag2.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",CMC TV (1080p) [1080p FHD]
 #EXTGRP:Music
 https://stream.cmctv.hr:49998/cmc/live.m3u8
+#EXTINF:-1 tvg-id="CMCUSACountryMusicChannel.us@SD" tvg-name="CMC-USA Country Music Channel (720p)" tvg-logo="https://i.imgur.com/QsANRSu.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",CMC-USA Country Music Channel (720p) [720p HD]
+#EXTGRP:Music
+https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8
+#EXTINF:-1 tvg-id="CMT.us@East" tvg-name="CMT (1080p)" tvg-logo="https://i.imgur.com/S7DOpdY.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",CMT (1080p) [1080p FHD]
+#EXTGRP:Music
+http://edge02.cdn.omxx.net/live/en/us/unit/cmt/index.m3u8
+#EXTINF:-1 tvg-id="CMTEqualPlay.us@SD" tvg-name="CMT Equal Play (720p)" tvg-logo="https://i.imgur.com/9ysjkkL.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",CMT Equal Play (720p) [720p HD]
+#EXTGRP:Music
+https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/5f68f53eb1e5800007390bf8/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjM0OWQxYzExLWEyNTMtNDdhMy1hNTZjLWM1N2RiZGIyN2FiNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJjMGViYjczNC1mZTY3LTExZjEtYTFlOC04YTcwMzAxODg5MjAiLCJjbGllbnRJUCI6IjE4NS4yMzYuMjAwLjE3MiIsImNpdHkiOiJMb3MgQW5nZWxlcyIsInBvc3RhbENvZGUiOiI5MDAxMSIsImNvdW50cnkiOiJVUyIsImRtYSI6ODAzLCJhY3RpdmVSZWdpb24iOiJVUyIsImRldmljZUxhdCI6MzQuMDA5OTk4MzIxNTMzMiwiZGV2aWNlTG9uIjotMTE4LjI2MDAwMjEzNjIzMDQ3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiNGQwZDQ1NjQtZTYzZC00NzljLTgyNmQtODYyYjMxYWEzNmJlIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTG9zX0FuZ2VsZXMiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7ImFkTG9hZCI6eyJjb2hvcnQiOiIifSwibXVsdGlBdWRpbyI6eyJlbmFibGVkIjp0cnVlfSwibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6IjRkMGQ0NTY0LWU2M2QtNDc5Yy04MjZkLTg2MmIzMWFhMzZiZSIsImZ3VmNJRDJDb3BwYSI6IjRkMGQ0NTY0LWU2M2QtNDc5Yy04MjZkLTg2MmIzMWFhMzZiZSIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiNGQwZDQ1NjQtZTYzZC00NzljLTgyNmQtODYyYjMxYWEzNmJlIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiIiwiX2Z3XzNQX1VJRCI6IiIsImZtc19ydWxlaWQiOiIxMDAwMCwxMDAwOSJ9fSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5Nzk4NTY5OTY5NSwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlVTOk5HUXdaRFExTmpRdFpUWXpaQzAwTnpsakxUZ3lObVF0T0RZeVlqTXhZV0V6Tm1KbCIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTgwNzIwOTksImlhdCI6MTc5Nzk4NTY5OSwianRpIjoiNzQ0OWZlNTgtN2E2MS00MDFkLWE2NWYtMTQ3NDQ2ZjA4Njc5In0.rIsIJljIJzxyr-1HH_EY2hsvZtueeszs10U0d6bU3Dg&includeExtendedEvents=true
+#EXTINF:-1 tvg-id="CompanyTV.it@SD" tvg-name="Company TV (720p)" tvg-logo="https://i.imgur.com/ccdwsWj.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Company TV (720p) [720p HD]
+#EXTGRP:Music
+https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8
+#EXTINF:-1 tvg-id="ConcertChannel.us@SD" tvg-name="Concert Channel (720p)" tvg-logo="https://i.imgur.com/u2irADf.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Concert Channel (720p) [720p HD]
+#EXTGRP:Music
+http://45.167.1.138:8000/play/a04i
+#EXTINF:-1 tvg-id="ConectaTV.mx@SD" tvg-name="Conecta TV (720p)" tvg-logo="https://i.imgur.com/qEk0QGa.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Conecta TV (720p) [720p HD]
+#EXTGRP:Music
+https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
+#EXTINF:-1 tvg-id="CoolFM989.aw@SD" tvg-name="Cool FM 98.9 (720p)" tvg-logo="https://i.imgur.com/uGE6lZ2.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Cool FM 98.9 (720p) [720p HD]
+#EXTGRP:Music
+https://live2.tensila.com/cool-v-1.arubara/hls/master.m3u8
+#EXTINF:-1 tvg-id="CTV.in@SD" tvg-name="CTV (India) (1080p)" tvg-logo="https://d3jnkp3lrs2hd5.cloudfront.net/images/320x180/38fc08d3-8427-4330-b42e-23e92744c146.jpg" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",CTV (India) (1080p) [1080p FHD]
+#EXTGRP:Music
+https://stream.ottlive.co.in/ctv/index.m3u8
+#EXTINF:-1 tvg-id="CumbiaMix.ar@HD" tvg-name="Cumbia Mix (720p)" tvg-logo="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6901dfd41a05195b77301d7b/b306e57e4_Logo-TV-C.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Cumbia Mix (720p) [720p HD]
+#EXTGRP:Music
+https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
+#EXTINF:-1 tvg-id="DanceFM.cl@SD" tvg-name="Dance FM (720p)" tvg-logo="https://i2.paste.pics/ff3e1e1045a1968dcdbcda3824a94eb3.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Dance FM (720p) [720p HD]
+#EXTGRP:Music
+https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
+#EXTINF:-1 tvg-id="DanceTelevision.nl@SD" tvg-name="Dance Television (1080p)" tvg-logo="https://pbs.twimg.com/profile_images/1268129322730127364/OJlQBZpS_400x400.jpg" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Dance Television (1080p) [1080p FHD]
+#EXTGRP:Music
+https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
+#EXTINF:-1 tvg-id="DanceHits80.ru@SD" tvg-name="DanceHits80" tvg-logo="https://i.imgur.com/uMw3kks.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",DanceHits80 [720p HD]
+#EXTGRP:Music
+http://dancehits80.denvs.ru:8080/index.m3u8
 #EXTINF:-1 tvg-id="DanceTVAlgorhythm.ee@SD" tvg-name="DanceTV Algorhythm (1080p)" tvg-logo="" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",DanceTV Algorhythm (1080p) [1080p FHD]
 #EXTGRP:Music
 https://m2b2.worldcast.tv:7443/dancetelevisionfour/dancetelevisionfour.m3u8
@@ -59,375 +260,96 @@ https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
 #EXTINF:-1 tvg-id="DanceTVTechnoWarehouse.ee@SD" tvg-name="DanceTV Techno Warehouse (1080p)" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/tw-logo-dqofMpknglzhuurr3HkwtzR7cqGZHj.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",DanceTV Techno Warehouse (1080p) [1080p FHD]
 #EXTGRP:Music
 https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8
+#EXTINF:-1 tvg-id="DASDING908.de@SD" tvg-name="DASDING 90.8 (720p)" tvg-logo="https://i.imgur.com/BmklHs8.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",DASDING 90.8 (720p) [720p HD]
+#EXTGRP:Music
+https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8
 #EXTINF:-1 tvg-id="DBMTV.fr@SD" tvg-name="DBM TV (1080p)" tvg-logo="https://i.imgur.com/ab6p2SW.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",DBM TV (1080p) [1080p FHD]
 #EXTGRP:Music
-https://edge14.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
+https://edge18.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
 #EXTINF:-1 tvg-id="DeluxeDance.de@SD" tvg-name="Deluxe Dance (1080p)" tvg-logo="https://i.imgur.com/Qu7t15Y.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Deluxe Dance (1080p) [1080p FHD]
 #EXTGRP:Music
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
+#EXTINF:-1 tvg-id="DeluxeLounge.de@SD" tvg-name="Deluxe Lounge (720p)" tvg-logo="https://i.imgur.com/pgCA35z.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Deluxe Lounge (720p) [720p HD]
+#EXTGRP:Music
+https://3b2e4bb903c844b19644082fd2c9c096.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/pegasus-prod/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a13efc-8884-7d2c-a39a-ecdd52e6cd82/sessions/e3d5c34f-dc58-403f-9b20-f2dd4e293581/master.m3u8?aws.sessionId=0dfca6c7-c396-4652-970e-cd910b66c59f&country=ch&ads:ifa=%7BPSID%7D&ads:optout=%7BTARGETOPT%7D&ads:app_name=%7BAPP_NAME%7D&ads:app_domain=%7BAPP_DOMAIN%7D&ads:consent=%7BTC_STRING%7D&ads:privacy_values=%7BPRIVACY_VALUES%7D&pegasus-channelId=01a0577d-32ff-75c3-9aef-ae144bb087f0&pegasus-liveEventsEnabled=true
 #EXTINF:-1 tvg-id="DeluxeRap.de@SD" tvg-name="Deluxe Rap (1080p)" tvg-logo="https://i.imgur.com/s3h67hx.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Deluxe Rap (1080p) [1080p FHD]
 #EXTGRP:Music
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
 #EXTINF:-1 tvg-id="DGRadio.au@HD" tvg-name="DG:Radio (1080p)" tvg-logo="https://cdn.dg.church/media/objects/tile-dgradio.jpg" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",DG:Radio (1080p) [1080p FHD]
 #EXTGRP:Music
 https://mdnb-us2.dg.church/683c0cb036885-1/index.m3u8
+#EXTINF:-1 tvg-id="DhoolTV.in@SD" tvg-name="Dhool TV (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DhoolTV.png" group-title="Music" tvg-country="INT" tvg-quality="SD",Dhool TV (576p) [SD]
+#EXTGRP:Music
+https://d1msejlow1t3l4.cloudfront.net/fta/subhartitv/playlist.m3u8
+#EXTINF:-1 tvg-id="DhoomMusic.in@SD" tvg-name="Dhoom Music (720p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DHOOM_MUSIC/images/LOGO_HD/image.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Dhoom Music (720p) [720p HD]
+#EXTGRP:Music
+https://cdn.pishow.tv/ott/live/1456/master.m3u8
+#EXTINF:-1 tvg-id="DiscoPoloMusic.pl@SD" tvg-name="Disco Polo Music (1080p)" tvg-logo="https://i.imgur.com/ZZbuTv7.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Disco Polo Music (1080p) [1080p FHD]
+#EXTGRP:Music
+http://185.227.34.179:8080/disco-polo-music/index.m3u8
+#EXTINF:-1 tvg-id="DMF.de@SD" tvg-name="DMF (1080p)" tvg-logo="https://i.imgur.com/sJaBU7X.jpeg" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",DMF (1080p) [1080p FHD]
+#EXTGRP:Music
+https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
+#EXTINF:-1 tvg-id="DreamTurk.tr@SD" tvg-name="Dream Turk (720p)" tvg-logo="https://i.imgur.com/vJ8VaZi.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Dream Turk (720p) [720p HD]
+#EXTGRP:Music
+https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
+#EXTINF:-1 tvg-id="DSTV.bg@SD" tvg-name="DSTV (Bulgaria) (614p)" tvg-logo="https://i.imgur.com/YMgzzkf.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",DSTV (Bulgaria) (614p) [720p HD]
+#EXTGRP:Music
+http://46.249.95.140:8081/hls/data.m3u8
+#EXTINF:-1 tvg-id="EBSMusika.us@SD" tvg-name="EBS Musika (720p)" tvg-logo="https://i.imgur.com/lSpplhD.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",EBS Musika (720p) [720p HD]
+#EXTGRP:Music
+https://rpn.bozztv.com/ebstv/ebsmusika/index.m3u8
+#EXTINF:-1 tvg-id="EcuaStereoRadioTV.ec@SD" tvg-name="Ecua Stereo Radio TV (720p)" tvg-logo="https://i.imgur.com/tnFZY5O.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Ecua Stereo Radio TV (720p) [720p HD]
+#EXTGRP:Music
+https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8
+#EXTINF:-1 tvg-id="ElRadio9090FM.eg@SD" tvg-name="El Radio 9090 FM (480p)" tvg-logo="https://www.9090.fm/images/logo.png" group-title="Music" tvg-country="INT" tvg-quality="SD",El Radio 9090 FM (480p) [SD]
+#EXTGRP:Music
+https://9090video.mobtada.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ElSolNetworkTV.ec@SD" tvg-name="El Sol Network TV" tvg-logo="https://i.imgur.com/TIH3zlP.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",El Sol Network TV [720p HD]
+#EXTGRP:Music
+https://streamtv.wnetwork.app/elsolnetworktv.m3u8
+#EXTINF:-1 tvg-id="EllinikosFM.gr@SD" tvg-name="Ellinikos FM (720p)" tvg-logo="https://i.ibb.co/y0ydCNB/unnamed-4.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Ellinikos FM (720p) [720p HD]
+#EXTGRP:Music
+https://rtmp.win:3603/live/ellinikosfmlive.m3u8
+#EXTINF:-1 tvg-id="EMITV.ro@SD" tvg-name="EMI TV (576i)" tvg-logo="https://i.imgur.com/B5zssCz.png" group-title="Music" tvg-country="INT" tvg-quality="SD",EMI TV (576i) [SD]
+#EXTGRP:Music
+https://hls01ns.antenaplay.ro/hls/emi-tv-sd/index.m3u8
+#EXTINF:-1 tvg-id="EnerGeekRadio.cl@SD" tvg-name="EnerGeek Radio (720p) [Geo-blocked]" tvg-logo="https://cdn.energeek.cl/logos/EG-Radio-2025_pfp.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",EnerGeek Radio (720p) [Geo-blocked] [720p HD]
+#EXTGRP:Music
+https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=IPTVgh26
 #EXTINF:-1 tvg-id="EpicMusic.in@Digital" tvg-name="Epic Music Digital (1080p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHOWBOX/images/LOGO_HD/image.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Epic Music Digital (1080p) [1080p FHD]
 #EXTGRP:Music
 https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8
-#EXTINF:-1 tvg-id="ETVBeats.in@HD" tvg-name="ETV Beats (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVBeats1.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",ETV Beats (1080p) [1080p FHD]
+#EXTINF:-1 tvg-id="EskaRockTV.pl@SD" tvg-name="Eska Rock TV (720p)" tvg-logo="https://i.imgur.com/o0Fg19Q.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Eska Rock TV (720p) [720p HD]
 #EXTGRP:Music
-https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
-#EXTINF:-1 tvg-id="ETVMusic.in@SD" tvg-name="ETV Music (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",ETV Music (1080p) [1080p FHD]
-#EXTGRP:Music
-https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
-#EXTINF:-1 tvg-id="FirstMusicChannel.by@SD" tvg-name="First Music Channel (1080p)" tvg-logo="https://i.imgur.com/YdyFJrl.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",First Music Channel (1080p) [1080p FHD]
-#EXTGRP:Music
-http://rtmp.one.by:1300
-#EXTINF:-1 tvg-id="FirstMusicChannelRussia.by@SD" tvg-name="First Music Channel Russia (1080p)" tvg-logo="https://i.imgur.com/rEo7nR1.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",First Music Channel Russia (1080p) [1080p FHD]
-#EXTGRP:Music
-http://rtmp.one.by:2300
-#EXTINF:-1 tvg-id="FunVision.be@SD" tvg-name="Fun Vision (1080p)" tvg-logo="https://i.imgur.com/AhkKr7Y.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Fun Vision (1080p) [1080p FHD]
-#EXTGRP:Music
-https://edge18.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
+http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_rock_tv/index.m3u8
 #EXTINF:-1 tvg-id="HareKrsnaMusic.in@SD" tvg-name="Hare Krsna Music (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Hare_Krsna_music.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Hare Krsna Music (1080p) [1080p FHD]
 #EXTGRP:Music
 https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkmusic/HKTV/HKMusic/playlist.m3u8
 #EXTINF:-1 tvg-id="HarmonyGospelMusicTV.us@SD" tvg-name="Harmony Gospel Music TV (1080p)" tvg-logo="https://i.imgur.com/iDiGBE3.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Harmony Gospel Music TV (1080p) [1080p FHD]
 #EXTGRP:Music
 https://tgn.bozztv.com/watc57/watc57-harmony/watc57-harmony/index.m3u8
-#EXTINF:-1 tvg-id="HindiHits.in@SD" tvg-name="Hindi Hits SD (1080p)" tvg-logo="https://i.ibb.co/SwWjbPSv/hindi-hits-hd.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Hindi Hits SD (1080p) [1080p FHD]
+#EXTINF:-1 tvg-id="EpicMusic.in@SD" tvg-name="like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Music",Epic Music (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHOWBOX/images/LOGO_HD/image.png" group-title="Music" tvg-country="INT" tvg-quality="SD",like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Music",Epic Music (576p) [SD]
 #EXTGRP:Music
-http://146.59.253.52:8080/hindihitshd/index.m3u8
-#EXTINF:-1 tvg-id="HypeRadioTV.cw@SD" tvg-name="Hype Radio TV (1080p)" tvg-logo="https://i.imgur.com/yYAW34T.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Hype Radio TV (1080p) [1080p FHD]
+https://fta.ektv.in/live/469/master.m3u8
+#EXTINF:-1 tvg-id="BOXTV.bg@SD" tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Music",BOX TV" tvg-logo="https://i.imgur.com/swFzesA.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Music",BOX TV [720p HD]
 #EXTGRP:Music
-https://stream.hyperadio.nl/tv/master.m3u8
-#EXTINF:-1 tvg-id="InfinitaTV.ec@SD" tvg-name="Infinita TV (1080p)" tvg-logo="https://i.imgur.com/1nHxdkR.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Infinita TV (1080p) [1080p FHD]
-#EXTGRP:Music
-https://s2.tvdatta.com:3753/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="KlapeiTambureTV.hr@SD" tvg-name="Klape i Tambure TV (1080p)" tvg-logo="https://i.imgur.com/sKj3dgc.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Klape i Tambure TV (1080p) [1080p FHD]
-#EXTGRP:Music
-https://stream.cmctv.hr:49998/kit/live.m3u8
-#EXTINF:-1 tvg-id="Kronehit.at@SD" tvg-name="Kronehit (1080p)" tvg-logo="https://i.imgur.com/dQJQv1X.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Kronehit (1080p) [1080p FHD]
-#EXTGRP:Music
-https://bitcdn-kronehit.bitmovin.com/v2/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="La100.ar@SD" tvg-name="La 100 (1080p)" tvg-logo="https://cloudfront-us-east-1.images.arcpublishing.com/radiomitre/CZJMM4BJVRFANO4VGMMYWSTEVE.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",La 100 (1080p) [1080p FHD]
-#EXTGRP:Music
-https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
-#EXTINF:-1 tvg-id="LaGranjaTV.cl@SD" tvg-name="La Granja TV (1080p)" tvg-logo="https://i.imgur.com/90luGab.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",La Granja TV (1080p) [1080p FHD]
-#EXTGRP:Music
-https://oracle.streaminghd.cl/8126/8126/playlist.m3u8
-#EXTINF:-1 tvg-id="Lausitzwelle.de@SD" tvg-name="Lausitzwelle (1080p)" tvg-logo="https://i.imgur.com/4kYF4bK.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Lausitzwelle (1080p) [1080p FHD]
-#EXTGRP:Music
-https://h056.video-stream-hosting.de/easycast11-live/_definst_/mp4:livestreamhd2/playlist.m3u8?ref=
-#EXTINF:-1 tvg-id="TraceAfrica.fr@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Africa (1080p)" tvg-logo="https://i.imgur.com/kPUkoS7.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Africa (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceAfrikora.fr@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Afrikora (1080p)" tvg-logo="https://i.imgur.com/CQDdnhp.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Afrikora (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/TERANGA_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceAyiti.fr@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Ayiti (1080p)" tvg-logo="https://i.imgur.com/KkJ6fet.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Ayiti (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/AYITI_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceBrazuca.fr@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Brazuca (1090p)" tvg-logo="https://i.imgur.com/DFBocPu.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Brazuca (1090p) [720p HD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/BRAZIL_sd/index.m3u8
-#EXTINF:-1 tvg-id="TraceCaribbean.fr@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Caribbean (1080p)" tvg-logo="https://i.imgur.com/ZHD7Vxy.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Caribbean (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceIvoire.fr@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Ivoire (1080p)" tvg-logo="https://i.imgur.com/W2l3rVx.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Ivoire (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/TRACE_IVOIRE_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceJama.fr@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Jama (1080p)" tvg-logo="https://i.imgur.com/pthX34m.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Jama (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/JAMA_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceKitoko.fr@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Kitoko (1080p)" tvg-logo="https://i.imgur.com/q6vkMrU.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Kitoko (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/KITOKO_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceLatina.fr@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Latina (1080p)" tvg-logo="https://i.imgur.com/CUVAi4u.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Latina (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/LATINA_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceMboa.fr@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Mboa (1080p)" tvg-logo="https://i.imgur.com/cYwkCj2.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Mboa (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/MBOA_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceMuzika.fr@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Muzika (1080p)" tvg-logo="https://i.imgur.com/xsEGIXO.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Muzika (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/MUZIKA_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceMziki.fr@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Mziki (1080p)" tvg-logo="https://i.imgur.com/l3X9Gg4.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Mziki (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/MZIKI_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceNaija.fr@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Naija (1080p)" tvg-logo="https://i.imgur.com/Rguekcp.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Naija (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/NAIJA_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceNgoma.fr@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Ngoma (1080p)" tvg-logo="https://www.hypresslive.com/wp-content/uploads/2025/12/9cf0931b-5e1e-16da-515a-bd203ca3c928-1536x1074.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Ngoma (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/AFRICA_EN_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceToca.fr@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Toca (1080p)" tvg-logo="https://i.imgur.com/6SpWnBR.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Toca (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/TOCA_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceUK.uk@HD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace UK (1080p)" tvg-logo="https://a.jsrdn.com/hls/23073/trace-uk/logo_20240627_183320_70.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace UK (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceUrban.fr@AfricaFranco" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Urban Africa Franco (1080p)" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Urban Africa Franco (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceUrban.fr@CaribbeanAndIndianOcean" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Urban Caribbean And Indian Ocean (1080p)" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Urban Caribbean And Indian Ocean (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/URBAN_DOM_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceUrban.fr@HD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Urban HD (1080p)" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Urban HD (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceUrban.fr@InternationalHD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Urban International HD (1080p)" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Urban International HD (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceUrban.fr@SouthernAfrica" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Urban Southern Africa (1080p)" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Urban Southern Africa (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/URBAN_SA_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceVanillaIslands.fr@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Vanilla Islands (1080p)" tvg-logo="https://i.imgur.com/ngF58fe.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Vanilla Islands (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/VANILLA_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceGospel.fr@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music;Religious",Trace Gospel (1080p)" tvg-logo="https://i.imgur.com/X0UmU3K.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music;Religious",Trace Gospel (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/GOSPEL_FR_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceGospel.fr@NigeriaandEastAfrica" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music;Religious",Trace Gospel Nigeria and East Africa (1080p)" tvg-logo="https://i.imgur.com/X0UmU3K.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music;Religious",Trace Gospel Nigeria and East Africa (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceGospel.fr@SouthernAfrica" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music;Religious",Trace Gospel Southern Africa (1080p)" tvg-logo="https://i.imgur.com/X0UmU3K.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music;Religious",Trace Gospel Southern Africa (1080p) [1080p FHD]
-#EXTGRP:Music
-https://channels.trace.plus/Traceprod/GOSPEL_SA_hd/index.m3u8
+http://213.91.179.28:8000/play/a0an
 #EXTINF:-1 tvg-id="LingkarTV.id@SD" tvg-name="Lingkar TV" tvg-logo="https://lingkartv.com/assets/img/logo-square.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Lingkar TV [720p HD]
 #EXTGRP:Music
 https://lingkartv.my.id/hls/lingkartv.m3u8
-#EXTINF:-1 tvg-id="Live99FM.bq@SD" tvg-name="Live99FM (1080p)" tvg-logo="https://i.imgur.com/U43UrQT.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Live99FM (1080p) [1080p FHD]
-#EXTGRP:Music
-https://media.streambrothers.com:1936/8014/8014/playlist.m3u8
-#EXTINF:-1 tvg-id="M6Music.fr@SD" tvg-name="M6 Music (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",M6 Music (1080p) [1080p FHD]
-#EXTGRP:Music
-https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="MadrasFMTV.gp@SD" tvg-name="Madras FM TV (1080p)" tvg-logo="https://i.imgur.com/spGg1CZ.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Madras FM TV (1080p) [1080p FHD]
-#EXTGRP:Music
-https://edge12.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8
-#EXTINF:-1 tvg-id="MakaoTV.do@SD" tvg-name="Makao TV (1080i)" tvg-logo="https://i.imgur.com/asD5y7i.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Makao TV (1080i) [720p HD]
-#EXTGRP:Music
-https://live.obslivestream.com/makaomux/index.m3u8
-#EXTINF:-1 tvg-id="MBCFM.ae@SD" tvg-name="MBC FM (1080p)" tvg-logo="https://i.imgur.com/lF8UxvR.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",MBC FM (1080p) [1080p FHD]
-#EXTGRP:Music
-https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8
-#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-name="MCM Top (1080p)" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",MCM Top (1080p) [1080p FHD]
-#EXTGRP:Music
-http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
-#EXTINF:-1 tvg-id="MemoriasdelCorazon.co@SD" tvg-name="Memorias del Corazon (1080p)" tvg-logo="https://i.imgur.com/sVLDzzM.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Memorias del Corazon (1080p) [1080p FHD]
-#EXTGRP:Music
-http://190.60.41.52:25000/play/a051/index.m3u8
-#EXTINF:-1 tvg-id="MemoriasTVClassic.co@SD" tvg-name="Memorias TV Classic (1080p)" tvg-logo="https://i.imgur.com/tLTQLnv.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Memorias TV Classic (1080p) [1080p FHD]
-#EXTGRP:Music
-http://190.60.41.52:25000/play/a050/index.m3u8
-#EXTINF:-1 tvg-id="MemoriasTVTropical.co@SD" tvg-name="Memorias TV Tropical (1080p)" tvg-logo="https://i.imgur.com/Y9GFDcV.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Memorias TV Tropical (1080p) [1080p FHD]
-#EXTGRP:Music
-http://190.60.41.52:25000/play/a055/index.m3u8
-#EXTINF:-1 tvg-id="Mezzo.fr@SD" tvg-name="Mezzo (1080p)" tvg-logo="https://i.imgur.com/auNdGeW.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Mezzo (1080p) [1080p FHD]
-#EXTGRP:Music
-http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
-#EXTINF:-1 tvg-id="MovieMusicbyStingray.ca@HD" tvg-name="Movie Music by Stingray (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Movie Music by Stingray (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="MTVBiggestPop.us@BR" tvg-name="MTV Biggest Pop BR (1080p)" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",MTV Biggest Pop BR (1080p) [1080p FHD]
-#EXTGRP:Music
-https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/6047fbdbbb776a0007e7f2ff/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjM0OWQxYzExLWEyNTMtNDdhMy1hNTZjLWM1N2RiZGIyN2FiNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJkODJhM2NiOC1mZTFiLTExZjEtYWI3YS1kMjcyYWY3OGFkODEiLCJjbGllbnRJUCI6IjE3Ny4xOTIuMjU1LjM4IiwiY2l0eSI6IlJpbyBEZSBKYW5laXJvIiwicG9zdGFsQ29kZSI6IjIxNTQ1LTI3MCIsImNvdW50cnkiOiJCUiIsImRtYSI6MCwiYWN0aXZlUmVnaW9uIjoiQlIiLCJkZXZpY2VMYXQiOi0yMi44NDAwMDAxNTI1ODc4OSwiZGV2aWNlTG9uIjotNDMuMzQwMDAwMTUyNTg3ODksInByZWZlcnJlZExhbmd1YWdlIjoiZW4iLCJkZXZpY2VUeXBlIjoid2ViIiwiZGV2aWNlVmVyc2lvbiI6IjEyMi4wLjAiLCJkZXZpY2VNYWtlIjoiY2hyb21lIiwiZGV2aWNlTW9kZWwiOiJ3ZWIiLCJhcHBOYW1lIjoid2ViIiwiYXBwVmVyc2lvbiI6IjkuMjAuMC04OTI1ODI5MDI2NDgzODUxNWUyNjRmNWIwNTFiN2MxNjAyYTU4NDgyIiwiY2xpZW50SUQiOiI5YWE5ZGJlMy0yZGY2LTRjYTMtOTE5Yy1kMmRlNjI0NDQ4YTkiLCJjbUF1ZGllbmNlSUQiOiIiLCJpc0NsaWVudEROVCI6ZmFsc2UsInVzZXJJRCI6IiIsImxvZ0xldmVsIjoiREVGQVVMVCIsInRpbWVab25lIjoiQW1lcmljYS9TYW9fUGF1bG8iLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJIbHNOZ1ZvZCI6eyJlbmFibGVkIjp0cnVlfX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiOWFhOWRiZTMtMmRmNi00Y2EzLTkxOWMtZDJkZTYyNDQ0OGE5IiwiZndWY0lEMkNvcHBhIjoiOWFhOWRiZTMtMmRmNi00Y2EzLTkxOWMtZDJkZTYyNDQ0OGE5IiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiI5YWE5ZGJlMy0yZGY2LTRjYTMtOTE5Yy1kMmRlNjI0NDQ4YTkiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDIwLDEwMDIxLDEwMDIzLDEwMDA5LDEwMDEzLDEwMDE0LDEwMDE2LDEwMDIyLDEwMDAwLDEwMDE1In19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk3OTUzMDk2OTQxLCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6QlI6T1dGaE9XUmlaVE10TW1SbU5pMDBZMkV6TFRreE9XTXRaREprWlRZeU5EUTBPR0U1IiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODAzOTQ5NywiaWF0IjoxNzk3OTUzMDk3LCJqdGkiOiI3YWVlMzAwMS03ODljLTQ1YTAtOTFlYy02ZGZlYWNiMmUxNGMifQ.jSSxgE6QT1sg1pZKHURJdbfanDEIWDttzLLEMSihxm8&includeExtendedEvents=true
-#EXTINF:-1 tvg-id="MTVBiggestPop.us@CA" tvg-name="MTV Biggest Pop CA (1080p)" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",MTV Biggest Pop CA (1080p) [1080p FHD]
-#EXTGRP:Music
-https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/65410176770cf1000866bf31/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjM0OWQxYzExLWEyNTMtNDdhMy1hNTZjLWM1N2RiZGIyN2FiNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJmMGVlYWEzYy1mZTM0LTExZjEtYWI3YS1kMjcyYWY3OGFkODEiLCJjbGllbnRJUCI6IjE5Mi4yMDYuMTUxLjEzMSIsImNpdHkiOiJUb3JvbnRvIiwicG9zdGFsQ29kZSI6Im01diAwczgiLCJjb3VudHJ5IjoiQ0EiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkNBIiwiZGV2aWNlTGF0Ijo0My42NTAwMDE1MjU4Nzg5MDYsImRldmljZUxvbiI6LTc5LjM3OTk5NzI1MzQxNzk3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiOTE2MzU5MDItZGQ2Yy00Y2Y1LTkyYmQtOWRmNDYzY2U1Mzg1IiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvVG9yb250byIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6IjkxNjM1OTAyLWRkNmMtNGNmNS05MmJkLTlkZjQ2M2NlNTM4NSIsImZ3VmNJRDJDb3BwYSI6IjkxNjM1OTAyLWRkNmMtNGNmNS05MmJkLTlkZjQ2M2NlNTM4NSIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiOTE2MzU5MDItZGQ2Yy00Y2Y1LTkyYmQtOWRmNDYzY2U1Mzg1IiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSwxMDM1LDEwMTUiLCJfZndfM1BfVUlEIjoiSURMOkFub08ycjluenNieFpOWDh3QjBJZjRYVVBMVktfbzZXakR4N0N6QW1JZ1hPWjVUMjVFZERWRFEyMXJ5Xzdpck5WSDFYcnBQM1hFd2dtVm91MV9YVnJZa3pwWWZfN2xBMExLcTBIbzJ1QWxjY01Ha3hOU2I1cWF1dXNvLUhIbUdhenVoSS1GTjdfaTdaU25zbFVMMHZ0OElQeGJZMUpkSUlLRWVYTWM2V1ZMb1kyYWZzZmQzYWVaQmFNTHg1OTdYZzQ5ZWVBMUZKTmF3NzhGbVY0NnM0Q0t0QXJnSE5UUVotWnlDamhpM0RDY0xpTERKSTQxWlcwRUV4NS1NRGI4OXN6UFNCSTJadDJvYm5mMnlndEJuSThZUzRudkFwTHBLdEpNMXBmbHNqdENKQlpWaVVPTXFEalNMUG01UEl1RUgxNl9LR0VTQ0xYQUF0RlRrV2ZiUERhTkpIVFRwSVNGblRqbFVyMnJBU3pBLGNvbm5lY3RpZDpUV1pTVXphZlN3clYweVFMV2xRbnhxcHN1MlRsN0toV2JWQXdGSTlBVGpyclNzdWxmY2VERXZ6cC1jbjVzcXZKazU5d0gwanJYSHJfVExBbUw5WlNXdyxVSUQyOkE0QUFBRk1FMjczc1FxdXpfM2JaVFdxWnR4ajNZell1LTgxRnNaR2pYR0Y2MWZSS0tuSFBzNHZtVURhMjY5RkpNU0FwSnROdG5ZN0UtZzdZaWVrTzBHNDVSeFZNRlVZa24zZjV6NkJMMVU0N1RqNGtyV25ld0NyTkdHdzhLN1NldTlqeVVKaThRMVh2Y0NOLTBISks0ZVJpcFEzYUZqUHItSTF6M3JJamVFb01hRnNleURaVmtuQXRIUHQzSTVlenRxaFJCTmI4ZVNrd0x1bjA0SUlDaEM4Q3dBIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk3OTYzODc1OTEyLCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6Q0E6T1RFMk16VTVNREl0WkdRMll5MDBZMlkxTFRreVltUXRPV1JtTkRZelkyVTFNemcxIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODA1MDI3NiwiaWF0IjoxNzk3OTYzODc2LCJqdGkiOiI3NjRiYTUzNC0xYjk2LTQyODQtYWMwNC1hMjFjMjdjOTUwMDUifQ.dwyLhJLl96IX1GIMs3mU4a11jtIq6LEaUtjDG6dW_oo&includeExtendedEvents=true
-#EXTINF:-1 tvg-id="MTVSpankinNew.us@CA" tvg-name="MTV Spankin' New CA (1080p)" tvg-logo="https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",MTV Spankin' New CA (1080p) [1080p FHD]
-#EXTGRP:Music
-https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/6541010f770cf1000866be98/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjM0OWQxYzExLWEyNTMtNDdhMy1hNTZjLWM1N2RiZGIyN2FiNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI0MGY3NDBmNi1mZTAzLTExZjEtYTFhYi0zMmM2NjI3ZDU1ZTYiLCJjbGllbnRJUCI6IjE5Mi4yMDYuMTUxLjEzMSIsImNpdHkiOiJUb3JvbnRvIiwicG9zdGFsQ29kZSI6Im01diAwczgiLCJjb3VudHJ5IjoiQ0EiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkNBIiwiZGV2aWNlTGF0Ijo0My42NTAwMDE1MjU4Nzg5MDYsImRldmljZUxvbiI6LTc5LjM3OTk5NzI1MzQxNzk3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiNzUyNzYyMGYtOTk0ZC00MTFlLThiOGUtM2VkMDMwZTMyYTg5IiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvVG9yb250byIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6Ijc1Mjc2MjBmLTk5NGQtNDExZS04YjhlLTNlZDAzMGUzMmE4OSIsImZ3VmNJRDJDb3BwYSI6Ijc1Mjc2MjBmLTk5NGQtNDExZS04YjhlLTNlZDAzMGUzMmE4OSIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiNzUyNzYyMGYtOTk0ZC00MTFlLThiOGUtM2VkMDMwZTMyYTg5IiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSwxMDM1LDEwMTUiLCJfZndfM1BfVUlEIjoiSURMOkFub08ycjluenNieFpOWDh3QjBJZjRYVVBMVktfbzZXakR4N0N6QW1JZ1hPWjVUMjVFZERWRFEyMXJ5Xzdpck5WSDFYcnBQM1hFd2dtVm91MV9YVnJZa3pwWWZfN2xBMExLcTBIbzJ1QWxjY01Ha3hOU2I1cWF1dXNvLUhIbUdhenVoSS1GTjdfaTdaU25zbFVMMHZ0OElQeGJZMUpkSUlLRWVYTWM2V1ZMb1kyYWZzZmQzYWVaQmFNTHg1OTdYZzQ5ZWVBMUZKTmF3NzhGbVY0NnM0Q0t0QXJnSE5UUVotWnlDamhpM0RDY0xpTERKSTQxWlcwRUV4NS1NRGI4OXN6UFNCSTJadDJvYm5mMnlndEJuSThZUzRudkFwTHBLdEpNMXBmbHNqdENKQlpWaVVPTXFEalNMUG01UEl1RUgxNl9LR0VTQ0xYQUF0RlRrV2ZiUERhTkpIVFRwSVNGblRqbFVyMnJBU3pBLGNvbm5lY3RpZDpUV1pTVXphZlN3clYweVFMV2xRbnhxcHN1MlRsN0toV2JWQXdGSTlBVGpyclNzdWxmY2VERXZ6cC1jbjVzcXZKazU5d0gwanJYSHJfVExBbUw5WlNXdyxVSUQyOkE0QUFBRk1FMjczc1FxdXpfM2JaVFdxWnR4ajNZell1LTgxRnNaR2pYR0Y2MWZSS0tuSFBzNHZtVURhMjY5RkpNU0FwSnROdG5ZN0UtZzdZaWVrTzBHNDVSeFZNRlVZa24zZjV6NkJMMVU0N1RqNGtyV25ld0NyTkdHdzhLN1NldTlqeVVKaThRMVh2Y0NOLTBISks0ZVJpcFEzYUZqUHItSTF6M3JJamVFb01hRnNleURaVmtuQXRIUHQzSTVlenRxaFJCTmI4ZVNrd0x1bjA0SUlDaEM4Q3dBIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk3OTQyNTM1MzQ5LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6Q0E6TnpVeU56WXlNR1l0T1RrMFpDMDBNVEZsTFRoaU9HVXRNMlZrTURNd1pUTXlZVGc1IiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODAyODkzNSwiaWF0IjoxNzk3OTQyNTM1LCJqdGkiOiI1NDdiOTc4ZC03YmE5LTQzNTktYWRkYi03ZDJiZDgzNWJjNGEifQ.8VtoB-yCLeU5NMLFwnvgCoow9oA1Y1zxVE6thmmhHeQ&includeExtendedEvents=true
 #EXTINF:-1 tvg-id="MuzSoyuz.ru@SD" tvg-name="Muz Soyuz (576p)" tvg-logo="https://i.imgur.com/Puk1Bhx.png" group-title="Music" tvg-country="INT" tvg-quality="SD",Muz Soyuz (576p) [SD]
 #EXTGRP:Music
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
-#EXTINF:-1 tvg-id="MuzangalaTV.ao@SD" tvg-name="Muzangala TV (1080p)" tvg-logo="https://i.imgur.com/fBeaJoS.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Muzangala TV (1080p) [1080p FHD]
-#EXTGRP:Music
-https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8
-#EXTINF:-1 tvg-id="NHBollyRaga.in@HD" tvg-name="NH BollyRaga (1080p)" tvg-logo="https://i.ibb.co/BKB9mv1K/NH-Bolly-Raga.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",NH BollyRaga (1080p) [1080p FHD]
-#EXTGRP:Music
-https://d3q7boydbwbbm0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-herfuyvo6swzh/BollyRaga_IN.m3u8?ads.ads_cdn=cf&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.cdn=cf&ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.private1=%7BPRIVATE1%7D&ads.service_id=IN460001373&ads.ssai_vendor=SSSLIVE&pb_type=pb-herfuyvo6swzh_cloudfront_mediatailor
-#EXTINF:-1 tvg-id="Now80s.uk@SD" tvg-name="Now 80s (1080p)" tvg-logo="https://i.imgur.com/YyPnMeB.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Now 80s (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lightningnow80-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="OndaValenciaTV.es@SD" tvg-name="Onda Valencia TV (720p)" tvg-logo="https://i.imgur.com/6HxLUQd.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Onda Valencia TV (720p) [720p HD]
 #EXTGRP:Music
 https://cloudvideo.servers10.com:8081/8116/index.m3u8
-#EXTINF:-1 tvg-id="OxygenMusic.hu@HD" tvg-name="Oxygen Music (1080p)" tvg-logo="https://oxygenmusic.hu/static/media/logo.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Oxygen Music (1080p) [1080p FHD]
-#EXTGRP:Music
-https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
-#EXTINF:-1 tvg-id="PalMundoFM.cl@SD" tvg-name="PalMundo FM (1080p)" tvg-logo="https://cdn.m3u.cl/logo/1803_PalMundo_FM.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",PalMundo FM (1080p) [1080p FHD]
-#EXTGRP:Music
-https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/hd.m3u8
-#EXTINF:-1 tvg-id="PanikTV.gr@SD" tvg-name="Panik TV (1080p)" tvg-logo="https://i.imgur.com/13C3CPr.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Panik TV (1080p) [1080p FHD]
-#EXTGRP:Music
-https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
-#EXTINF:-1 tvg-id="Pauta.cl@SD" tvg-name="Pauta (1080p)" tvg-logo="https://i.imgur.com/UAKLJAt.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Pauta (1080p) [1080p FHD]
-#EXTGRP:Music
-https://jireh-6-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/pautatv/pautatv.smil/playlist.m3u8?dpssid=2119ecd6ea13d7fabd0c22fd&sid=708b380678af261d5f39c57c&ndvc=1
-#EXTINF:-1 tvg-id="Pequeradio.es@SD" tvg-name="Pequeradio (1080p)" tvg-logo="https://i.imgur.com/BNqZwxS.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Pequeradio (1080p) [1080p FHD]
-#EXTGRP:Music
-https://vps-9f1e2662.vps.ovh.net/hls/antenitatv.m3u8
 #EXTINF:-1 tvg-id="PleasantProgramming.us@HD" tvg-name="Pleasant Programming (1080p)" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Pleasant Programming (1080p) [1080p FHD]
 #EXTGRP:Music
 https://hls.botflix.tv/pleasant-programming/index.m3u8
-#EXTINF:-1 tvg-id="PunjabiHits.in@SD" tvg-name="Punjabi Hits (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/s143691_ld_h15_aa.png?lock=720x540" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Punjabi Hits (1080p) [1080p FHD]
-#EXTGRP:Music
-https://legitpro.co.in/punjabihits/punjabihits/index.m3u8
-#EXTINF:-1 tvg-id="QelloConcertsbyStingray.ca@SD" tvg-name="Qello Concerts by Stingray (1080p)" tvg-logo="https://i.imgur.com/IRyFTWq.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Qello Concerts by Stingray (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="QwestTV.fr@SD" tvg-name="Qwest TV (1080p)" tvg-logo="https://i.imgur.com/DjgNNHK.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Qwest TV (1080p) [1080p FHD]
-#EXTGRP:Music
-https://rakutenaa-qwestjazz-rakuten-7enhv.amagi.tv/playlist/rakutenAA-qwestjazz-rakuten/playlist.m3u8
-#EXTINF:-1 tvg-id="QwestTVJazzBeyond.fr@SD" tvg-name="Qwest TV Jazz & Beyond (1080p)" tvg-logo="https://i.imgur.com/89yWH5L.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Qwest TV Jazz & Beyond (1080p) [1080p FHD]
-#EXTGRP:Music
-https://samsungau-qwestjazz-samsungtv-zw2jc.amagi.tv/playlist/samsungau-qwestjazz-samsungtv/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioCapitalTiVu.it@HD" tvg-name="Radio Capital TiVu (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/it/3/38/Radio_Capital_logo_%282020%29.svg" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Radio Capital TiVu (720p) [720p HD]
 #EXTGRP:Music
-https://streamcdnb4-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
-#EXTINF:-1 tvg-id="RADIODISCOuntTV.ch@SD" tvg-name="RADIO DISCOunt TV (1080p)" tvg-logo="https://i.imgur.com/ScNYMmx.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",RADIO DISCOunt TV (1080p) [1080p FHD]
-#EXTGRP:Music
-https://585b674743bbb.streamlock.net/9030/9030/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioFantastica989FMTulcan.ec@SD" tvg-name="Radio Fantastica 98.9 FM Tulcan (1080p)" tvg-logo="https://i.imgur.com/mpcIbrH.jpg" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Radio Fantastica 98.9 FM Tulcan (1080p) [1080p FHD]
-#EXTGRP:Music
-http://190.107.232.9:8082/livestream/stream.m3u8
-#EXTINF:-1 tvg-id="RadioFMMundoQuito.ec@SD" tvg-name="Radio FM Mundo Quito (1080p)" tvg-logo="https://i.imgur.com/1nNnYQO.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Radio FM Mundo Quito (1080p) [1080p FHD]
-#EXTGRP:Music
-https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioPuntoRojo897FMGuayaquil.ec@SD" tvg-name="Radio Punto Rojo 89.7 FM Guayaquil (1080p)" tvg-logo="https://i.imgur.com/x98pulH.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Radio Punto Rojo 89.7 FM Guayaquil (1080p) [1080p FHD]
-#EXTGRP:Music
-https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioRocafuerteTV.ec@SD" tvg-name="Radio Rocafuerte TV (1080p)" tvg-logo="https://i.imgur.com/GPoIN7H.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Radio Rocafuerte TV (1080p) [1080p FHD]
-#EXTGRP:Music
-https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8
-#EXTINF:-1 tvg-id="RadiolaTV.co@SD" tvg-name="Radiola TV (1080p)" tvg-logo="https://i.imgur.com/3AXjotA.jpg" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Radiola TV (1080p) [1080p FHD]
-#EXTGRP:Music
-http://158.172.217.18:8000/play/a01k/index.m3u8
-#EXTINF:-1 tvg-id="RajMusixTamil.in@SD" tvg-name="Raj Musix Tamil (1080p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_MUSIX_TAMIL/images/LOGO_HD/image.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Raj Musix Tamil (1080p) [1080p FHD]
-#EXTGRP:Music
-https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8
-#EXTINF:-1 tvg-id="RTVVida.es@SD" tvg-name="RTV Vida (1080p)" tvg-logo="https://i.imgur.com/EqUfEAh.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",RTV Vida (1080p) [1080p FHD]
-#EXTGRP:Music
-https://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8
-#EXTINF:-1 tvg-id="RumbaTV.co@SD" tvg-name="Rumba TV (1080p)" tvg-logo="https://i.imgur.com/WtVpWwI.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Rumba TV (1080p) [1080p FHD]
-#EXTGRP:Music
-http://38.134.250.110:8000/play/a01p/index.m3u8
-#EXTINF:-1 tvg-id="SalsaGordaTelevision.co@SD" tvg-name="Salsa Gorda Television (1080p)" tvg-logo="https://i.imgur.com/3IhYd7G.jpg" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Salsa Gorda Television (1080p) [1080p FHD]
-#EXTGRP:Music
-https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8
+https://streamcdng21-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
 #EXTINF:-1 tvg-id="SpiritTV.us@SD" tvg-name="Spirit TV (720p)" tvg-logo="https://i.imgur.com/yCp6vXz.png" group-title="Music" tvg-country="INT" tvg-quality="720p HD",Spirit TV (720p) [720p HD]
 #EXTGRP:Music
 https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
-#EXTINF:-1 tvg-id="StingrayAlternative.ca@SD" tvg-name="Stingray Alternative (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Alternative (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayCityscapes.ca@HD" tvg-name="Stingray Cityscapes (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Cityscapes (1080p) [1080p FHD]
-#EXTGRP:Music
-https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 tvg-id="StingrayClassicRock.ca@SD" tvg-name="Stingray Classic Rock (1080p)" tvg-logo="https://i.imgur.com/FBgu8yB.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Classic Rock (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayClassica.ca@SD" tvg-name="Stingray Classica (1080p)" tvg-logo="https://i.imgur.com/nh1k5RC.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Classica (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayCozyCafe.ca@HD" tvg-name="Stingray Cozy Cafe (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PtqqxxfI0SgHcNO5YJqxdufqnVtPFwpDvQ&s" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Cozy Cafe (1080p) [1080p FHD]
-#EXTGRP:Music
-https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 tvg-id="StingrayDJAZZ.ca@SD" tvg-name="Stingray DJAZZ (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Stingray_Djazz.png/960px-Stingray_Djazz.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray DJAZZ (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayEasyListening.ca@SD" tvg-name="Stingray Easy Listening (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Easy Listening (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayEverything80s.ca@SD" tvg-name="Stingray Everything '80s (1080p)" tvg-logo="https://i.imgur.com/6E3wYrb.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Everything '80s (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayFlashback70s.ca@SD" tvg-name="Stingray Flashback 70's (1080p)" tvg-logo="https://i.imgur.com/jf5C9QF.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Flashback 70's (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayHitList.ca@SD" tvg-name="Stingray Hit List (1080p)" tvg-logo="https://i.imgur.com/lgpIwId.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Hit List (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayHolidayHits.ca@SD" tvg-name="Stingray Holiday Hits (1080p)" tvg-logo="https://i.imgur.com/4xVVKH8.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Holiday Hits (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayHolidayscapes.ca@HD" tvg-name="Stingray Holidayscapes (1080p)" tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F9cb4b15c-8244-4499-ae2c-9a92d4cdff6d%2F13895_SHS_Plex_Logos_Holidays_1500x1000_Dark-Background.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Holidayscapes (1080p) [1080p FHD]
-#EXTGRP:Music
-https://d10cyxntpn0bwm.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="StingrayHotCountry.ca@SD" tvg-name="Stingray Hot Country (1080p)" tvg-logo="https://i.imgur.com/PZhxyIT.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Hot Country (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayJukeboxOldies.ca@SD" tvg-name="Stingray Jukebox Oldies (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Jukebox Oldies (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayKaraoke.ca@SD" tvg-name="Stingray Karaoke (1080p)" tvg-logo="https://i.imgur.com/9TLTLS3.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Karaoke (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayNaturescape.ca@SD" tvg-name="Stingray Naturescape (1080p)" tvg-logo="https://i.imgur.com/882kd90.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Naturescape (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayNothinBut90s.ca@SD" tvg-name="Stingray Nothin' But 90s (1080p)" tvg-logo="https://i.imgur.com/Tq3I0po.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Nothin' But 90s (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayRomanceLatino.ca@SD" tvg-name="Stingray Romance Latino (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Romance Latino (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingraySmoothJazz.ca@SD" tvg-name="Stingray Smooth Jazz (1080p)" tvg-logo="https://i.imgur.com/h1DsOzH.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Smooth Jazz (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingraySoulStorm.ca@SD" tvg-name="Stingray Soul Storm (1080p)" tvg-logo="https://i.imgur.com/dU1KC3f.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Soul Storm (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayStargaze.ca@HD" tvg-name="Stingray Stargaze (1080p)" tvg-logo="https://www.stingray.com/wp-content/uploads/2026/01/stargaze_logo_200x98.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Stargaze (1080p) [1080p FHD]
-#EXTGRP:Music
-https://aka-live1050.delivery.roku.com/e315a33c-9101-4e32-b6ee-34fdc2988e17/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 tvg-id="StingrayTheSpa.ca@SD" tvg-name="Stingray The Spa (1080p)" tvg-logo="https://i.imgur.com/ywAN923.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray The Spa (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayTikTokRadio.ca@HD" tvg-name="Stingray TikTok Radio (1080p)" tvg-logo="https://www.stingray.com/wp-content/uploads/2024/12/tiktok-radio_logo-new2.svg" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray TikTok Radio (1080p) [1080p FHD]
-#EXTGRP:Music
-https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?ads.xumo_channelId=88814594
-#EXTINF:-1 tvg-id="StingrayTodaysKPop.ca@SD" tvg-name="Stingray Today's K-Pop (1080p)" tvg-logo="https://i.imgur.com/mMbntB5.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Today's K-Pop (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayTodaysLatinPop.ca@SD" tvg-name="Stingray Today's Latin Pop (1080p)" tvg-logo="https://i.imgur.com/Os3kRRP.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Stingray Today's Latin Pop (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StuBru.be@SD" tvg-name="StuBru (1080p)" tvg-logo="https://i.ibb.co/y0TcsXw/512px-VRT-Stu-Bru-logo-svg.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",StuBru (1080p) [1080p FHD]
-#EXTGRP:Music
-https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.m3u8
-#EXTINF:-1 tvg-id="TMA.gp@SD" tvg-name="TMA (1080p)" tvg-logo="https://i.imgur.com/1iOAl2j.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",TMA (1080p) [1080p FHD]
-#EXTGRP:Music
-http://hls.tmacaraibes.com/live/index.m3u8
-#EXTINF:-1 tvg-id="TraceBrazuca.fr@HD" tvg-name="Trace Brazuca HD (1080p)" tvg-logo="https://i.imgur.com/DFBocPu.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Trace Brazuca HD (1080p) [1080p FHD]
-#EXTGRP:Music
-https://amg01131-tracetv-tracebrazuca-samsungbr-rfenz.amagi.tv/playlist/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
-#EXTINF:-1 tvg-id="TraceUrban.fr@SD" tvg-name="Trace Urban (1080p)" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Trace Urban (1080p) [1080p FHD]
-#EXTGRP:Music
-https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBozsikeHamburgHD.de@HD" tvg-name="TV Bozsike Hamburg HD (1080p)" tvg-logo="https://radiobozsike.com/img/icons/android-chrome-512x512.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",TV Bozsike Hamburg HD (1080p) [1080p FHD]
-#EXTGRP:Music
-https://rtmp.radiobozsike.com/hls/stream1.m3u8
-#EXTINF:-1 tvg-id="TVOMIX.es@HD" tvg-name="TVOMIX (1080p)" tvg-logo="https://ugc.production.linktr.ee/7ef61237-c46d-456b-afe3-a42ef49a979e_Mejorado2.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",TVOMIX (1080p) [1080p FHD]
-#EXTGRP:Music
-https://cloud.tvomix.com/TVOMIX/index.m3u8
-#EXTINF:-1 tvg-id="VClassicTV.cl@SD" tvg-name="V Classic TV (1080p)" tvg-logo="https://i.imgur.com/WIACJSy.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",V Classic TV (1080p) [1080p FHD]
-#EXTGRP:Music
-http://186.148.196.100:8000/play/a02z
-#EXTINF:-1 tvg-id="VevoLatino.us@SD" tvg-name="Vevo Latino (1080p)" tvg-logo="https://i.imgur.com/D7SwmuB.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Vevo Latino (1080p) [1080p FHD]
-#EXTGRP:Music
-https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="VevoPop.us@SD" tvg-name="Vevo Pop (1080p)" tvg-logo="https://i.imgur.com/dZHktKR.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Vevo Pop (1080p) [1080p FHD]
-#EXTGRP:Music
-https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
-#EXTINF:-1 tvg-id="VMLatino.cr@SD" tvg-name="VM Latino (1080p)" tvg-logo="https://i.imgur.com/Dvo1b82.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",VM Latino (1080p) [1080p FHD]
-#EXTGRP:Music
-http://45.163.139.42:8000/play/a03d/index.m3u8
-#EXTINF:-1 tvg-id="VolksmusikTV.de@SD" tvg-name="Volksmusik TV (1080p)" tvg-logo="https://i.imgur.com/EsWuCJ3.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Volksmusik TV (1080p) [1080p FHD]
-#EXTGRP:Music
-https://vmtv.iptv-playoutcenter.de/vmtv/vmtv1/playlist.m3u8
-#EXTINF:-1 tvg-id="YoMTV.us@CA" tvg-name="Yo! MTV CA (1080p)" tvg-logo="https://images.pluto.tv/channels/654102ed770cf1000866c307/colorLogoPNG.png" group-title="Music" tvg-country="INT" tvg-quality="1080p FHD",Yo! MTV CA (1080p) [1080p FHD]
-#EXTGRP:Music
-https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/654102ed770cf1000866c307/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjM0OWQxYzExLWEyNTMtNDdhMy1hNTZjLWM1N2RiZGIyN2FiNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI0MGZkY2ViNC1mZTAzLTExZjEtYmFjNS0wNjI0NTkxNTgzOGEiLCJjbGllbnRJUCI6IjE5Mi4yMDYuMTUxLjEzMSIsImNpdHkiOiJUb3JvbnRvIiwicG9zdGFsQ29kZSI6Im01diAwczgiLCJjb3VudHJ5IjoiQ0EiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkNBIiwiZGV2aWNlTGF0Ijo0My42NTAwMDE1MjU4Nzg5MDYsImRldmljZUxvbiI6LTc5LjM3OTk5NzI1MzQxNzk3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiYWRkZWJkNjgtNTAyNy00MjM3LThlMjAtNzRjYTg4MjU5MWRiIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvVG9yb250byIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6ImFkZGViZDY4LTUwMjctNDIzNy04ZTIwLTc0Y2E4ODI1OTFkYiIsImZ3VmNJRDJDb3BwYSI6ImFkZGViZDY4LTUwMjctNDIzNy04ZTIwLTc0Y2E4ODI1OTFkYiIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiYWRkZWJkNjgtNTAyNy00MjM3LThlMjAtNzRjYTg4MjU5MWRiIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSwxMDM1LDEwMTUiLCJfZndfM1BfVUlEIjoiSURMOkFub08ycjluenNieFpOWDh3QjBJZjRYVVBMVktfbzZXakR4N0N6QW1JZ1hPWjVUMjVFZERWRFEyMXJ5Xzdpck5WSDFYcnBQM1hFd2dtVm91MV9YVnJZa3pwWWZfN2xBMExLcTBIbzJ1QWxjY01Ha3hOU2I1cWF1dXNvLUhIbUdhenVoSS1GTjdfaTdaU25zbFVMMHZ0OElQeGJZMUpkSUlLRWVYTWM2V1ZMb1kyYWZzZmQzYWVaQmFNTHg1OTdYZzQ5ZWVBMUZKTmF3NzhGbVY0NnM0Q0t0QXJnSE5UUVotWnlDamhpM0RDY0xpTERKSTQxWlcwRUV4NS1NRGI4OXN6UFNCSTJadDJvYm5mMnlndEJuSThZUzRudkFwTHBLdEpNMXBmbHNqdENKQlpWaVVPTXFEalNMUG01UEl1RUgxNl9LR0VTQ0xYQUF0RlRrV2ZiUERhTkpIVFRwSVNGblRqbFVyMnJBU3pBLGNvbm5lY3RpZDpUV1pTVXphZlN3clYweVFMV2xRbnhxcHN1MlRsN0toV2JWQXdGSTlBVGpyclNzdWxmY2VERXZ6cC1jbjVzcXZKazU5d0gwanJYSHJfVExBbUw5WlNXdyxVSUQyOkE0QUFBRk1FMjczc1FxdXpfM2JaVFdxWnR4ajNZell1LTgxRnNaR2pYR0Y2MWZSS0tuSFBzNHZtVURhMjY5RkpNU0FwSnROdG5ZN0UtZzdZaWVrTzBHNDVSeFZNRlVZa24zZjV6NkJMMVU0N1RqNGtyV25ld0NyTkdHdzhLN1NldTlqeVVKaThRMVh2Y0NOLTBISks0ZVJpcFEzYUZqUHItSTF6M3JJamVFb01hRnNleURaVmtuQXRIUHQzSTVlenRxaFJCTmI4ZVNrd0x1bjA0SUlDaEM4Q3dBIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk3OTQyNTM1MzkyLCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6Q0E6WVdSa1pXSmtOamd0TlRBeU55MDBNak0zTFRobE1qQXROelJqWVRnNE1qVTVNV1JpIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODAyODkzNSwiaWF0IjoxNzk3OTQyNTM1LCJqdGkiOiI4YjgwMjllMy0yNDY0LTRhMDMtOGI2OC0xMWQyZWE4MDBiMGQifQ.v0dyrWmrmL-3kHvi00vbb5HYLDVQuROUgGwHPTKli8Y&includeExtendedEvents=true

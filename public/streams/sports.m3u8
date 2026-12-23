@@ -2,6 +2,9 @@
 #PLAYLIST:Free IPTV - Sports
 #EXT-X-VERSION:3
 
+#EXTINF:-1 tvg-id="30AGolfKingdom.us@SD" tvg-name="30A Golf Kingdom (720p)" tvg-logo="https://i.imgur.com/Lv53nh4.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",30A Golf Kingdom (720p) [720p HD]
+#EXTGRP:Sports
+https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1 tvg-id="5Gold.il@SD" tvg-name="5Gold (1080p)" tvg-logo="https://i.imgur.com/zFLRfXh.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",5Gold (1080p) [1080p FHD]
 #EXTGRP:Sports
 https://n-121-6.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
@@ -14,21 +17,222 @@ https://n-121-11.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.liv
 #EXTINF:-1 tvg-id="5Plus.il@SD" tvg-name="5Plus (1080p)" tvg-logo="https://i.imgur.com/L3RA9Lv.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",5Plus (1080p) [1080p FHD]
 #EXTGRP:Sports
 https://n-121-12.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="5Sport.il@SD" tvg-name="5Sport" tvg-logo="https://i.imgur.com/dRVsB89.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",5Sport [720p HD]
+#EXTGRP:Sports
+https://n-121-4.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="5Sport4K.il@SD" tvg-name="5Sport 4K (1080p)" tvg-logo="https://i.imgur.com/Msfhpqd.png" group-title="Sports" tvg-country="INT" tvg-quality="4K UHD",5Sport 4K (1080p) [4K UHD]
 #EXTGRP:Sports
 https://n-121-11.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="5Stars.il@SD" tvg-name="5Stars (1080p)" tvg-logo="https://i.imgur.com/IQtAKIa.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",5Stars (1080p) [1080p FHD]
 #EXTGRP:Sports
 https://n-121-7.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="ASpor.tr@SD" tvg-name="A Spor SD (1080p)" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",A Spor SD (1080p) [1080p FHD]
+#EXTGRP:Sports
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+#EXTINF:-1 tvg-id="ACCDigitalNetwork.us@SD" tvg-name="ACC Digital Network (1080p)" tvg-logo="https://i.imgur.com/V6Kaqha.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",ACC Digital Network (1080p) [1080p FHD]
+#EXTGRP:Sports
+https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ACCNetwork.us@SD" tvg-name="ACC Network (1080p)" tvg-logo="https://i.imgur.com/TpCkbkT.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",ACC Network (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
 #EXTINF:-1 tvg-id="ACISportTV.it@SD" tvg-name="ACI Sport TV SD (1080p)" tvg-logo="https://i.imgur.com/U8cHMOt.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",ACI Sport TV SD (1080p) [1080p FHD]
 #EXTGRP:Sports
 https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
+#EXTINF:-1 tvg-id="ACLCornholeTV.us@SD" tvg-name="ACL Cornhole TV (1080p)" tvg-logo="https://i.imgur.com/lBIq2ZD.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",ACL Cornhole TV (1080p) [1080p FHD]
+#EXTGRP:Sports
+https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
+#EXTINF:-1 tvg-id="AlIraqiaSport.iq@SD" tvg-name="Al Iraqia Sport (720p)" tvg-logo="https://i.imgur.com/DrrlxTO.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",Al Iraqia Sport (720p) [720p HD]
+#EXTGRP:Sports
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
+#EXTINF:-1 tvg-id="AlkassEight.qa@SD" tvg-name="Alkass Eight (1080p)" tvg-logo="https://i.imgur.com/ADQkn9l.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Alkass Eight (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
+#EXTINF:-1 tvg-id="AlkassFive.qa@SD" tvg-name="Alkass Five (1080p)" tvg-logo="https://i.imgur.com/6RGNGsM.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Alkass Five (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8
+#EXTINF:-1 tvg-id="AlkassFour.qa@SD" tvg-name="Alkass Four (1080p)" tvg-logo="https://i.imgur.com/iDL65Wu.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Alkass Four (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
+#EXTINF:-1 tvg-id="AlkassNine.qa@SD" tvg-name="Alkass Nine (1080p)" tvg-logo="https://i.imgur.com/HZmyKrS.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Alkass Nine (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
+#EXTINF:-1 tvg-id="AlkassOne.qa@SD" tvg-name="Alkass One (1080p)" tvg-logo="https://i.imgur.com/10mmlha.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Alkass One (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
+#EXTINF:-1 tvg-id="AlkassSeven.qa@SD" tvg-name="Alkass Seven (1080p)" tvg-logo="https://i.imgur.com/3eyHP3S.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Alkass Seven (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
+#EXTINF:-1 tvg-id="AlkassSHOOF.qa@SD" tvg-name="Alkass SHOOF (1080p)" tvg-logo="https://shoof.alkass.net/assets/images/shoof.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Alkass SHOOF (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
+#EXTINF:-1 tvg-id="AlkassSHOOF2.qa@SD" tvg-name="Alkass SHOOF 2 (720p)" tvg-logo="https://shoof.alkass.net/assets/images/shoof2.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",Alkass SHOOF 2 (720p) [720p HD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
+#EXTINF:-1 tvg-id="AlkassSHOOF3.qa@SD" tvg-name="Alkass SHOOF 3 (1080p)" tvg-logo="https://shoof.alkass.net/assets/images/shoof3.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Alkass SHOOF 3 (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8
+#EXTINF:-1 tvg-id="AlkassSix.qa@SD" tvg-name="Alkass Six (1080p)" tvg-logo="https://i.imgur.com/CrPSPSC.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Alkass Six (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
+#EXTINF:-1 tvg-id="AlkassTen.qa@SD" tvg-name="Alkass Ten (1080p)" tvg-logo="https://i.imgur.com/zbWYks3.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Alkass Ten (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
+#EXTINF:-1 tvg-id="AlkassThree.qa@SD" tvg-name="Alkass Three (1080p)" tvg-logo="https://i.imgur.com/d57BdFh.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Alkass Three (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
+#EXTINF:-1 tvg-id="AlkassTwo.qa@SD" tvg-name="Alkass Two (1080p)" tvg-logo="https://i.imgur.com/8w61kFX.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Alkass Two (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
 #EXTINF:-1 tvg-id="AmericaSports.ar@SD" tvg-name="America Sports (1080p)" tvg-logo="https://i.imgur.com/GOQ9zOI.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",America Sports (1080p) [1080p FHD]
 #EXTGRP:Sports
 http://200.50.155.180:8010/play/a0h0d/index.m3u8
+#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us@SD" tvg-name="American Ninja Warrior (1080p)" tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",American Ninja Warrior (1080p) [1080p FHD]
+#EXTGRP:Sports
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
+#EXTINF:-1 tvg-id="AntenaPlayEvents.ro@SD" tvg-name="AntenaPlay Events (576p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/87/Antena_Play_symbol_white_2022.svg/revision/latest/scale-to-width-down/1000?cb=20251128201145" group-title="Sports" tvg-country="INT" tvg-quality="SD",AntenaPlay Events (576p) [SD]
+#EXTGRP:Sports
+https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8
+#EXTINF:-1 tvg-id="Arena4.hu@SD" tvg-name="Arena4" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/Arena4_2026.svg/revision/latest?cb=20260903130954" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",Arena4 [720p HD]
+#EXTGRP:Sports
+http://88.212.7.14/live/arena4/index.m3u8
+#EXTINF:-1 tvg-id="Arryadia.ma@SD" tvg-name="Arryadia (720p)" tvg-logo="https://i.imgur.com/XjzK3gZ.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",Arryadia (720p) [720p HD]
+#EXTGRP:Sports
+http://149.100.11.252:8000/play/a065/index.m3u8
+#EXTINF:-1 tvg-id="AS3SportTV.ve@SD" tvg-name="AS3 Sport TV (1080p)" tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",AS3 Sport TV (1080p) [1080p FHD]
+#EXTGRP:Sports
+https://streamtv.as3sport.online:3394/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="AstrahanRuSport.ru@SD" tvg-name="Astrahan.Ru Sport (720p)" tvg-logo="https://i.imgur.com/BKaEtqL.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",Astrahan.Ru Sport (720p) [720p HD]
+#EXTGRP:Sports
+https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
+#EXTINF:-1 tvg-id="ATGLive.se@SD" tvg-name="ATG Live (720p)" tvg-logo="https://i.imgur.com/bPWFXkL.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",ATG Live (720p) [720p HD]
+#EXTGRP:Sports
+https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8
+#EXTINF:-1 tvg-id="BahrainSports1.bh@SD" tvg-name="Bahrain Sports 1 (720p)" tvg-logo="https://i.imgur.com/fBpLsbC.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",Bahrain Sports 1 (720p) [720p HD]
+#EXTGRP:Sports
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+#EXTINF:-1 tvg-id="BahrainSports2.bh@SD" tvg-name="Bahrain Sports 2 (720p)" tvg-logo="https://i.imgur.com/ZkuZmIo.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",Bahrain Sports 2 (720p) [720p HD]
+#EXTGRP:Sports
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
+#EXTINF:-1 tvg-id="beINSports.qa@MENA" tvg-name="beIN Sports (720p)" tvg-logo="https://i.imgur.com/RLrMBlm.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",beIN Sports (720p) [720p HD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports1.qa@MENA" tvg-name="beIN Sports 1 (720p)" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",beIN Sports 1 (720p) [720p HD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports1.qa@France" tvg-name="beIN Sports 1 France (1080p)" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",beIN Sports 1 France (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports1Turk.tr@SD" tvg-name="beIN Sports 1 Turk (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",beIN Sports 1 Turk (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
+#EXTINF:-1 tvg-id="beINSports2.qa@MENA" tvg-name="beIN Sports 2 (720p)" tvg-logo="https://i.imgur.com/vUJZSvs.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",beIN Sports 2 (720p) [720p HD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports2Turk.tr@SD" tvg-name="beIN Sports 2 Turk (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/40/BeinSports2.svg/revision/latest?cb=20230910185720" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",beIN Sports 2 Turk (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
+#EXTINF:-1 tvg-id="beINSports3.qa@MENA" tvg-name="beIN Sports 3 (720p)" tvg-logo="https://i.imgur.com/UYSMao3.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",beIN Sports 3 (720p) [720p HD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports3Turk.tr@SD" tvg-name="beIN Sports 3 Turk (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/1000?cb=20251213114000" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",beIN Sports 3 Turk (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
+#EXTINF:-1 tvg-id="beINSports4.qa@MENA" tvg-name="beIN Sports 4 (1080p)" tvg-logo="https://i.imgur.com/vwAgJNi.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",beIN Sports 4 (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports4Turk.tr@SD" tvg-name="beIN Sports 4 Turk (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/96/Logo_bein_sports_4.png/revision/latest/scale-to-width-down/1000?cb=20251213115820" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",beIN Sports 4 Turk (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
+#EXTINF:-1 tvg-id="beINSports5.qa@MENA" tvg-name="beIN Sports 5 (1080p)" tvg-logo="https://i.imgur.com/2Rha5aY.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",beIN Sports 5 (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports6.qa@MENA" tvg-name="beIN Sports 6 (1080p)" tvg-logo="https://i.imgur.com/0wBdLYb.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",beIN Sports 6 (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports7.qa@MENA" tvg-name="beIN Sports 7 (1080p)" tvg-logo="https://i.imgur.com/iODFwZi.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",beIN Sports 7 (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports8.qa@MENA" tvg-name="beIN Sports 8 (1080p)" tvg-logo="https://i.imgur.com/CaFEyVn.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",beIN Sports 8 (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsEnglish1.qa@SD" tvg-name="beIN Sports English 1 (1080p)" tvg-logo="https://i.imgur.com/uqVwDrB.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",beIN Sports English 1 (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsNews.qa@SD" tvg-name="beIN Sports News (1080p)" tvg-logo="https://i.imgur.com/ZNjQzR5.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",beIN Sports News (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
+#EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-name="beIN SPORTS XTRA (1080p)" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",beIN SPORTS XTRA (1080p) [1080p FHD]
+#EXTGRP:Sports
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra1.qa@SD" tvg-name="beIN Sports Xtra 1 (1080p)" tvg-logo="https://i.imgur.com/O9lTxQA.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",beIN Sports Xtra 1 (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra2.qa@SD" tvg-name="beIN Sports Xtra 2 (1080p)" tvg-logo="https://i.imgur.com/08Y2CW1.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",beIN Sports Xtra 2 (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra3.qa@SD" tvg-name="beIN Sports Xtra 3 (1080p)" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",beIN Sports Xtra 3 (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra4.qa@SD" tvg-name="beIN Sports Xtra 4 (720p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclZPKBJ19uLwHVtsdzc0a_SMaxHne7MiyG8KRmB-FlkPwiEMF6YXpp5pG&s=10" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",beIN Sports Xtra 4 (720p) [720p HD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra5.qa@SD" tvg-name="beIN Sports Xtra 5 (720p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkp6IxRtgjtowTSi2Kc4dwr7IQTWeksc74Dhwczn7xmHUdLtK78r_lVA&s=10" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",beIN Sports Xtra 5 (720p) [720p HD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra6.qa@SD" tvg-name="beIN Sports Xtra 6 (720p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTgsn6DAZ83OYm60D1GTM45z_7Gwg3Mj7hz-SXQ7kCF2bZOx2ZrOo4LnE&s=10" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",beIN Sports Xtra 6 (720p) [720p HD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra7.qa@SD" tvg-name="beIN Sports Xtra 7 (720p)" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_07_bein.com_.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",beIN Sports Xtra 7 (720p) [720p HD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra8.qa@SD" tvg-name="beIN Sports Xtra 8 (720p)" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_08_Bein.com_.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",beIN Sports Xtra 8 (720p) [720p HD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra9.qa@SD" tvg-name="beIN Sports Xtra 9 (720p)" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",beIN Sports Xtra 9 (720p) [720p HD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us@SD" tvg-name="beIN SPORTS XTRA en Espanol (1080p)" tvg-logo="https://i.imgur.com/V562tpO.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",beIN SPORTS XTRA en Espanol (1080p) [1080p FHD]
+#EXTGRP:Sports
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+#EXTINF:-1 tvg-id="Belarus5.by@SD" tvg-name="Belarus-5 (1080p)" tvg-logo="https://i.imgur.com/NJsRFud.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Belarus-5 (1080p) [1080p FHD]
+#EXTGRP:Sports
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="BellatorMMA.us@SD" tvg-name="Bellator MMA" tvg-logo="https://i.imgur.com/VBKoLHk.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",Bellator MMA [720p HD]
+#EXTGRP:Sports
+https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/5ebc8688f3697d00072f7cf8/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjM0OWQxYzExLWEyNTMtNDdhMy1hNTZjLWM1N2RiZGIyN2FiNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJmMTIwZmY1Yi1mZTM0LTExZjEtYjEzYi1iNjQ2YjMzNDEyMGIiLCJjbGllbnRJUCI6IjE4NS4yMzYuMjAwLjE3MiIsImNpdHkiOiJMb3MgQW5nZWxlcyIsInBvc3RhbENvZGUiOiI5MDAxMSIsImNvdW50cnkiOiJVUyIsImRtYSI6ODAzLCJhY3RpdmVSZWdpb24iOiJVUyIsImRldmljZUxhdCI6MzQuMDA5OTk4MzIxNTMzMiwiZGV2aWNlTG9uIjotMTE4LjI2MDAwMjEzNjIzMDQ3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiZWQwZGZhNDUtNzAxOS00NDg0LWE4MjYtZDllNWZlZjRhNTU1IiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTG9zX0FuZ2VsZXMiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7ImFkTG9hZCI6eyJjb2hvcnQiOiIifSwibXVsdGlBdWRpbyI6eyJlbmFibGVkIjp0cnVlfSwibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6ImVkMGRmYTQ1LTcwMTktNDQ4NC1hODI2LWQ5ZTVmZWY0YTU1NSIsImZ3VmNJRDJDb3BwYSI6ImVkMGRmYTQ1LTcwMTktNDQ4NC1hODI2LWQ5ZTVmZWY0YTU1NSIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiZWQwZGZhNDUtNzAxOS00NDg0LWE4MjYtZDllNWZlZjRhNTU1IiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiIiwiX2Z3XzNQX1VJRCI6IiIsImZtc19ydWxlaWQiOiIxMDAwMCwxMDAwOSJ9fSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5Nzk2Mzg3NjI0MiwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlVTOlpXUXdaR1poTkRVdE56QXhPUzAwTkRnMExXRTRNall0WkRsbE5XWmxaalJoTlRVMSIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTgwNTAyNzYsImlhdCI6MTc5Nzk2Mzg3NiwianRpIjoiYTUzZTE0ODktYjFlYy00NzhlLTk5YTctOTBkODUzNWY1YjYyIn0.Y9n5CzBBTdenbeZ338KD0OZG-v1ucpWkzcfuTNveM3s&includeExtendedEvents=true
+#EXTINF:-1 tvg-id="BicolorPlus.pe@SD" tvg-name="Bicolor+ (720p)" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",Bicolor+ (720p) [720p HD]
+#EXTGRP:Sports
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="BicolorPlusPremium2.pe@SD" tvg-name="Bicolor+ Premium 2 (720p)" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_640_360.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",Bicolor+ Premium 2 (720p) [720p HD]
+#EXTGRP:Sports
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="BicolorPlusPremium3.pe@SD" tvg-name="Bicolor+ Premium 3 (720p)" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194198636/d91910da3254_640_360.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",Bicolor+ Premium 3 (720p) [720p HD]
+#EXTGRP:Sports
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="BicolorPlusPremium.pe@SD" tvg-name="Bicolor+ Premium [Geo-blocked]" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790183086681/1dff7002a22a_640_360.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",Bicolor+ Premium [Geo-blocked] [720p HD]
+#EXTGRP:Sports
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8
+#EXTINF:-1 tvg-id="BigTenNetwork.us@SD" tvg-name="Big Ten Network (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Big Ten Network (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8
+#EXTINF:-1 tvg-id="BilliardTV.us@SD" tvg-name="Billiard TV (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/BZijfKh.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Billiard TV (1080p) [Geo-blocked] [1080p FHD]
+#EXTGRP:Sports
+https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
+#EXTINF:-1 tvg-id="BrondbyTV.se@DK" tvg-name="Brondby TV" tvg-logo="https://images.pluto.tv/channels/685029cda1e091e16ff57fc8/colorLogoPNG_1750246109707.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",Brondby TV [720p HD]
+#EXTGRP:Sports
+https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/685029cda1e091e16ff57fc8/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjM0OWQxYzExLWEyNTMtNDdhMy1hNTZjLWM1N2RiZGIyN2FiNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJjMDRkZDA2Ny1mZTRlLTExZjEtYWE0Yy0wNjQxODdiMjg4MDMiLCJjbGllbnRJUCI6IjE5Mi4zNi4yNy43IiwiY2l0eSI6IkNvcGVuaGFnZW4iLCJwb3N0YWxDb2RlIjoiMTA1MCIsImNvdW50cnkiOiJESyIsImRtYSI6MCwiYWN0aXZlUmVnaW9uIjoiREsiLCJkZXZpY2VMYXQiOjU1LjY4MDAwMDMwNTE3NTc4LCJkZXZpY2VMb24iOjEyLjU5MDAwMDE1MjU4Nzg5LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiZGI0NDA4YWEtYWU1OC00ZjE1LWI2ZjUtZWQxYzBmNmIyZWY2IiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkV1cm9wZS9Db3BlbmhhZ2VuIiwic2VydmVyU2lkZUFkcyI6ZmFsc2UsImUyZUJlYWNvbnMiOmZhbHNlLCJmZWF0dXJlcyI6eyJtdWx0aVBvZEFkcyI6eyJjb2hvcnQiOiIiLCJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6ImRiNDQwOGFhLWFlNTgtNGYxNS1iNmY1LWVkMWMwZjZiMmVmNiIsImZ3VmNJRDJDb3BwYSI6ImRiNDQwOGFhLWFlNTgtNGYxNS1iNmY1LWVkMWMwZjZiMmVmNiIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiZGI0NDA4YWEtYWU1OC00ZjE1LWI2ZjUtZWQxYzBmNmIyZWY2IiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiIiwiX2Z3XzNQX1VJRCI6IiIsImZtc19ydWxlaWQiOiIxMDAxMywxMDAxNCwxMDAxNSwxMDAyMCwxMDAyMSwxMDAyMiwxMDAyMywxMDAwMCwxMDAwOSwxMDAxNiwxMDAyNSJ9fSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5Nzk3NDk2MTI0MiwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOkRLOlpHSTBOREE0WVdFdFlXVTFPQzAwWmpFMUxXSTJaalV0WldReFl6Qm1ObUl5WldZMiIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTgwNjEzNjEsImlhdCI6MTc5Nzk3NDk2MSwianRpIjoiNWM3M2IyN2EtMTA3Zi00NzQwLTg4MDItMjU4OGNlM2FkMzZmIn0.WXuwf9vFG95ARtimOCGr_jS8qrUZz8QHuJAZ3vCrngA&includeExtendedEvents=true
+#EXTINF:-1 tvg-id="CanalShowsport.ar@SD" tvg-name="Canal Showsport (720p)" tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",Canal Showsport (720p) [720p HD]
+#EXTGRP:Sports
+https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
 #EXTINF:-1 tvg-id="CanalPlusFoot.fr@SD" tvg-name="Canal+ Foot (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Canal+ Foot (1080p) [1080p FHD]
 #EXTGRP:Sports
 http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
+#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us@SD" tvg-name="CBS Sports Golazo Network (720p)" tvg-logo="https://i.imgur.com/eMjutHS.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",CBS Sports Golazo Network (720p) [720p HD]
+#EXTGRP:Sports
+https://dai.google.com/linear/hls/pa/event/7f3Wv6f7QEKfQna22jHqLQ/stream/a6aaac05-f97f-43dc-b9d6-f4e92bde6a2e:DLS/master.m3u8
+#EXTINF:-1 tvg-id="CBSSportsHQ.us@SD" tvg-name="CBS Sports HQ (720p)" tvg-logo="https://i.imgur.com/q8BENJg.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",CBS Sports HQ (720p) [720p HD]
+#EXTGRP:Sports
+https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/5e9f2c05172a0f0007db4786/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjM0OWQxYzExLWEyNTMtNDdhMy1hNTZjLWM1N2RiZGIyN2FiNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiIzM2JhMmZhYi1mZTgwLTExZjEtOWI4NS1mZTdmN2NmMWM5OWMiLCJjbGllbnRJUCI6IjE4NS4yMzYuMjAwLjE3MiIsImNpdHkiOiJMb3MgQW5nZWxlcyIsInBvc3RhbENvZGUiOiI5MDAxMSIsImNvdW50cnkiOiJVUyIsImRtYSI6ODAzLCJhY3RpdmVSZWdpb24iOiJVUyIsImRldmljZUxhdCI6MzQuMDA5OTk4MzIxNTMzMiwiZGV2aWNlTG9uIjotMTE4LjI2MDAwMjEzNjIzMDQ3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiZDNkODA5NjEtMzJkYS00ZjRhLWE5ODUtNzk1MzBjMTZiOTFmIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTG9zX0FuZ2VsZXMiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7ImFkTG9hZCI6eyJjb2hvcnQiOiIifSwibXVsdGlBdWRpbyI6eyJlbmFibGVkIjp0cnVlfSwibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6ImQzZDgwOTYxLTMyZGEtNGY0YS1hOTg1LTc5NTMwYzE2YjkxZiIsImZ3VmNJRDJDb3BwYSI6ImQzZDgwOTYxLTMyZGEtNGY0YS1hOTg1LTc5NTMwYzE2YjkxZiIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiZDNkODA5NjEtMzJkYS00ZjRhLWE5ODUtNzk1MzBjMTZiOTFmIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiIiwiX2Z3XzNQX1VJRCI6IiIsImZtc19ydWxlaWQiOiIxMDAwMCwxMDAwOSJ9fSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5Nzk5NjIwMDIzMCwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlVTOlpETmtPREE1TmpFdE16SmtZUzAwWmpSaExXRTVPRFV0TnprMU16QmpNVFppT1RGbSIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTgwODI2MDAsImlhdCI6MTc5Nzk5NjIwMCwianRpIjoiMDBhZDVkMjAtYzFiNC00Yjk3LWEyN2UtYmVjOTFkNTU5ZGUyIn0.x2gaz9Xh-qJZHhuLbKdnDB90zlyO2_14bLe82QavapM&includeExtendedEvents=true
 #EXTINF:-1 tvg-id="CCTV16.cn@HD" tvg-name="CCTV-16 HD (1080p)" tvg-logo="https://i.imgur.com/ZzV6JQp.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",CCTV-16 HD (1080p) [1080p FHD]
 #EXTGRP:Sports
 http://74.91.26.218:82/live/cctv16hd.m3u8
@@ -37,193 +241,85 @@ http://74.91.26.218:82/live/cctv16hd.m3u8
 http://cdn5.163189.xyz/163189/cctv5p
 #EXTINF:-1 tvg-id="CCTVBilliards.cn@HD" tvg-name="CCTV-Billiards (1080p)" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",CCTV-Billiards (1080p) [1080p FHD]
 #EXTGRP:Sports
-http://173.208.177.34:82/live/ystq.m3u8?jsbt=1797979637&jsbk=98783c1f840a2a15282327f32af9c479
+http://199.168.97.90:82/live/ystq.m3u8?jsbt=1798001940&jsbk=9fd596c8185300c7cbb0ff28d0742be2
 #EXTINF:-1 tvg-id="CCTVGolfTennis.cn@HD" tvg-name="CCTV-Golf & Tennis (1080p)" tvg-logo="https://i.imgur.com/iqJJTmH.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",CCTV-Golf & Tennis (1080p) [1080p FHD]
 #EXTGRP:Sports
-http://107.150.55.138:88/applive/102.m3u8?u=20.102.216.204&t=1797979638&k=5257dbe2b1c87c55bc9f0baebadc01b8&a=zjstream1
+http://204.12.207.154:82/live/gefwq.m3u8?jsbt=1798001940&jsbk=165993096c3ab431bdc1af2ff257d501
+#EXTINF:-1 tvg-id="CCTVStormFootball.cn@HD" tvg-name="CCTV-Storm Football (1080p)" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",CCTV-Storm Football (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://173.208.128.194:82/live/fyzq.m3u8?jsbt=1798001940&jsbk=9526673223580c2c3dd418dff8be94ec
 #EXTINF:-1 tvg-id="ClaroSports.mx@SD" tvg-name="Claro Sports (1080p)" tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Claro Sports (1080p) [1080p FHD]
 #EXTGRP:Sports
 http://45.171.64.30:6060/play/a00w/index.m3u8
 #EXTINF:-1 tvg-id="CricketGold.au@SD" tvg-name="Cricket Gold (1080p)" tvg-logo="https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Cricket Gold (1080p) [1080p FHD]
 #EXTGRP:Sports
 https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
+#EXTINF:-1 tvg-id="CRTV.cl@SD" tvg-name="CRTV (Chile) (720p)" tvg-logo="https://i2.paste.pics/bf68b159547597c39574aec9dd7c626a.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",CRTV (Chile) (720p) [720p HD]
+#EXTGRP:Sports
+https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8
+#EXTINF:-1 tvg-id="CRTVSportsandEntertainment.cm@SD" tvg-name="CRTV Sports and Entertainment SD (360p)" tvg-logo="https://i.imgur.com/DiIei9F.png" group-title="Sports" tvg-country="INT" tvg-quality="SD",CRTV Sports and Entertainment SD (360p) [SD]
+#EXTGRP:Sports
+https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8
+#EXTINF:-1 tvg-id="CTSport.cz@SD" tvg-name="CT Sport (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/%C4%8CT_sport_logo.png/960px-%C4%8CT_sport_logo.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",CT Sport (720p) [720p HD]
+#EXTGRP:Sports
+http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
+#EXTINF:-1 tvg-id="DAZN1.uk@Spain" tvg-name="DAZN 1 Spain" tvg-logo="https://i.imgur.com/2Z2EmZF.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",DAZN 1 Spain [720p HD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
+#EXTINF:-1 tvg-id="DAZN3.uk@Spain" tvg-name="DAZN 3 Spain (1080p)" tvg-logo="https://i.imgur.com/2rXsq2m.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",DAZN 3 Spain (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
+#EXTINF:-1 tvg-id="DAZNCombat.uk@SD" tvg-name="DAZN Combat (684p)" tvg-logo="https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",DAZN Combat (684p) [720p HD]
+#EXTGRP:Sports
+https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/64d626ac9b414d000820e2fc/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjM0OWQxYzExLWEyNTMtNDdhMy1hNTZjLWM1N2RiZGIyN2FiNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI2NTYyMDAxMi1mZTM1LTExZjEtYWMzYy05ZTcyMWRiZmQyZmIiLCJjbGllbnRJUCI6IjE3Ni4zMS44NC4yNDkiLCJjaXR5IjoiUm91YmFpeCIsInBvc3RhbENvZGUiOiI1OTEwMCIsImNvdW50cnkiOiJGUiIsImRtYSI6MCwiYWN0aXZlUmVnaW9uIjoiRlIiLCJkZXZpY2VMYXQiOjUwLjY4OTk5ODYyNjcwODk4NCwiZGV2aWNlTG9uIjozLjE4MDAwMDA2Njc1NzIwMiwicHJlZmVycmVkTGFuZ3VhZ2UiOiJlbiIsImRldmljZVR5cGUiOiJ3ZWIiLCJkZXZpY2VWZXJzaW9uIjoiMTIyLjAuMCIsImRldmljZU1ha2UiOiJjaHJvbWUiLCJkZXZpY2VNb2RlbCI6IndlYiIsImFwcE5hbWUiOiJ3ZWIiLCJhcHBWZXJzaW9uIjoiOS4yMC4wLTg5MjU4MjkwMjY0ODM4NTE1ZTI2NGY1YjA1MWI3YzE2MDJhNTg0ODIiLCJjbGllbnRJRCI6IjU0MmZmYjYyLWQ4YmQtNDAxOC04MjBiLTExMjQ1NjIxNDY5YSIsImNtQXVkaWVuY2VJRCI6IiIsImlzQ2xpZW50RE5UIjpmYWxzZSwidXNlcklEIjoiIiwibG9nTGV2ZWwiOiJERUZBVUxUIiwidGltZVpvbmUiOiJFdXJvcGUvUGFyaXMiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJIbHNOZ1ZvZCI6eyJlbmFibGVkIjp0cnVlfX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiNTQyZmZiNjItZDhiZC00MDE4LTgyMGItMTEyNDU2MjE0NjlhIiwiZndWY0lEMkNvcHBhIjoiNTQyZmZiNjItZDhiZC00MDE4LTgyMGItMTEyNDU2MjE0NjlhIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiI1NDJmZmI2Mi1kOGJkLTQwMTgtODIwYi0xMTI0NTYyMTQ2OWEiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDEzLDEwMDE0LDEwMDE2LDEwMDIxLDEwMDIzLDEwMDI1LDEwMDA5LDEwMDE1LDEwMDIwLDEwMDIyIn19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk3OTY0MDcxMjgzLCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6RlI6TlRReVptWmlOakl0WkRoaVpDMDBNREU0TFRneU1HSXRNVEV5TkRVMk1qRTBOamxoIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODA1MDQ3MSwiaWF0IjoxNzk3OTY0MDcxLCJqdGkiOiIxN2JmOTM4NS04OGUyLTRmNjAtYWQwMC1jOTc4NWE5NGU2YjcifQ.MHpWVXXt1BNAN8c1MIQb1fBaWpoP7z3-_m_ihQU2Bj4&includeExtendedEvents=true
+#EXTINF:-1 tvg-id="DAZNDartsxPlutoTV.de@DACH" tvg-name="DAZN Darts x Pluto TV" tvg-logo="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",DAZN Darts x Pluto TV [720p HD]
+#EXTGRP:Sports
+https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/64b67f0424ade50008a3be17/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjM0OWQxYzExLWEyNTMtNDdhMy1hNTZjLWM1N2RiZGIyN2FiNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI1N2I1YzJiZi1mZTgwLTExZjEtYTkyNC0wYTZlOGFiM2E1ZjYiLCJjbGllbnRJUCI6IjIxNy45NC4xODQuNjYiLCJjaXR5IjoiRHJhZ2UiLCJwb3N0YWxDb2RlIjoiMjE0MjMiLCJjb3VudHJ5IjoiREUiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkRFIiwiZGV2aWNlTGF0Ijo1My4zNjAwMDA2MTAzNTE1NiwiZGV2aWNlTG9uIjoxMC4yMjAwMDAyNjcwMjg4MDksInByZWZlcnJlZExhbmd1YWdlIjoiZW4iLCJkZXZpY2VUeXBlIjoid2ViIiwiZGV2aWNlVmVyc2lvbiI6IjEyMi4wLjAiLCJkZXZpY2VNYWtlIjoiY2hyb21lIiwiZGV2aWNlTW9kZWwiOiJ3ZWIiLCJhcHBOYW1lIjoid2ViIiwiYXBwVmVyc2lvbiI6IjkuMjAuMC04OTI1ODI5MDI2NDgzODUxNWUyNjRmNWIwNTFiN2MxNjAyYTU4NDgyIiwiY2xpZW50SUQiOiI5NGFjMzkwYS02NjRlLTQ0MmEtYjdmNS1iYmRkMTI1NGZkMTciLCJjbUF1ZGllbmNlSUQiOiIiLCJpc0NsaWVudEROVCI6ZmFsc2UsInVzZXJJRCI6IiIsImxvZ0xldmVsIjoiREVGQVVMVCIsInRpbWVab25lIjoiRXVyb3BlL0JlcmxpbiIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVyQWRTZXNzaW9uRXZlbnQiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVyRGFzaE5nIjp7ImppdFBhY2siOiJyZXBhY2tKaXQsZGVjcnlwdCJ9LCJzdGl0Y2hlckhsc05nIjp7ImRlbXV4ZWRBdWRpbyI6ImppdCJ9LCJzdGl0Y2hlckhsc05nVmxsIjp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckhsc05nVm9kIjp7ImVuYWJsZWQiOnRydWV9fSwiZm1zUGFyYW1zIjp7ImZ3VmNJRDIiOiI5NGFjMzkwYS02NjRlLTQ0MmEtYjdmNS1iYmRkMTI1NGZkMTciLCJmd1ZjSUQyQ29wcGEiOiI5NGFjMzkwYS02NjRlLTQ0MmEtYjdmNS1iYmRkMTI1NGZkMTciLCJjdXN0b21QYXJhbXMiOnsiZm1zX2xpdmVyYW1wX2lkbCI6IiIsImZtc19lbWFpbGhhc2giOiIiLCJmbXNfc3Vic2NyaWJlcmlkIjoiIiwiZm1zX2lmYSI6IiIsImZtc19pZGZ2IjoiIiwiZm1zX3VzZXJpZCI6Ijk0YWMzOTBhLTY2NGUtNDQyYS1iN2Y1LWJiZGQxMjU0ZmQxNyIsImZtc192Y2lkMnR5cGUiOiJ1c2VyaWQiLCJmbXNfcmFtcF9pZCI6IiIsImZtc19oaF9yYW1wX2lkIjoiIiwiZm1zX2JpZGlkdHlwZSI6IiIsIl9md18zUF9VSUQiOiIiLCJmbXNfcnVsZWlkIjoiMTAwMDksMTAwMTMsMTAwMTQsMTAwMTYsMTAwMTUsMTAwMjMsMTAwMDAsMTAwMjAsMTAwMjEsMTAwMjIsMTAwMjUifX0sInNlc3Npb25TdGFydFRpbWUiOjE3OTc5OTYyNjA1OTksImlzcyI6ImJvb3QucGx1dG8udHYiLCJzdWIiOiJwcmk6djE6cGx1dG86ZGV2aWNlczpERTpPVFJoWXpNNU1HRXROalkwWlMwME5ESmhMV0kzWmpVdFltSmtaREV5TlRSbVpERTMiLCJhdWQiOiIqLnBsdXRvLnR2IiwiZXhwIjoxNzk4MDgyNjYwLCJpYXQiOjE3OTc5OTYyNjAsImp0aSI6ImZhYTRiZGRiLTI2YzAtNGU0OS05MmQ2LWM3MTk0NzlmZTdiMiJ9.x_InvIFmhkY-kKM8vhqEfQcSKKLh4QE3C6I4Kf69bdg&includeExtendedEvents=true
+#EXTINF:-1 tvg-id="DAZNF1.uk@Spain" tvg-name="DAZN F1 (1080p)" tvg-logo="https://i.imgur.com/yFCr5XX.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",DAZN F1 (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
+#EXTINF:-1 tvg-id="DAZNHeldinnenxPlutoTV.de@DACH" tvg-name="DAZN Heldinnen x Pluto TV" tvg-logo="https://images.pluto.tv/channels/64afe50c5dc16600087f3227/colorLogoPNG.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",DAZN Heldinnen x Pluto TV [720p HD]
+#EXTGRP:Sports
+https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/64afe50c5dc16600087f3227/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjM0OWQxYzExLWEyNTMtNDdhMy1hNTZjLWM1N2RiZGIyN2FiNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiIzZjU5YjlmZC1mZTRlLTExZjEtYjY5Yy1jZWJmZWJiODUyNTEiLCJjbGllbnRJUCI6IjIxNy45NC4xODQuNjYiLCJjaXR5IjoiRHJhZ2UiLCJwb3N0YWxDb2RlIjoiMjE0MjMiLCJjb3VudHJ5IjoiREUiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkRFIiwiZGV2aWNlTGF0Ijo1My4zNjAwMDA2MTAzNTE1NiwiZGV2aWNlTG9uIjoxMC4yMjAwMDAyNjcwMjg4MDksInByZWZlcnJlZExhbmd1YWdlIjoiZW4iLCJkZXZpY2VUeXBlIjoid2ViIiwiZGV2aWNlVmVyc2lvbiI6IjEyMi4wLjAiLCJkZXZpY2VNYWtlIjoiY2hyb21lIiwiZGV2aWNlTW9kZWwiOiJ3ZWIiLCJhcHBOYW1lIjoid2ViIiwiYXBwVmVyc2lvbiI6IjkuMjAuMC04OTI1ODI5MDI2NDgzODUxNWUyNjRmNWIwNTFiN2MxNjAyYTU4NDgyIiwiY2xpZW50SUQiOiI4NTdmODlmOS0zODgzLTQ5ZjItYWY4YS0xNzNmNGQ5ZTJkNTUiLCJjbUF1ZGllbmNlSUQiOiIiLCJpc0NsaWVudEROVCI6ZmFsc2UsInVzZXJJRCI6IiIsImxvZ0xldmVsIjoiREVGQVVMVCIsInRpbWVab25lIjoiRXVyb3BlL0JlcmxpbiIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVyQWRTZXNzaW9uRXZlbnQiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVyRGFzaE5nIjp7ImppdFBhY2siOiJyZXBhY2tKaXQsZGVjcnlwdCJ9LCJzdGl0Y2hlckhsc05nIjp7ImRlbXV4ZWRBdWRpbyI6ImppdCJ9LCJzdGl0Y2hlckhsc05nVmxsIjp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckhsc05nVm9kIjp7ImVuYWJsZWQiOnRydWV9fSwiZm1zUGFyYW1zIjp7ImZ3VmNJRDIiOiI4NTdmODlmOS0zODgzLTQ5ZjItYWY4YS0xNzNmNGQ5ZTJkNTUiLCJmd1ZjSUQyQ29wcGEiOiI4NTdmODlmOS0zODgzLTQ5ZjItYWY4YS0xNzNmNGQ5ZTJkNTUiLCJjdXN0b21QYXJhbXMiOnsiZm1zX2xpdmVyYW1wX2lkbCI6IiIsImZtc19lbWFpbGhhc2giOiIiLCJmbXNfc3Vic2NyaWJlcmlkIjoiIiwiZm1zX2lmYSI6IiIsImZtc19pZGZ2IjoiIiwiZm1zX3VzZXJpZCI6Ijg1N2Y4OWY5LTM4ODMtNDlmMi1hZjhhLTE3M2Y0ZDllMmQ1NSIsImZtc192Y2lkMnR5cGUiOiJ1c2VyaWQiLCJmbXNfcmFtcF9pZCI6IiIsImZtc19oaF9yYW1wX2lkIjoiIiwiZm1zX2JpZGlkdHlwZSI6IiIsIl9md18zUF9VSUQiOiIiLCJmbXNfcnVsZWlkIjoiMTAwMjUsMTAwMDksMTAwMTQsMTAwMTYsMTAwMTUsMTAwMjAsMTAwMjIsMTAwMDAsMTAwMTMsMTAwMjEsMTAwMjMifX0sInNlc3Npb25TdGFydFRpbWUiOjE3OTc5NzQ3NDQ4OTQsImlzcyI6ImJvb3QucGx1dG8udHYiLCJzdWIiOiJwcmk6djE6cGx1dG86ZGV2aWNlczpERTpPRFUzWmpnNVpqa3RNemc0TXkwME9XWXlMV0ZtT0dFdE1UY3paalJrT1dVeVpEVTEiLCJhdWQiOiIqLnBsdXRvLnR2IiwiZXhwIjoxNzk4MDYxMTQ0LCJpYXQiOjE3OTc5NzQ3NDQsImp0aSI6IjhlY2IzMjQ3LWQ2OWYtNDcyYS04OTM5LTNlNTk2MjgyMjRmMyJ9.WEHTgrvocjCXaTFPBZOElxSf994PVv2Q6-sWEsFGH14&includeExtendedEvents=true
 #EXTINF:-1 tvg-id="DDSports.in@SD" tvg-name="DD Sports (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",DD Sports (1080p) [1080p FHD]
 #EXTGRP:Sports
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 #EXTINF:-1 tvg-id="DDSports.in@HD" tvg-name="DD Sports HD (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",DD Sports HD (1080p) [1080p FHD]
 #EXTGRP:Sports
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
+#EXTINF:-1 tvg-id="DiemaSport.bg@SD" tvg-name="Diema Sport (1080p)" tvg-logo="https://i.imgur.com/NFsWTVp.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Diema Sport (1080p) [1080p FHD]
+#EXTGRP:Sports
+https://cdn.bulgariatv.workers.dev/diemasport.m3u8
+#EXTINF:-1 tvg-id="DraftKingsNetwork.us@SD" tvg-name="DraftKings Network (1080p)" tvg-logo="https://i.imgur.com/SFYhgrt.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",DraftKings Network (1080p) [1080p FHD]
+#EXTGRP:Sports
+https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8
+#EXTINF:-1 tvg-id="DSportsUruguayPremium.uy@SD" tvg-name="DSports Uruguay Premium (1080p)" tvg-logo="https://i.imgur.com/d2ZVpVo.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",DSports Uruguay Premium (1080p) [1080p FHD]
+#EXTGRP:Sports
+http://186.33.57.100:8000/play/a2o3/index.m3u8
+#EXTINF:-1 tvg-id="DTPlay.bo@SD" tvg-name="DT Play (720p)" tvg-logo="https://i.imgur.com/2nVIjho.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",DT Play (720p) [720p HD]
+#EXTGRP:Sports
+https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
+#EXTINF:-1 tvg-id="ElCanaldelFutbol.ec@SD" tvg-name="El Canal del Futbol (576p)" tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="Sports" tvg-country="INT" tvg-quality="SD",El Canal del Futbol (576p) [SD]
+#EXTGRP:Sports
+http://186.33.57.100:8000/play/a2bk/index.m3u8
 #EXTINF:-1 tvg-id="EntelGolPlus.bo@SD" tvg-name="Entel Gol+ (1080p)" tvg-logo="https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Entel Gol+ (1080p) [1080p FHD]
 #EXTGRP:Sports
 http://186.33.57.100:8000/play/a2il/index.m3u8
 #EXTINF:-1 tvg-id="Equidia.fr@SD" tvg-name="Equidia (1080p)" tvg-logo="https://i.imgur.com/QPpbRcZ.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Equidia (1080p) [1080p FHD]
 #EXTGRP:Sports
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
-#EXTINF:-1 tvg-id="Eurosport1.fr@France" tvg-name="Eurosport 1 (1080p)" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Eurosport 1 (1080p) [1080p FHD]
+#EXTINF:-1 tvg-id="ESPN2.us@SD" tvg-name="ESPN 2 (1080p)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",ESPN 2 (1080p) [1080p FHD]
 #EXTGRP:Sports
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Eurosport1.fr@Turkiye" tvg-name="Eurosport 1 Turkiye (1080p)" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Eurosport 1 Turkiye (1080p) [1080p FHD]
+http://23.237.104.27:8080/USA_ESPN2/index.m3u8
+#EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-name="ESPN 2 HD (720p)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",ESPN 2 HD (720p) [720p HD]
 #EXTGRP:Sports
-http://31.43.191.202:8008/sunshine/s_pg51fF8sMVjCe7Y5cvCP9YdX0CwM9jLmB5kVAbjn--INXqv5rxRkxNDEx8VUj1d06Q40FnIWD0Lof5eNo4Mc9vrdbY5J3NnMC_EijawMtW80QpRzd_D_ZnYAr3W47nSVerB2Xhs6vKYnrZiNR723k8vFs7-7lzHpNvfPzwEb2C0S1rAvKHyplpODzkOZu-jxoOTnhx1hxIsSqvyuo7F1vvHXRPGvkMi-CnKd0o7L0wngrLcFkobeoId0_VyGZWi82mdPom3RI4Xmh2Wh19uWuAVsMhFJvNJnbefgFaQns/hls/index.m3u8
-#EXTINF:-1 tvg-id="Eurosport2.fr@France" tvg-name="Eurosport 2 (1080p)" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Eurosport 2 (1080p) [1080p FHD]
+http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+#EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Colombia" tvg-name="ESPN 2 Latin America Colombia (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",ESPN 2 Latin America Colombia (1080p) [1080p FHD]
 #EXTGRP:Sports
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Eurosport2.fr@Russia" tvg-name="Eurosport 2 Russia (1080p)" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Eurosport 2 Russia (1080p) [1080p FHD]
+http://38.211.118.56:50002/play/a0fa/index.m3u8
+#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@South" tvg-name="ESPN 3 Latin America (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",ESPN 3 Latin America (1080p) [1080p FHD]
 #EXTGRP:Sports
-https://s1.iptv-24.net/blocked/index.m3u8
-#EXTINF:-1 tvg-id="FONTV.ru@HD" tvg-name="FON TV (1080p)" tvg-logo="https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",FON TV (1080p) [1080p FHD]
+http://38.250.174.39:8199/play/a01l/index.m3u8
+#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us@South" tvg-name="ESPN 4 Latin America (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",ESPN 4 Latin America (1080p) [1080p FHD]
 #EXTGRP:Sports
-https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
-#EXTINF:-1 tvg-id="FOX.mx@HD" tvg-name="FOX (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",FOX (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://186.33.57.100:8000/play/a1t9/index.m3u8
-#EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica" tvg-name="FOX Central (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",FOX Central (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://181.78.106.127:5000/play/a009/index.m3u8
-#EXTINF:-1 tvg-id="FOXCentral.mx@ElSalvador" tvg-name="FOX Central ElSalvador (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",FOX Central ElSalvador (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://186.33.57.100:8000/play/a2po/index.m3u8
-#EXTINF:-1 tvg-id="FOXCentral.mx@Guatemala" tvg-name="FOX Central Guatemala (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",FOX Central Guatemala (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://186.33.57.100:8000/play/a2on/index.m3u8
-#EXTINF:-1 tvg-id="FOXCentral.mx@Nicaragua" tvg-name="FOX Central Nicaragua (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",FOX Central Nicaragua (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://186.33.57.100:8000/play/a2r5/index.m3u8
-#EXTINF:-1 tvg-id="FOXCentral.mx@Pamana" tvg-name="FOX Central Pamana (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",FOX Central Pamana (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://186.33.57.100:8000/play/a2oo/index.m3u8
-#EXTINF:-1 tvg-id="FUELTV.pt@EMEA" tvg-name="FUEL TV (1080p)" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",FUEL TV (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/ts-us-e2-n1/playlist/rakutenAA-fueltvemeaen/playlist.m3u8
-#EXTINF:-1 tvg-id="FUELTV.pt@AU" tvg-name="FUEL TV AU (1080p)" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",FUEL TV AU (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-id="InterTV.it@SD" tvg-name="Inter TV (1080p)" tvg-logo="https://i.imgur.com/FUTqh2L.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Inter TV (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
-#EXTINF:-1 tvg-id="L1Max.pe@SD" tvg-name="L1 Max (1080p)" tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",L1 Max (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://190.93.224.42/LIGA-1-MAX/index.m3u8
-#EXTINF:-1 tvg-id="M4Sport.hu@SD" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Sports",M4 Sport (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d6/M4_Sport_2025.svg/revision/latest?cb=20250725212653" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Sports",M4 Sport (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://88.212.7.14/live/uatlmvixrr/index.m3u8
-#EXTINF:-1 tvg-id="LEquipe.fr@SD" tvg-name="like Gecko) Chrome/133.0.0.0 Safari/537.36" group-title="Sports",L'Equipe (1080p)" tvg-logo="https://i.imgur.com/t35zhM9.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/133.0.0.0 Safari/537.36" group-title="Sports",L'Equipe (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
-#EXTINF:-1 tvg-id="RealMadridTV.es@SD" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Sports",Real Madrid TV (1080p)" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Sports",Real Madrid TV (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://90.163.85.113:8093/stream/26/index.m3u8
-#EXTINF:-1 tvg-id="MSports.pk@SD" tvg-name="M Sports (1080p)" tvg-logo="https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",M Sports (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://cdn.rabta.stream/M-Sports/index.m3u8
-#EXTINF:-1 tvg-id="MadeinBOTV.it@SD" tvg-name="MadeinBO TV (1080p)" tvg-logo="https://i.imgur.com/47X44DD.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",MadeinBO TV (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
-#EXTINF:-1 tvg-id="MNBSport.mn@SD" tvg-name="MNB Sport (1080p)" tvg-logo="https://i.imgur.com/z854PC3.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",MNB Sport (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://live.mnb.mn/hls/mnb_sport.stream.m3u8
-#EXTINF:-1 tvg-id="MoreThanSportsTV.de@SD" tvg-name="More Than Sports TV (1080p)" tvg-logo="https://i.imgur.com/SLrjImc.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",More Than Sports TV (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
-#EXTINF:-1 tvg-id="MpiraTV.mw@SD" tvg-name="Mpira TV (1080p)" tvg-logo="https://i.imgur.com/n9RQLIM.jpg" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Mpira TV (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8
-#EXTINF:-1 tvg-id="NBATVCanada.ca@SD" tvg-name="NBA TV Canada (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a4/NBA_TV_Canada_2020.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",NBA TV Canada (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
-#EXTINF:-1 tvg-id="One2.il@SD" tvg-name="One 2 (1080p)" tvg-logo="https://i.imgur.com/JQLhYEs.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",One 2 (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://n-121-13.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="PremierSports.ph@SD" tvg-name="Premier Sports (1080p)" tvg-logo="https://i.imgur.com/BURPHzI.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Premier Sports (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
-#EXTINF:-1 tvg-id="PremierSports1.ie@SD" tvg-name="Premier Sports 1 (1080p)" tvg-logo="https://i.imgur.com/eOybZMU.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Premier Sports 1 (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
-#EXTINF:-1 tvg-id="PremierSports2.ph@SD" tvg-name="Premier Sports 2 (1080p)" tvg-logo="https://i.imgur.com/UQeXWd2.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Premier Sports 2 (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
-#EXTINF:-1 tvg-id="RACERInternational.pl@FAST" tvg-name="RACER International (1080p)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dd4e5871-4347-49e3-9ea1-a8770ea9c518/RACER_Intl_logo_1500x1000.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",RACER International (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
-#EXTINF:-1 tvg-id="RacerNetwork.us@SD" tvg-name="Racer Network (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Racer Network (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-id="RealMadridTVEnglish.es@HD" tvg-name="Real Madrid TV English HD (1080p)" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Real Madrid TV English HD (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
-#EXTINF:-1 tvg-id="RMCSport1.fr@SD" tvg-name="RMC Sport 1 (1080p)" tvg-logo="https://i.imgur.com/NsFTG7u.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",RMC Sport 1 (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
-#EXTINF:-1 tvg-id="SetantaSports3.ge@SD" tvg-name="Setanta Sports 3 (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Setanta Sports 3 (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://85.117.61.84/setanta3/index.m3u8
-#EXTINF:-1 tvg-id="SetantaSportsPlusGeorgia.ge@SD" tvg-name="Setanta Sports+ Georgia (1080p)" tvg-logo="https://i.imgur.com/ZtoZQUV.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Setanta Sports+ Georgia (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://85.117.61.84/setanta2/index.m3u8
-#EXTINF:-1 tvg-id="SOSKanalPlus.rs@SD" tvg-name="SOS Kanal Plus (1080p)" tvg-logo="https://i.imgur.com/9SD40uH.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",SOS Kanal Plus (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-name="Sportitalia Solocalcio (1080p)" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Sportitalia Solocalcio (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://origin-001.streamup.eu/sportitalia/sisolocalcio_abr/playlist.m3u8
-#EXTINF:-1 tvg-id="StarSportsKhel.in@SD" tvg-name="Star Sports Khel (1080p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Star Sports Khel (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://103.175.73.12:8080/live/151/151_0.m3u8
-#EXTINF:-1 tvg-id="TennisChannel.us@SD" tvg-name="Tennis Channel (1080p)" tvg-logo="https://i.imgur.com/tsljAnY.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Tennis Channel (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://amg01444-tennischannelth-tennischannelnl-samsungnl-x3dq1.amagi.tv/playlist/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
-#EXTINF:-1 tvg-id="TheCowboyChannelCanada.ca@SD" tvg-name="The Cowboy Channel Canada (1080p)" tvg-logo="https://i.imgur.com/xwntWOP.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",The Cowboy Channel Canada (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
-#EXTINF:-1 tvg-id="TigoSports.bo@SD" tvg-name="Tigo Sports (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Tigo Sports (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://186.33.57.100:8000/play/a27r/index.m3u8
-#EXTINF:-1 tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-name="TNT Sports Premium ArgentinaHD (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",TNT Sports Premium ArgentinaHD (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://181.78.79.131:8000/play/a0q9
-#EXTINF:-1 tvg-id="TraceSportStars.fr@HD" tvg-name="Trace Sport Stars (1080p)" tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Trace Sport Stars (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TSNTheOcho.ca@SD" tvg-name="TSN The Ocho (1080p)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",TSN The Ocho (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
-#EXTINF:-1 tvg-id="TyCSports.ar@SD" tvg-name="TyC Sports (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",TyC Sports (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
-#EXTINF:-1 tvg-id="VarzeshTV.ir@SD" tvg-name="Varzesh TV (1082p)" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png" group-title="Sports" tvg-country="INT" tvg-quality="720p HD",Varzesh TV (1082p) [720p HD]
-#EXTGRP:Sports
-https://live-aburayhan1105.telewebion.ir/ek/varzesh/live/playlist.m3u8?isp=NA&city=NA
-#EXTINF:-1 tvg-id="VinxTV.es@SD" tvg-name="Vinx TV (1080p)" tvg-logo="https://i.imgur.com/6EGV2eo.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Vinx TV (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
-#EXTINF:-1 tvg-id="Volleyball.ru@SD" tvg-name="Volleyball (1080p)" tvg-logo="https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Volleyball (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
-#EXTINF:-1 tvg-id="WinSports.co@SD" tvg-name="Win Sports (1080p)" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Win Sports (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://138.121.15.230:9002/WIN-SPORT/index.m3u8
-#EXTINF:-1 tvg-id="WinPlusFutbol.co@SD" tvg-name="Win+ Futbol (1080p)" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Win+ Futbol (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://190.61.42.218:9000/play/a01s/index.m3u8
-#EXTINF:-1 tvg-id="WorldofFreesports.de@SD" tvg-name="World of Freesports (1080p)" tvg-logo="https://i.imgur.com/lta5Mog.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",World of Freesports (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="WorldPokerTour.us@Poland" tvg-name="World Poker Tour Poland (1080p)" tvg-logo="https://i.imgur.com/98kLMjj.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",World Poker Tour Poland (1080p) [1080p FHD]
-#EXTGRP:Sports
-https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102
-#EXTINF:-1 tvg-id="ZiggoSport2.nl@HD" tvg-name="Ziggo Sport 2 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Ziggo Sport 2 (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8
-#EXTINF:-1 tvg-id="ZiggoSport3.nl@HD" tvg-name="Ziggo Sport 3 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Ziggo Sport 3 (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8
-#EXTINF:-1 tvg-id="ZiggoSport6.nl@HD" tvg-name="Ziggo Sport 6 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Ziggo Sport 6 (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8
-#EXTINF:-1 tvg-id="ZiggoSport.nl@SD" tvg-name="Ziggo Sport SD (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Ziggo Sport SD (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8
-#EXTINF:-1 tvg-id="ZonaDAZN.it@SD" tvg-name="Zona DAZN (1080p)" tvg-logo="https://i.imgur.com/Jop3Vip.png" group-title="Sports" tvg-country="INT" tvg-quality="1080p FHD",Zona DAZN (1080p) [1080p FHD]
-#EXTGRP:Sports
-http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
+http://38.250.174.39:8199/play/a03i/index.m3u8
