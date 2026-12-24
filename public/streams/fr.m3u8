@@ -2,6 +2,9 @@
 #PLAYLIST:Free IPTV - FR
 #EXT-X-VERSION:3
 
+#EXTINF:-1 tvg-id="BFMTV.fr" tvg-name="BFM TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_BFM_TV_%282019%29.png/60px-Logo_BFM_TV_%282019%29.png" group-title="General" tvg-country="FR" tvg-quality="720p HD",BFM TV [720p HD]
+#EXTGRP:General
+https://tmp3-cdn-edge-live07.pfd.sfr.net/bfm-ncdn-live-premium-pal1.pfd.sfr.net/sid=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTgxMTg1NTYsImlwIjoiMTcyLjEzNC4yNDMuNTQiLCJqdGkiOiIwZnA4bjJhZ3BydW0xMTEzNGMyZyIsImV4cCI6MTc5ODE2MTc1NiwiaXNzIjoiY2J2NC1jZG4tc3IwMCIsInN1YiI6IkJGTV9UViJ9.vq-cpkWL_bgqxJQCzvAkVe4Fp_AaKITxMm2tlJVzg2k/shls/LIVE$BFM_TV/index.m3u8?start=LIVE&end=END
 #EXTINF:-1 tvg-id="CGTNFrench.cn" tvg-name="CGTN Français" tvg-logo="https://i.imgur.com/fMsJYzl.png" group-title="General" tvg-country="FR" tvg-quality="720p HD",CGTN Français [720p HD]
 #EXTGRP:General
 https://news.cgtn.com/resource/live/french/cgtn-f.m3u8
