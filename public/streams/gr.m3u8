@@ -47,6 +47,9 @@ https://livetv.streams.ovh:8081/kriti/index.m3u8
 #EXTINF:-1 tvg-id="KritiTv.gr" tvg-name="Kriti TV" tvg-logo="https://i.imgur.com/eLhYMmc.png" group-title="General" tvg-country="GR" tvg-quality="720p HD",Kriti TV [720p HD]
 #EXTGRP:General
 https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="lepantortv.gr" tvg-name="Lepanto" tvg-logo="https://i.imgur.com/h6Tqe0k.png" group-title="General" tvg-country="GR" tvg-quality="720p HD",Lepanto [720p HD]
+#EXTGRP:General
+https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
 #EXTINF:-1 tvg-id="lychnostv.gr" tvg-name="Lychnos" tvg-logo="hhttps://i.imgur.com/JYSlBfY.png" group-title="General" tvg-country="GR" tvg-quality="720p HD",Lychnos [720p HD]
 #EXTGRP:General
 https://thor.mental-media.gr:19360/imp/imp.m3u8
@@ -62,9 +65,6 @@ https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
 #EXTINF:-1 tvg-id="pellatv.gr" tvg-name="Pella" tvg-logo="https://i.imgur.com/pwUkkGL.jpeg" group-title="General" tvg-country="GR" tvg-quality="720p HD",Pella [720p HD]
 #EXTGRP:General
 https://video.streams.ovh:1936/pellatv/pellatv/playlist.m3u8
-#EXTINF:-1 tvg-id="CenterTV.gr" tvg-name="Samiaki TV" tvg-logo="https://i.imgur.com/aV5QoNG.png" group-title="General" tvg-country="GR" tvg-quality="720p HD",Samiaki TV [720p HD]
-#EXTGRP:General
-http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8
 #EXTINF:-1 tvg-id="SkaiTV.gr" tvg-name="Skai TV" tvg-logo="https://i.imgur.com/TSg7B8X.png" group-title="General" tvg-country="GR" tvg-quality="720p HD",Skai TV [720p HD]
 #EXTGRP:General
 http://skai-live.siliconweb.com/media/cambria4/index.m3u8
