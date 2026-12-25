@@ -41,6 +41,9 @@ https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="KontraChannel.gr" tvg-name="Kontra" tvg-logo="https://i.imgur.com/ROZ9VfV.png" group-title="General" tvg-country="GR" tvg-quality="720p HD",Kontra [720p HD]
 #EXTGRP:General
 https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8
+#EXTINF:-1 tvg-id="Kriti1Tv.gr" tvg-name="Kriti 1" tvg-logo="https://i.imgur.com/C1ucQeC.png" group-title="General" tvg-country="GR" tvg-quality="720p HD",Kriti 1 [720p HD]
+#EXTGRP:General
+https://livetv.streams.ovh:8081/kriti/index.m3u8
 #EXTINF:-1 tvg-id="KritiTv.gr" tvg-name="Kriti TV" tvg-logo="https://i.imgur.com/eLhYMmc.png" group-title="General" tvg-country="GR" tvg-quality="720p HD",Kriti TV [720p HD]
 #EXTGRP:General
 https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8
