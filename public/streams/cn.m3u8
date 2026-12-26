@@ -4,19 +4,16 @@
 
 #EXTINF:-1 tvg-id="CCTV1.cn" tvg-name="CCTV-1 综合" tvg-logo="https://i.imgur.com/uHU6Vc0.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-1 综合 [720p HD]
 #EXTGRP:General
-http://192.187.123.50:81/live/cctv1.m3u8?tm=1798260679&key=e2d1dc081724bff76ccaf128fa2496a8
+http://192.187.115.106:81/live/cctv1md.m3u8?tm=1798288414&key=11a022b67b30a33c59ad979c2fc8ced4
 #EXTINF:-1 tvg-id="CCTV10.cn" tvg-name="CCTV-10 科教" tvg-logo="https://i.imgur.com/W8JNs1s.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-10 科教 [720p HD]
 #EXTGRP:General
-http://63.141.239.226:81/live/cctv10md.m3u8?tm=1798260680&key=66b9ad358b9aaa1c8d6ef2963768be2b
-#EXTINF:-1 tvg-id="CCTV12.cn" tvg-name="CCTV-12 社会与法" tvg-logo="https://i.imgur.com/gZNwF1a.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-12 社会与法 [720p HD]
-#EXTGRP:General
-http://74.91.26.218:81/live/cctv12md.m3u8?tm=1798260680&key=9d392ac087b76664107d80d0629b5832
+http://204.12.234.154:88/applive/mkt.m3u8?u=135.232.220.245&t=1798288415&k=0ca28c7a7cc2c43e3c0b960b123e5b95&a=zjstream2
 #EXTINF:-1 tvg-id="CCTV17.cn" tvg-name="CCTV-17 农业农村" tvg-logo="https://i.imgur.com/XMsoHut.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-17 农业农村 [720p HD]
 #EXTGRP:General
-http://107.150.50.82:81/live/cctv17.m3u8?tm=1798260680&key=41c81af72c4f0abdc589926599b90b33
+http://107.150.50.82:81/live/cctv17.m3u8?tm=1798288414&key=c27134a13583662af7062babde53b68e
 #EXTINF:-1 tvg-id="CCTV2.cn" tvg-name="CCTV-2 财经" tvg-logo="https://i.imgur.com/6C9JEYt.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-2 财经 [720p HD]
 #EXTGRP:General
-http://192.187.115.106:81/live/cctv2md.m3u8?tm=1798260679&key=2b3acd80f98d0cd2eca15d9bd8de0a3d
+http://192.187.115.106:81/live/cctv2md.m3u8?tm=1798288414&key=0f6c387fefd568b732e9a5e1ddb4bbee
 #EXTINF:-1 tvg-id="CCTV4Europe.cn" tvg-name="CCTV-4 中文国际（欧）" tvg-logo="https://i.imgur.com/kx8metk.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-4 中文国际（欧） [720p HD]
 #EXTGRP:General
 https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
@@ -25,19 +22,19 @@ https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 https://global.cgtn.cicc.media.caton.cloud/master/cgtn-america.m3u8
 #EXTINF:-1 tvg-id="CCTV7.cn" tvg-name="CCTV-7 国防军事" tvg-logo="https://i.imgur.com/GhXlUpM.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-7 国防军事 [720p HD]
 #EXTGRP:General
-http://192.187.115.106:81/live/cctv7md.m3u8?tm=1798260679&key=951c14b4e349021f5f0e65656e6bc9a2
+http://192.187.115.106:81/live/cctv7md.m3u8?tm=1798288414&key=c1dcb2d02bcbda40d5e149d904e978c2
 #EXTINF:-1 tvg-id="CCTV8.cn" tvg-name="CCTV-8 电视剧" tvg-logo="https://i.imgur.com/Qg1opg9.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-8 电视剧 [720p HD]
 #EXTGRP:General
-http://192.187.115.106:81/live/cctv8md.m3u8?tm=1798260679&key=60ba31676d4db5da132e8ceed9c2e708
+http://192.187.115.106:81/live/cctv8md.m3u8?tm=1798288414&key=d7b107d34c2e9457cbb33b4741bcfdb9
 #EXTINF:-1 tvg-id="CCTV9.cn" tvg-name="CCTV-9 纪录" tvg-logo="https://i.imgur.com/Ruyzhu5.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-9 纪录 [720p HD]
 #EXTGRP:General
-http://74.91.26.218:81/live/cctv9md.m3u8?tm=1798260680&key=dad80a4adc2d59e45a4b2d43221e3e7e
+http://204.12.234.154:88/applive/yss.m3u8?u=135.232.220.245&t=1798288415&k=3677ab95e6bcf1e360f570bcd945167a&a=zjstream2
 #EXTINF:-1 tvg-id="FZTV1.cn" tvg-name="FZTV-1 News 新闻综合频道" tvg-logo="https://i.imgur.com/QvBxGw3.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",FZTV-1 News 新闻综合频道 [720p HD]
 #EXTGRP:General
 http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 #EXTINF:-1 tvg-id="FZTV3.cn" tvg-name="FZTV-3 Lifestyle Channel 生活频道" tvg-logo="https://i.imgur.com/jt7CWDT.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",FZTV-3 Lifestyle Channel 生活频道 [720p HD]
 #EXTGRP:General
-https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-id="FZTVkids.cn" tvg-name="FZTV-4 Children 少儿频道" tvg-logo="https://i.imgur.com/J4WtNTX.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",FZTV-4 Children 少儿频道 [720p HD]
 #EXTGRP:General
 http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
