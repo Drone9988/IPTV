@@ -2,6 +2,9 @@
 #PLAYLIST:Free IPTV - SA
 #EXT-X-VERSION:3
 
+#EXTINF:-1 tvg-id="AlEkhbariya.sa" tvg-name="Al Ekhbariya" tvg-logo="https://i.imgur.com/WcRlHQm.png" group-title="General" tvg-country="SA" tvg-quality="720p HD",Al Ekhbariya [720p HD]
+#EXTGRP:General
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
 #EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-name="Al Quran Al Kareem TV" tvg-logo="https://i.imgur.com/A2fJysM.png" group-title="General" tvg-country="SA" tvg-quality="720p HD",Al Quran Al Kareem TV [720p HD]
 #EXTGRP:General
 https://al-ekhbaria-prod-dub.shahid.net/out/v1/9885cab0a3ec4008b53bae57a27ca76b/index.m3u8
