@@ -2,9 +2,6 @@
 #PLAYLIST:Free IPTV - MX
 #EXT-X-VERSION:3
 
-#EXTINF:-1 tvg-id="AlcarriaTV.es" tvg-name="Alcarria TV" tvg-logo="https://i.imgur.com/zNSuxVZ.jpg" group-title="General" tvg-country="MX" tvg-quality="720p HD",Alcarria TV [720p HD]
-#EXTGRP:General
-http://cls.alcarria.tv/live/alcarriatv-livestream.m3u8
 #EXTINF:-1 tvg-id="CanalOnce.mx" tvg-name="Canal Once" tvg-logo="https://graph.facebook.com/CANALONCETV/picture?width=200&height=200" group-title="General" tvg-country="MX" tvg-quality="720p HD",Canal Once [720p HD]
 #EXTGRP:General
 https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
@@ -22,4 +19,4 @@ https://stream.ontvmx.com/ontv/ghxTYEQmKkB2UJyVuW/playlist.m3u8
 https://live.iplanay.gob.mx/hls/nayarittv.m3u8
 #EXTINF:-1 tvg-id="TeleFormula.mx" tvg-name="TeleFormula" tvg-logo="https://i.imgur.com/jR6taXt.png" group-title="General" tvg-country="MX" tvg-quality="720p HD",TeleFormula [720p HD]
 #EXTGRP:General
-https://us-b4-p-e-cg11.cdn.mdstrm.com/live-stream-gdai/62f2c855f7981b5a5a2d8763/linear/hls/pa/event/pEN-eKQqS3OyqwKvMshcoQ/stream/8397b020-ed59-41a5-8866-bbd5de669808:TUL/master.m3u8?aid=602140ecd1277a077ef81b34&adInsertionGoogleStreamId=8397b020-ed59-41a5-8866-bbd5de669808:TUL&pid=OHi1NQDoCSGTpEAujqv739ZTe8YfA6yB&sid=5qpPyLGKMAtIVdJmVyyYUfe1IQ3MWL35&uid=GaOkb9e5GC8jeK6FXCx3TsTQ1cEe9tBE&es=us-b4-p-e-cg11.cdn.mdstrm.com&ote=1798520467247&ot=ECArYxF3rdtYD318pYYGLQ&proto=https&pz=us&access_token=EHv8gK7sYo8T9Dq7t6gfcRAaUiH0FJo7iW97VeERtJNEmt8WK9vCRwEXSsRPvlfyiZKnC59L2Ev
+https://us-b4-p-e-nq15.cdn.mdstrm.com/live-stream-gdai/62f2c855f7981b5a5a2d8763/linear/hls/pa/event/pEN-eKQqS3OyqwKvMshcoQ/stream/b2d59288-7657-4d3a-a1f0-7ddbb3fa714e:DLS/master.m3u8?aid=602140ecd1277a077ef81b34&adInsertionGoogleStreamId=b2d59288-7657-4d3a-a1f0-7ddbb3fa714e:DLS&pid=TDCJxr6nevkylzqaW0XWSCu7AyVk24MF&sid=7UK1zRqDUk0XUioJaQyy1wzAq7bZ3ho3&uid=uhwV2Hs03jWapBQ2TRWQbtzBBX0uENS9&es=us-b4-p-e-nq15.cdn.mdstrm.com&ote=1798559065580&ot=tBQBNFa9lCiJ59pximApBg&proto=https&pz=us&access_token=Y3tQgUTltD82o880G20vfcU3gwQ6gYexbu5a2WUIsEg15hJBqQ6GALe3cDKdD0JN52FsPrY1p8W
