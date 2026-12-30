@@ -5,12 +5,12 @@
 #EXTINF:-1 tvg-id="LibertasTV.hr" tvg-name="Libertas TV" tvg-logo="https://i.imgur.com/4R4fhbd.png" group-title="General" tvg-country="HR" tvg-quality="720p HD",Libertas TV [720p HD]
 #EXTGRP:General
 https://stream.libertas.tv/memfs/6767a62d-34ce-4756-8df5-0722b0475870.m3u8
+#EXTINF:-1 tvg-id="N1.hr" tvg-name="N1 Hrvatska" tvg-logo="https://i.imgur.com/qcD1OOZ.png" group-title="General" tvg-country="HR" tvg-quality="720p HD",N1 Hrvatska [720p HD]
+#EXTGRP:General
+https://n1-bg-ku-r1-2.umn.cdn.united.cloud/stream/?i=6He6EnJzAIaehAGW4YMsYw&a=7pRfD6Gh_CHSzL7PeeCc8AWqugEcbS6Kd8xMV7isSQJUkZcYIYCgJjVieClf5qe8nNs6S8KTschxT9MPu5gceoG4Ia9I8M2asW6-Lh0kUQP8LFQm2Ren3vUBtOpZ0PWNGs7iL-ByHAizauLOIWb5BnwPmcd_1oQ93VDD6UPBT4cyjqyL3KzYPXn61Ysy9NUuXFnUxXDRQok-5TTuxK8C0g&sp=n1info&u=n1info&player=m3u8
 #EXTINF:-1 tvg-id="OSTV.hr" tvg-name="Osječka televizija (OSTV) Ⓢ" tvg-logo="https://i.imgur.com/o9JgEyG.png" group-title="General" tvg-country="HR" tvg-quality="720p HD",Osječka televizija (OSTV) Ⓢ [720p HD]
 #EXTGRP:General
 https://live.osjecka.com/live/index.m3u8?cookieCheck=1
-#EXTINF:-1 tvg-id="PlavaVinkovacka.hr" tvg-name="Plava Vinkovačka" tvg-logo="https://i.imgur.com/WJJNtQ3.jpg" group-title="General" tvg-country="HR" tvg-quality="720p HD",Plava Vinkovačka [720p HD]
-#EXTGRP:General
-https://edge2.livebroadcastsolutions.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="SBTV.hr" tvg-name="SBTV" tvg-logo="https://i.imgur.com/MIampxZ.png" group-title="General" tvg-country="HR" tvg-quality="720p HD",SBTV [720p HD]
 #EXTGRP:General
 https://live.leveex.hr/hls/live.m3u8

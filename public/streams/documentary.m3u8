@@ -38,9 +38,6 @@ https://d2ah48mnofquik.cloudfront.net/Backstage.m3u8
 #EXTINF:-1 tvg-id="BBCEarth.uk@Czechia" tvg-name="BBC Earth Czechia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" group-title="Documentary" tvg-country="INT" tvg-quality="720p HD",BBC Earth Czechia [720p HD]
 #EXTGRP:Documentary
 http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCEarth.uk@Romania" tvg-name="BBC Earth Romania (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" group-title="Documentary" tvg-country="INT" tvg-quality="720p HD",BBC Earth Romania (576i) [720p HD]
-#EXTGRP:Documentary
-https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/ert/usergenrx8ofzq1kr-got.htm
 #EXTINF:-1 tvg-id="BBCEarth.uk@US" tvg-name="BBC Earth US (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" group-title="Documentary" tvg-country="INT" tvg-quality="1080p FHD",BBC Earth US (1080p) [1080p FHD]
 #EXTGRP:Documentary
 https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
@@ -52,7 +49,7 @@ https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8
 https://xykt-fix.github.io/Y77.m3u8
 #EXTINF:-1 tvg-id="CCTVWeaponTechnology.cn@HD" tvg-name="CCTV-Weapon & Technology (1080p)" tvg-logo="https://i.imgur.com/QlF96eS.png" group-title="Documentary" tvg-country="INT" tvg-quality="1080p FHD",CCTV-Weapon & Technology (1080p) [1080p FHD]
 #EXTGRP:Documentary
-http://69.197.181.106:82/live/gfjs.m3u8?jsbt=1798585851&jsbk=de29d6202e96787080c90de433930253
+http://63.141.224.162:82/live/gfjs.m3u8?jsbt=1798607584&jsbk=d353d3391ef61a6164977e5b8ccf14d7
 #EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-name="CGTN Documentary (1080p)" tvg-logo="https://i.imgur.com/JHv0WxM.png" group-title="Documentary" tvg-country="INT" tvg-quality="1080p FHD",CGTN Documentary (1080p) [1080p FHD]
 #EXTGRP:Documentary
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
@@ -61,7 +58,7 @@ https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CourtTV.us@SD" tvg-name="Court TV (1080p)" tvg-logo="https://i.imgur.com/jOKA735.png" group-title="Documentary" tvg-country="INT" tvg-quality="1080p FHD",Court TV (1080p) [1080p FHD]
 #EXTGRP:Documentary
-https://amg01438-ewscrippscompan-courttv-tablo-nbcc7.amagi.tv/playlist/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
+https://amg01438-ewscrippscompan-courttv-tablo-nbcc7.amagi.tv/ts-us-e2-n2/playlist/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8?route_version=v2
 #EXTINF:-1 tvg-id="CrimePlusInvestigation.ro@SD" tvg-name="Crime + Investigation (Romania)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/37/C%26I_logo.svg/revision/latest?cb=20190613183256" group-title="Documentary" tvg-country="INT" tvg-quality="720p HD",Crime + Investigation (Romania) [720p HD]
 #EXTGRP:Documentary
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8
@@ -131,9 +128,12 @@ http://138.121.15.230:9002/HISTORY-2/index.m3u8
 #EXTINF:-1 tvg-id="HistoryHit.uk@SD" tvg-name="History Hit (1080p)" tvg-logo="https://i.imgur.com/ulHoqlP.png" group-title="Documentary" tvg-country="INT" tvg-quality="1080p FHD",History Hit (1080p) [1080p FHD]
 #EXTGRP:Documentary
 https://lds-timeline-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-name="History Latin America (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Documentary" tvg-country="INT" tvg-quality="1080p FHD",History Latin America (1080p) [1080p FHD]
+#EXTGRP:Documentary
+http://15.204.246.24:8080/HistoryHD/index.m3u8
 #EXTINF:-1 tvg-id="HistoryLatinAmerica.us@South" tvg-name="History Latin America South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Documentary" tvg-country="INT" tvg-quality="720p HD",History Latin America South [720p HD]
 #EXTGRP:Documentary
-http://45.184.109.11/auth/38ELbRs4K2BgFgx3Yo7DZNd_Tq8dDR-9n2bGdRFW_GNnLiTHdtZz1Xzqg8LQHJ5BcB6TdyC1WPc5yzmNYoChxTV8UHSrKsGunLKLEynd8fqWhGIqPN1IwTRLNo8cjO7rQDUtKAswjw5FPH0RruYiLzbBtsMV9NLtc8nP9OTxMJ2OUwVYMeCsvTodYYmfdFa4mzMXWnCWudnAeLzAsA8nmtk4fEpCmaXO9WHc9aS0Q4D1KRNi3-qU5Tw6h4cvtMF6VmURgbZXPXDXjMMXT8ZQ2sPEOH2Hah76GV0wecjyJP3SsJhEnHR8CBG2DE4kE_Nr9N3OrN28pruV60UM8Pbut6U7Vy5Ok4eZzgHDFmDu3E2vZU16tFkmaBer8zfznxYQWVPS6UDOV3nBAM8sWhu62zm6Yq1pwOFTLKLrWYYP0J2n3_-Fb3XTe_lGzhqA-WvGj3r24BQS9mFF-gKXN5ZdjcAAOZXEq3FvHmzz3QmVKxGKDAnltwdS8D_5PHs6M_fHmJXf09h0tuA4V1fQKxvhYUnqjslGLTM2gBx2wv9xFmJi-I8FYT315UlWO5pZtiTJsC2TWNbT60nq1dtrmEcit5rHJeiaOsBXiD8nk2TL-L0
+http://45.184.109.11/auth/38ELbRs4K2BgFgx3Yo7DZNd_Tq8dDR-9n2bGdRFW_GNnLiTHdtZz1Xzqg8LQHJ5BcB6TdyC1WPc5yzmNYoChxTV8UHSrKsGunLKLEynd8fouFKPD8X1BD6u_VpHvi_goXC2Sl4Zp2Q3MTu--2hg0qp_OLaFoGRNdfgz8-fIAlRyyxzIAQ6DvEdM6NiQQTqwX3mTZVpyLtusiTezIih3-yMWEyp7K7bMtXX7QHty7iwAxnVSnHbUOiEK47tbekJYmrfq9jwGWK-tJ1Rf838sbJL9LSqekTD7XdDbACBQfWvG3Y2oxtXv7jGAgGuvgfHO9R3Vom33mqwAZlcjqMyU9UuiyAL1oY6W1tJE9yqs9i8UyJtFHhwVGz9KXspRYWTViDT0HHftmRcjJbVgXRaKKrPOwdZkCZ0O1GtCmt8ChTlzwcR6IlphFzfDYIxZRczD-CoVz0VEhZC2X53gwX8GB1v8boECLK-dDI3y0XZ2_jbJlcfHwP_8jU24YRo5Sg0vk_gWfKsYGNjN_L-L8jm14Oa9zOv5SYcnBSWn1RD0lE6JTh0H-KzpJW_XdGocauBOelNZkzLDCBYmLrN9E1rhNcvM9M6qjYkKlVXctZKn17bcGC6Jqxc_Gs656TWo5LysVmiEgJhn-T7GCBHx4megwYA
 #EXTINF:-1 tvg-id="HistoryTV18.in@HD" tvg-name="History TV18 HD (1080p) [Geo-blocked]" tvg-logo="https://dtil.tmsimg.com/assets/s143133_ld_h15_aa.png?lock=720x540" group-title="Documentary" tvg-country="INT" tvg-quality="1080p FHD",History TV18 HD (1080p) [Geo-blocked] [1080p FHD]
 #EXTGRP:Documentary
 https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8
@@ -163,7 +163,7 @@ http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8
 http://38.250.174.39:8199/play/a03f/index.m3u8
 #EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us@South" tvg-name="Investigation Discovery Latin America South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Documentary" tvg-country="INT" tvg-quality="720p HD",Investigation Discovery Latin America South [720p HD]
 #EXTGRP:Documentary
-http://45.184.109.11/auth/eaAvz8uh-2jgICe8gvUgx1uWj_xqoXkH7DVUCLkwoBJVIAGv0yaj2R19PfWRp3cOrqMO1yjeCYFv-EGYX36U4KNFs7zbTgh0Ziutf6pfocwwodzmpNW12YQRG4VdChOadu0oa1q_2BhJR78wU1ZIP1ufC0OMRe8EcSTk06SqmefoL_fJIliAMRMzAMEI7jBCefyYaUwwJcy0xHlFsopfdk0DuSPsU36Rk_ZkarlggB58FTw0gQ3ou7nNWCl8Zhs8B1Oex5bqFRp8o1BDrBOhMScNxPp5i-j-o90qN8Y0i5060Vqd8Ayzx4q-wgkZBa5n27lrRNoVS4m9bcayqNqwQ9CD_pX0-eVHVKjWlZAhEjorgRGgmOpfAMshNak95gJYowbrAyP_NSBZyykLUMeoZlAFIgBmScg1wh8lSrKyqB-WW2jBrk0UUmF-leGbtOQIFnTn9pdD7mno-JRsY_OkgsbbEIq9hqGW4kB-UHLMXwxWynIUJ-LEwXR96_9xTHfotcXDn-dyP2lWkxy0wzH8zotJvDYp1PnJx_tv0gApiRCqP-06X7KW8UWb8Sv1-Na36VKEMmMTnpcZJx6WAjMVbdos01pHK3AZyWFI8J2f6Vk
+http://45.184.109.11/auth/eaAvz8uh-2jgICe8gvUgx1uWj_xqoXkH7DVUCLkwoBJVIAGv0yaj2R19PfWRp3cOrqMO1yjeCYFv-EGYX36U4KNFs7zbTgh0Ziutf6pfoczP08BrLDsgvMjbBJM1nGh0F_4QManBDCNUq5gCMuRyQqq5nF3XMM5Ms1IfrnPrpf7BYs6-DIrxC6dGXSJ7KOr7ndNodm_IL04FCEUNlpPvXbuI70y93Z4ws6jpF2Y7Fkiza7xo24khCODJVtujPKxIGHpkmBBga5_-E3q_7K2m7pg_LMrrxFFxS424OoRSOxnQ7JQ1dbT5wnGmcpFgpa5LOU55SSRfie1-R7-XYlv9EUsxDK09GGCACcMA4ohjgj1LjuUKmCGSBEk6DSvw96_mx5WNFSix5FYc1evqugE6c_kMq7CX2V7gzziT88wc0kLrZU3hruDIDIUdDoQqoJM1b0SGMexlXEi0Lt5OP0i8PHmLDu5OxBwVwg7OOiu5bqjj0fgc_yKnvCkCpfQUrTkK1gxMe-znjaLDq1sjzoL8Gi6K0YbOLR4eGGWGRYDvZlECRPNEEOJZrt_bWrqhP5MHl1-ishHJsdDW9zGRP97-XPJU5H9jVq0DtXFL7PTDMnPVqlOK_Dt1lC261E4roYBc5Xk1rjn6I4pcOMGZnIObFA
 #EXTINF:-1 tvg-id="INWILD.nl@SD" tvg-name="INWILD (1080p)" tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png" group-title="Documentary" tvg-country="INT" tvg-quality="1080p FHD",INWILD (1080p) [1080p FHD]
 #EXTGRP:Documentary
 https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
@@ -236,9 +236,15 @@ https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/
 #EXTINF:-1 tvg-id="LuckyDog.us@SD" tvg-name="Lucky Dog (720p)" tvg-logo="https://i.imgur.com/1j4gwL3.png" group-title="Documentary" tvg-country="INT" tvg-quality="720p HD",Lucky Dog (720p) [720p HD]
 #EXTGRP:Documentary
 https://d3j95sejv6mybj.cloudfront.net/Lucky_Dog.m3u8
+#EXTINF:-1 tvg-id="M3UWorld4K.bd@HD" tvg-name="M3U World 4K (1080p)" tvg-logo="https://i.imgur.com/9V6lrgV.png" group-title="Documentary" tvg-country="INT" tvg-quality="4K UHD",M3U World 4K (1080p) [4K UHD]
+#EXTGRP:Documentary
+https://m3uworld4k.paid4k.workers.dev/index.m3u8
 #EXTINF:-1 tvg-id="MagellanTVNow.us@SD" tvg-name="MagellanTV Now (1080p)" tvg-logo="https://i.imgur.com/gEraSp5.png" group-title="Documentary" tvg-country="INT" tvg-quality="1080p FHD",MagellanTV Now (1080p) [1080p FHD]
 #EXTGRP:Documentary
 https://amg00376-magellan-amg00376c5-samsung-au-1708.playouts.now.amagi.tv/playlist/amg00376-magellantv-magellantvnowww-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="MRTVFarmer.mm@SD" tvg-name="MRTV Farmer" tvg-logo="https://i.imgur.com/f4PWvrW.jpg" group-title="Documentary" tvg-country="INT" tvg-quality="720p HD",MRTV Farmer [720p HD]
+#EXTGRP:Documentary
+https://mrtvott.com/e64d1675d66c7f332a0fd17649e277be---/cache/MRTV-FARMER/master.m3u8
 #EXTINF:-1 tvg-id="MWDDocumentary.mm@SD" tvg-name="MWD Documentary [Geo-blocked]" tvg-logo="https://i.imgur.com/4XV7cjU.png" group-title="Documentary" tvg-country="INT" tvg-quality="720p HD",MWD Documentary [Geo-blocked] [720p HD]
 #EXTGRP:Documentary
 http://203.81.84.130/hls/mwd_document/index.m3u8
@@ -248,15 +254,12 @@ http://185.23.80.23:8080/NANO_HD/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.mx@SD" tvg-name="National Geographic (Mexico) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentary" tvg-country="INT" tvg-quality="1080p FHD",National Geographic (Mexico) (1080p) [1080p FHD]
 #EXTGRP:Documentary
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
-#EXTINF:-1 tvg-id="NationalGeographic.ro@SD" tvg-name="National Geographic (Romania) (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentary" tvg-country="INT" tvg-quality="720p HD",National Geographic (Romania) (576i) [720p HD]
-#EXTGRP:Documentary
-https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.us@East" tvg-name="National Geographic (United States) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentary" tvg-country="INT" tvg-quality="1080p FHD",National Geographic (United States) (1080p) [1080p FHD]
 #EXTGRP:Documentary
 http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
-#EXTINF:-1 tvg-id="NationalGeographicWild.ro@HD" tvg-name="National Geographic Wild (Romania) HD (1080i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Documentary" tvg-country="INT" tvg-quality="720p HD",National Geographic Wild (Romania) HD (1080i) [720p HD]
+#EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-name="National Geographic Latin America (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentary" tvg-country="INT" tvg-quality="1080p FHD",National Geographic Latin America (1080p) [1080p FHD]
 #EXTGRP:Documentary
-https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
+http://15.204.246.24:8080/NatGeoHD/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicWild.us@East" tvg-name="National Geographic Wild (United States) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Documentary" tvg-country="INT" tvg-quality="1080p FHD",National Geographic Wild (United States) (1080p) [1080p FHD]
 #EXTGRP:Documentary
 http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8

@@ -17,6 +17,9 @@ https://j78dp856lq5r-hls-live.5centscdn.com/garshom/a3c0896531ed91d3470e8328ceee
 #EXTINF:-1 tvg-id="PBSAmerica.uk@SD" tvg-name="PBS America (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/PBS_America_2022.svg/960px-PBS_America_2022.svg.png" group-title="Education" tvg-country="UK" tvg-quality="SD",PBS America (576p) [SD]
 #EXTGRP:Education
 http://185.19.191.2:8090/PBS/index.m3u8
+#EXTINF:-1 tvg-id="5Drama.uk@SD" tvg-name="5Drama (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/22/5DRAMA.svg" group-title="Entertainment" tvg-country="UK" tvg-quality="1080p FHD",5Drama (1080p) [1080p FHD]
+#EXTGRP:Entertainment
+http://94.130.33.171:8089/33/index.m3u8
 #EXTINF:-1 tvg-id="ComedyCentral.uk@SD" tvg-name="Comedy Central (United Kingdom) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Entertainment" tvg-country="UK" tvg-quality="720p HD",Comedy Central (United Kingdom) (720p) [720p HD]
 #EXTGRP:Entertainment
 http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
@@ -65,7 +68,7 @@ https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AhlulbaytTV.uk@SD" tvg-name="Ahlulbayt TV (1080p)" tvg-logo="https://i.imgur.com/lNGJGjy.png" group-title="General" tvg-country="UK" tvg-quality="1080p FHD",Ahlulbayt TV (1080p) [1080p FHD]
 #EXTGRP:General
 https://cd198.anystream.uk:8082/hls/abtv3ng/index.m3u8
-#EXTINF:-1 tvg-id="AkaalChannel.uk@SD" tvg-name="Akaal Channel (396p) [Geo-blocked]" tvg-logo="https://i.imgur.com/K81vNbk.png" group-title="General" tvg-country="UK" tvg-quality="720p HD",Akaal Channel (396p) [Geo-blocked] [720p HD]
+#EXTINF:-1 tvg-id="AkaalChannel.uk@SD" tvg-name="Akaal Channel (396p)" tvg-logo="https://i.imgur.com/K81vNbk.png" group-title="General" tvg-country="UK" tvg-quality="720p HD",Akaal Channel (396p) [720p HD]
 #EXTGRP:General
 https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.m3u8
 #EXTINF:-1 tvg-id="BritAsiaTV.uk@HD" tvg-name="Brit Asia TV (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Brit_Asia.png" group-title="General" tvg-country="UK" tvg-quality="1080p FHD",Brit Asia TV (1080p) [1080p FHD]
@@ -73,7 +76,7 @@ https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.
 https://hls.autopo.st/hls/britasiatv/index.m3u8
 #EXTINF:-1 tvg-id="FaithUK.uk@SD" tvg-name="Faith UK (1080p)" tvg-logo="https://i.imgur.com/mn8I2wt.png" group-title="General" tvg-country="UK" tvg-quality="1080p FHD",Faith UK (1080p) [1080p FHD]
 #EXTGRP:General
-https://vse2-eu-all65.secdn.net/faithnow-c-channel/play/FaithUK.smil/playlist.m3u8
+https://vse2-eu-all53.secdn.net/faithnow-c-channel/play/FaithUK.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="FaithWorldTV.uk@SD" tvg-name="Faith World TV (1080p)" tvg-logo="https://i.imgur.com/RLHRjQ3.png" group-title="General" tvg-country="UK" tvg-quality="1080p FHD",Faith World TV (1080p) [1080p FHD]
 #EXTGRP:General
 https://faithworldtv.abs.tv/1826926230/index.m3u8
@@ -95,6 +98,9 @@ https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8
 #EXTINF:-1 tvg-id="IBCBakthi.uk@SD" tvg-name="IBC Bakthi (1080p)" tvg-logo="https://i.imgur.com/ZNEz5Wx.png" group-title="General" tvg-country="UK" tvg-quality="1080p FHD",IBC Bakthi (1080p) [1080p FHD]
 #EXTGRP:General
 https://ibc.massstream.net/IBC2/index.m3u8
+#EXTINF:-1 tvg-id="IslamChannel.uk@SD" tvg-name="Islam Channel (576p)" tvg-logo="https://i.imgur.com/bJdFH7x.png" group-title="General" tvg-country="UK" tvg-quality="SD",Islam Channel (576p) [SD]
+#EXTGRP:General
+https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index.m3u8
 #EXTINF:-1 tvg-id="KanshiTV.uk@SD" tvg-name="Kanshi TV (720p)" tvg-logo="https://i.imgur.com/w6uXMrK.png" group-title="General" tvg-country="UK" tvg-quality="720p HD",Kanshi TV (720p) [720p HD]
 #EXTGRP:General
 https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8
@@ -179,9 +185,6 @@ http://94.130.33.171:8089/44/index.m3u8
 #EXTINF:-1 tvg-id="UtsavBharat.uk@SD" tvg-name="Utsav Bharat (720p)" tvg-logo="https://i.imgur.com/IQ2n0WY.png" group-title="General" tvg-country="UK" tvg-quality="720p HD",Utsav Bharat (720p) [720p HD]
 #EXTGRP:General
 https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="UtsavPlus.uk@SD" tvg-name="Utsav Plus (720p)" tvg-logo="https://i.imgur.com/TERVtWT.png" group-title="General" tvg-country="UK" tvg-quality="720p HD",Utsav Plus (720p) [720p HD]
-#EXTGRP:General
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8
 #EXTINF:-1 tvg-id="ThePetCollective.us@UK" tvg-name="The Pet Collective UK (720p)" tvg-logo="https://i.imgur.com/yH7n2dF.png" group-title="Kids" tvg-country="UK" tvg-quality="720p HD",The Pet Collective UK (720p) [720p HD]
 #EXTGRP:Kids
 https://the-pet-collective-international-gb.samsung.wurl.tv/playlist.m3u8
