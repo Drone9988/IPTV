@@ -16,7 +16,7 @@ https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
 https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
 #EXTINF:-1 tvg-id="Action.fr@SD" tvg-name="Action (540p)" tvg-logo="https://i.imgur.com/Zv9VsVq.png" group-title="Movies" tvg-country="INT" tvg-quality="720p HD",Action (540p) [720p HD]
 #EXTGRP:Movies
-https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
+https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Action24.gr@SD" tvg-name="Action 24 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/88/Action24-logo-small.png" group-title="Movies" tvg-country="INT" tvg-quality="1080p FHD",Action 24 (1080p) [1080p FHD]
 #EXTGRP:Movies
 http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
@@ -38,6 +38,9 @@ https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-id="AMCEurope.uk@UK" tvg-name="AMC Europe (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Movies" tvg-country="INT" tvg-quality="1080p FHD",AMC Europe (1080p) [1080p FHD]
 #EXTGRP:Movies
 http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8
+#EXTINF:-1 tvg-id="AMCEurope.uk@Romania" tvg-name="AMC Europe Romania (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Movies" tvg-country="INT" tvg-quality="720p HD",AMC Europe Romania (576i) [720p HD]
+#EXTGRP:Movies
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8
 #EXTINF:-1 tvg-id="AMCLatinAmerica.us@Panregional" tvg-name="AMC Latin America (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Movies" tvg-country="INT" tvg-quality="1080p FHD",AMC Latin America (1080p) [1080p FHD]
 #EXTGRP:Movies
 http://138.121.15.230:9002/AMC/index.m3u8
@@ -131,12 +134,9 @@ http://185.227.34.179:8080/axn-black/index.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us@CentralAmerica" tvg-name="AXN Latin America (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Movies" tvg-country="INT" tvg-quality="1080p FHD",AXN Latin America (1080p) [1080p FHD]
 #EXTGRP:Movies
 http://138.121.15.230:9002/AXN/index.m3u8
-#EXTINF:-1 tvg-id="AXNLatinAmerica.us@Andes" tvg-name="AXN Latin America Andes (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Movies" tvg-country="INT" tvg-quality="1080p FHD",AXN Latin America Andes (1080p) [1080p FHD]
-#EXTGRP:Movies
-http://38.250.174.39:8199/play/a03e/index.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us@South" tvg-name="AXN Latin America South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Movies" tvg-country="INT" tvg-quality="720p HD",AXN Latin America South [720p HD]
 #EXTGRP:Movies
-http://45.184.109.11/auth/YyA6KCPL4T7MNbp-5VkaJO6GosFPhZkXovGojNHseeojqRGXOAFeDPZO8aKz6aGfvvAyVxKFpjiMZM0bLKcuJ-TWR3w91195mBfKvfdekei9_ACu7p3BeS0_Fam2GUKYZapv19zAPLrVJPwfS-J5WY9I7bn7G-hVpkoPoMNUSMpekXMO_8ricPJdc55GDjfooqm0KwBsSIrgE7LD04tUeRbyM7uYC9djNFMyTSYNeB7mP_jqGCWVngZThy6kMEokY8ci9066KYUgcgH8zAUPEEs21XjGNk_AdI8r60vG-nWXpeRMZFG4bKst2FV1G9hNnb03hivi6F66R8bH9_S95XyYY41ZUqHBiTlDPWF4mVuEG6IQZWotQurIwNSwCfjMdPifB-rdN4Q_W89HgQBlriX6kweuHMyeJKemcjUFo6W6aJPcwiPxenav3vU6XCBGMFdnNxQTHFVLST0pKT-QTr7Cb42-g_n1hn1ddrn2DGeN-ewFoq1BXiQ67JKiseQLHJN06e0VrBjZoMxl_8XDK4xWT1Zwqy2jhUYnvK0PJM2G6LfuOm34G-WsrFOS0oJ03Jc_ZKpUo3uJeBitovRfJAnZHo-815tWr-1HfROejjJ-pDrgr12OabmVotGdbkU1OE4UtGqG3S_-CEsf1rt9Sg
+http://45.184.109.11/auth/YyA6KCPL4T7MNbp-5VkaJO6GosFPhZkXovGojNHseeojqRGXOAFeDPZO8aKz6aGfvvAyVxKFpjiMZM0bLKcuJ-TWR3w91195mBfKvfdekeg7vh1pj65-GNLoNs0jPjGO_xTvGq912HCj_DZQOYy6NF2ySQCswc9B7-WbkgFiYEuUnDVyrPhqQ_8NIkcTRsggJpR3I08rIVyeVI9J6U1LUs_WZLbY5DH3dbrrgTLF8NaaNB22NwMVww3jXw8Hz5XLby4x_RTjszv_LYDhrWA5QUHvptBZgv4CAQrdxM7Iw5KEsiBkrVCn19Lo24rQa_WeCudOto5PHoThizjfEDrgn_MfXwpsSDGhgaTw4wFa0JGbbruIAc3uswGzYgzkNwyPbXOpYCR4JoXCrkvjefJJhYTnQ_hpoaOJxLPi_efVhDwLfALZFB1JfXKHBEidWkpAqUE6WlOmxtEtbHrKv3RU6x96aEDdrXxt680hSON-5b_-6tZPnui-g2OU2gxiQJknKHIXvvEakbJqEAj5rdc0q9iIsrl7B4BX4AKKhxWZNhHV5ghphp0mloQtwYfDo4NwsJ6qhaydWhE7b9AF5XizUKdzD6soMHoSrKlRqP9kyc1GOCtyXN1UqGfUmiCNSjnI
 #EXTINF:-1 tvg-id="B4UBhojpuri.in@SD" tvg-name="B4U Bhojpuri (1080p)" tvg-logo="https://i.imgur.com/NwOQUDp.png" group-title="Movies" tvg-country="INT" tvg-quality="1080p FHD",B4U Bhojpuri (1080p) [1080p FHD]
 #EXTGRP:Movies
 https://p-tr1.planetcast.in/B4U_Bhojpuri/master.m3u8
@@ -175,13 +175,13 @@ https://cafefhls.wns.live/hls/stream.m3u8
 https://canal.mediaserver.com.co/live/cinedios.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn@HD" tvg-name="CCTV-6 HD (1080p)" tvg-logo="https://i.imgur.com/rFiaef7.png" group-title="Movies" tvg-country="INT" tvg-quality="1080p FHD",CCTV-6 HD (1080p) [1080p FHD]
 #EXTGRP:Movies
-http://204.12.241.18:82/live/cctv6md.m3u8?jsbt=1798607566&jsbk=063ab7b732dfc2414f2c37f4e98f5fb1&from=zbdq11
+http://204.12.241.18:82/live/cctv6md.m3u8?jsbt=1798638325&jsbk=f4032fe6df123666106f576bc1be6497&from=zbdq11
 #EXTINF:-1 tvg-id="CCTVStormTheater.cn@HD" tvg-name="CCTV-Storm Theater (1080p)" tvg-logo="https://i.imgur.com/rEttkKm.png" group-title="Movies" tvg-country="INT" tvg-quality="1080p FHD",CCTV-Storm Theater (1080p) [1080p FHD]
 #EXTGRP:Movies
-http://107.150.55.138:82/live/fyjc.m3u8?jsbt=1798607566&jsbk=739cd440e5ebc3ab78595956c0829d0a
+http://107.150.55.138:82/live/fyjc.m3u8?jsbt=1798638325&jsbk=34bddd1d7793fbe1260312601297db38
 #EXTINF:-1 tvg-id="CCTVTheFirstTheater.cn@HD" tvg-name="CCTV-The First Theater (1080p)" tvg-logo="https://i.imgur.com/eFxD3hq.png" group-title="Movies" tvg-country="INT" tvg-quality="1080p FHD",CCTV-The First Theater (1080p) [1080p FHD]
 #EXTGRP:Movies
-http://107.150.55.138:82/live/dyjc.m3u8?jsbt=1798607566&jsbk=5b6426456ffb986b8431150ecfc61803
+http://107.150.55.138:82/live/dyjc.m3u8?jsbt=1798638325&jsbk=af6f0efc19e492c1134a1b73e2871e99
 #EXTINF:-1 tvg-id="Charge.us@SD" tvg-name="Charge! (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/Charge!_network_logo.png/revision/latest/scale-to-width-down/512/" group-title="Movies" tvg-country="INT" tvg-quality="1080p FHD",Charge! (1080p) [1080p FHD]
 #EXTGRP:Movies
 https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
@@ -214,16 +214,13 @@ https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/
 https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
 #EXTINF:-1 tvg-id="CinePlusClassic.fr@SD" tvg-name="Cine+ Classic (1080p)" tvg-logo="https://i.imgur.com/y2zeLS3.jpeg" group-title="Movies" tvg-country="INT" tvg-quality="1080p FHD",Cine+ Classic (1080p) [1080p FHD]
 #EXTGRP:Movies
-http://109.205.187.150:8008/sunshine/ofnobxBygzgfrcFsEt_uvj08hWX7Tie_DD5LnRlsk6rJ3j3qqeJPr5wdXLEO9LI4nCKADf-JuT9-il6rklK3SdEysJwgdYGBxtt381YsWp65WOEDTqRu7p4kvqIB3PxYtpdqI4ElglRStfNwKsKQIDTqZRQ3Tu6kei0bOhjUO8QiZf2iSAne2MrMviZ8sEXKzgRC2ma-bc_OFv0Nk770YIF5dMDBcjI4SBRO2JeeTznOp1VsDhV-7rnPLgokoBb1/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/DqSOaUcgg8gcmJtyKwveTaJwpv5uDrMu0UHtk4a9u2eu3dsg_1K_ITkTT1GZj7dM5lPRbvtfeETyJxiiieXt-HpaifHrs46z9CuHP_aIvQRkVknJq3r4uE0JQDGOV6Uy_vDuGL7nBw2TJKoYGHDXPc84uJnnvkyf6y0tTolx7UYifbdlZSW1e-E8R-FU-WahLe9HXgVeigSG6eHX7G7yitKsoo-f9mwQHyl_bVwDZixygfNCfRKPgPtBYDyK39z7/hls/index.m3u8
 #EXTINF:-1 tvg-id="Cinecanal.us@Panregional" tvg-name="Cinecanal (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Movies" tvg-country="INT" tvg-quality="1080p FHD",Cinecanal (1080p) [1080p FHD]
 #EXTGRP:Movies
 http://15.204.246.24:8080/CinecanalHD/index.m3u8
-#EXTINF:-1 tvg-id="Cinecanal.us@Pacific" tvg-name="Cinecanal Pacific (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Movies" tvg-country="INT" tvg-quality="1080p FHD",Cinecanal Pacific (1080p) [1080p FHD]
-#EXTGRP:Movies
-http://38.250.174.39:8199/play/a03c/index.m3u8
 #EXTINF:-1 tvg-id="Cinecanal.us@South" tvg-name="Cinecanal South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Movies" tvg-country="INT" tvg-quality="720p HD",Cinecanal South [720p HD]
 #EXTGRP:Movies
-http://45.184.109.11/auth/vmbIOEIO_lHEkYUafOcGGXVCfHtTHzD7UFT2doBcgKrxisb3XV13M-UygYz3M_bCMACLq4yTbsu3DtW3_5ubv7Rt39D9uYW6HTqSkkPBBGGMUXYeOo2NJ9Gy3QIy01QxWAiprYMG0gmJBKowBsUScg0aytVdIptUkWPTbXjsVYu90FXPuE-3Yt5vjU6GaeqhcmQisAYmPqFFgtM3LXW0AKvqD-qlpqYdFpydSLbwy6fkPH7z4wkulVBVkvUjqPoXa5enVy4CK2Qm0Ew9lRihpoiYSSKTKjHSJWuw2Oql9X3-yktijX9vSa5RVKFWVloWNViFohkwiQyKUqT1HH96KLHt9gdtxzl0D_RC1k0JzIKA91pB0eR9iGtkLWubpSQEj-oBqotfpNqQRQLmlMAhWAONdu6dJHJelzXIupiTimoT2QKSCSBte1ci7SpEznGV8_1wsKv4094EBd7bJHbw5JjffbsyFBKo36Ndq7fNdbf1St-j_7hAkwWh43QLprQjcBMov3VHmE8GtFehKZG8AD6cSOS9iZX1Nc08lFugcIDRfJR5_4tc-59gjz07g7_LfGvog-hQ1_ZjYigrY0aoTi5FxIfkh_gtrA14yN2hl4GqsqejFjZXNOdCa9YQf-p66qaPplgtqd03e3pxd5pZRQ
+http://45.184.109.11/auth/vmbIOEIO_lHEkYUafOcGGXVCfHtTHzD7UFT2doBcgKrxisb3XV13M-UygYz3M_bCMACLq4yTbsu3DtW3_5ubv7Rt39D9uYW6HTqSkkPBBGFvgTN08uFvB3CzlQ-DLsVNSTKdxzL-mYsdn3X2Pd-kGNdy8D35Q3q9MIXY1IBrwN9g7stZuD2F2nIViFgHLVt5iH28ErYGTCUBc98FEN9B_fQxprfN-tx5wYsyHYfMhb0PMB1ITA1p-fbf6RzM63auSSbPW3yMt0-keR9gByrJ8iIxZN584IeHepIiFFU06sbAIzQPfBr00B6RlsNXcU47qUQHLFYPrMRdp2eqTQ2Y8Sd_MIGfuRQaDFaywcqpYhQWwDCw0xqBMaaYj8fHOasobNgNpPdidTa3-gn8JTUL8Ygw784s3SrleiPW7D3j-V5HX0lBjg9d0Vx6tbtRt5yDtrOsYlJ2ZHCop05dwhJPQO9xMI0plJeI4qtiDvWOred6i6ghPeAx59Ad7t3yTxSxBr2F1kUWlZorFa6O_8qIeFmoLhvLperY7daatJVq2m0Y9RNiblPbaUBf5RSDlxj8jgZpBmAZmszUjzkzCi_kGbr_bTrUupIjyjxxuxxr99K7wgDbSJ9QNtLZIcb-4s_S
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro@HD" tvg-name="Cinemaraton Plus (1080i)" tvg-logo="https://assets.antenaplay.ro/2026/03/10/RMNdkVBCTNfsogsYqHaB.png" group-title="Movies" tvg-country="INT" tvg-quality="720p HD",Cinemaraton Plus (1080i) [720p HD]
 #EXTGRP:Movies
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
@@ -268,7 +265,10 @@ https://streaming.onnethn.com/HBO2/playlist.m3u8
 http://45.171.64.30:6060/play/a00i/index.m3u8
 #EXTINF:-1 tvg-id="HerSphere.us@SD" tvg-name="HerSphere (1080p) [Geo-blocked]" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3ed082aa-5659-4fd0-8775-22613a65f924/HerSphere_1500x1000_Logo_Dark.png" group-title="Movies" tvg-country="INT" tvg-quality="1080p FHD",HerSphere (1080p) [Geo-blocked] [1080p FHD]
 #EXTGRP:Movies
-https://amg00353-lionsgatestudios-amg00353c3-vizio-us-802.playouts.now.amagi.tv/ts-us-e2-n1/playlist/amg00353-lionsgatetvfast-hersphere-vizious/playlist.m3u8?route_version=v2
+https://amg00353-lionsgatestudios-amg00353c3-vizio-us-802.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-hersphere-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="HTVCMovies.vn@SD" tvg-name="HTVC Movies (720p)" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/HTVC%20Phim%20HD.png" group-title="Movies" tvg-country="INT" tvg-quality="720p HD",HTVC Movies (720p) [720p HD]
+#EXTGRP:Movies
+https://livecdn-vthcm-bp.vieon.vn/7eea9168b6bf6e25c4d7c4f318f0567a/1798724727000/livetv/group-04/59b0a6687f2273069f2dfb0fecb9e03d/playlist.m3u8?c=a
 #EXTINF:-1 tvg-id="IndywoodTV.in@SD" tvg-name="Indywood TV (720p)" tvg-logo="https://i.ibb.co/jT3NCPp/logo-tv.png" group-title="Movies" tvg-country="INT" tvg-quality="720p HD",Indywood TV (720p) [720p HD]
 #EXTGRP:Movies
 https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
@@ -344,9 +344,12 @@ http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-name="Star Channel Latin America (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Movies" tvg-country="INT" tvg-quality="1080p FHD",Star Channel Latin America (1080p) [1080p FHD]
 #EXTGRP:Movies
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@CentralAmerica" tvg-name="Star Channel Latin America Central America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Movies" tvg-country="INT" tvg-quality="720p HD",Star Channel Latin America Central America [720p HD]
+#EXTGRP:Movies
+http://45.130.161.15:8000/play/a044/index.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@South" tvg-name="Star Channel Latin America South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Movies" tvg-country="INT" tvg-quality="720p HD",Star Channel Latin America South [720p HD]
 #EXTGRP:Movies
-http://45.184.109.11/auth/HEHCD6nfVastkbI5auVnAse3DZUHEYOy4p1kJ5_7H4j50BV3Iu7yZF9K34c2u371FhuTP0eUgq_pCjdhUIqVMQC7ULIwjMp9S2pEt-1jhWLBNWkZ-2y2SsE8iYXvBOL_nJEn4mFGIZpTth9UAOgsbqkC91aRRhb9GY5nG7DLmYSoWU3BogkX-aI2SHfVu0jI27nKZaK5DWGUnUCkrFPywdu9HMwQy7HRw24PQtsNyC9_4n5lpK1va65XFY-19O9oIamBPV6JnWyHOqWCFh1YrX-MWOuV91ENbRh3Q8okmy2aSWcf7ovK04D1tA12n-NNvphovLewkjtd9jIfaFKW1YyYC3RUvSfDriiJ29HCWgpJ2gayHUeYbHeQMZ5EcSstd9jyODSwh5Uh1rDswmjrhhqLuuMoStyj5uK8lsg7rqKUfev4vbto72pQM3lcZGBVmwcSzJNN7QLbjnmmWkhs2a3PWV_Rym9vrJ1s3JPUitE4S-BVYrJ_H_vXaMzdu6g7MW3gz0rdiUGv6NmpW5yUo6MeSnKeiZS-H0DsENqmtksGgilhi29-8ssJPGNoNNvmicrwAx7pjvLu4shkQXQq4YBlvYjG1cHifUKGqyDqEJOwND6ts5Du7vfw0f8VEqTjFh68L2Uuf-zyEU3tbanvdQ
+http://45.184.109.11/auth/HEHCD6nfVastkbI5auVnAse3DZUHEYOy4p1kJ5_7H4j50BV3Iu7yZF9K34c2u371FhuTP0eUgq_pCjdhUIqVMQC7ULIwjMp9S2pEt-1jhWIuWhlHzHcg6NHwireWazIjBx3EG91i5p2nPnqP_tDQS3XJqviXCm6GM49mxrk3ajDIL7HyJg42R-CpQ-gXPJnKO1pIfqbB-UJXO8d6nSjsdhZ5f_mbnLaDO2ARi_OErgC4ytETOBS2_F0d9KKTPkwtkSzdn4QbyNS0djBkvUJGTSASbWAA4Gkzc7ijVVeEP5v6ByhgJAdKeqgjHNUX-sdPqLpC9VtbY0Ng3QY2vzyh1QuCQdAIMQGDQ7aIAWVd1toChzG0LotQ0zsAFKLMLFNzgYKW1A707GCfbtzEKqhya3Bd3kISWmS41b623ANlatOE-OCfITcdLHBmOO2EisLdVA-bc9rVBlBbGkStASTh5a_UnSPVtZqN3zoFCo6Hy1ofcVub3gaBdycEDQInjRvhjPCRp_dC1oKQB8XINOoDLXACca5H3N8mCv48YNFipOSKBZ5H_9NVCtLSmt8BJNHp_PPZYg8cU5YqfTD4Cl4UU9tOsxVyWOEKGMNls1QQaEDydbs7VX6c80I-eu_Kc3m_
 #EXTINF:-1 tvg-id="SYFY.us@East" tvg-name="SYFY (720p)" tvg-logo="https://i.imgur.com/4fMWhUE.png" group-title="Movies" tvg-country="INT" tvg-quality="720p HD",SYFY (720p) [720p HD]
 #EXTGRP:Movies
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
