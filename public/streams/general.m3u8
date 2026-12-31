@@ -13,19 +13,19 @@ https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunk
 https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8
 #EXTINF:-1 tvg-id="10Sydney.au" tvg-name="10 HD" tvg-logo="https://i.imgur.com/ZjKvXPn.png" group-title="General" tvg-country="AU" tvg-quality="720p HD",10 HD [720p HD]
 #EXTGRP:General
-https://dai.google.com/linear/hls/pa/event/kIanX1fxR7isFhfnvLSKTA/stream/6975446a-7336-411e-b957-e6f575ff19b9:CHS/master.m3u8
+https://dai.google.com/linear/hls/pa/event/kIanX1fxR7isFhfnvLSKTA/stream/17b74063-2abc-4b11-9ffb-3e6d906b5d81:TUL/master.m3u8
 #EXTINF:-1 tvg-id="10Peach.au" tvg-name="10 Peach" tvg-logo="https://i.imgur.com/NlZLut8.png" group-title="General" tvg-country="AU" tvg-quality="720p HD",10 Peach [720p HD]
 #EXTGRP:General
-https://dai.google.com/linear/hls/pa/event/g-1wsnh4RZ6khrx3LSzKgQ/stream/ca322b8c-77e7-427a-b79b-13227a06882c:DLS/master.m3u8
+https://dai.google.com/linear/hls/pa/event/g-1wsnh4RZ6khrx3LSzKgQ/stream/23793eb8-a61f-481c-b003-a87c22cd59dd:TUL/master.m3u8
 #EXTINF:-1 tvg-id="12TVParma.it" tvg-name="12 Tv Parma" tvg-logo="https://i.imgur.com/xnUgx6b.png" group-title="General" tvg-country="IT" tvg-quality="720p HD",12 Tv Parma [720p HD]
 #EXTGRP:General
 https://5929b138b139d.streamlock.net/12TVParma/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="13C.cl" tvg-name="13 Cultura" tvg-logo="https://i.imgur.com/49QkKWv.png" group-title="General" tvg-country="CL" tvg-quality="720p HD",13 Cultura [720p HD]
 #EXTGRP:General
-https://dai.google.com/linear/hls/pa/event/GI-9cp_bT8KcerLpZwkuhw/stream/787e1010-7d37-40bb-9c4b-425cf1734a21:CHS/master.m3u8
+https://dai.google.com/linear/hls/pa/event/GI-9cp_bT8KcerLpZwkuhw/stream/c3ab07d0-a298-41c0-ba6b-5c0579c7f3c3:MRN2/master.m3u8
 #EXTINF:-1 tvg-id="13T.cl" tvg-name="13 Teleseries" tvg-logo="https://i.imgur.com/aJMBnse.png" group-title="General" tvg-country="CL" tvg-quality="720p HD",13 Teleseries [720p HD]
 #EXTGRP:General
-https://dai.google.com/linear/hls/pa/event/f4TrySe8SoiGF8Lu3EIq1g/stream/5da592c4-7a79-4ee5-8ee1-e52c2f9feefc:TUL/master.m3u8
+https://dai.google.com/linear/hls/pa/event/f4TrySe8SoiGF8Lu3EIq1g/stream/e646b89d-ec1e-4759-9e14-8681bf36e580:ATL/master.m3u8
 #EXTINF:-1 tvg-id="16annieincintaPlutoTV.int" tvg-name="16 anni e incinta – Pluto TV" tvg-logo="https://i.imgur.com/4BHrbP7.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",16 anni e incinta – Pluto TV [720p HD]
 #EXTGRP:General
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60940a07d88ba90007b9cb71/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
@@ -79,13 +79,13 @@ http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f4d878d3d19b30007d2e782/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=96&deviceId=5f4d878d3d19b30007d2e782&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
 #EXTINF:-1 tvg-id="7flix.au" tvg-name="7flix" tvg-logo="https://i.imgur.com/6iIYCyC.png" group-title="General" tvg-country="AU" tvg-quality="720p HD",7flix [720p HD]
 #EXTGRP:General
-https://csm-e-cesevextprdausw2live-0ffdca2d672e44360.bln1.yospace.com/csm/extlive/sevenprd01,SYD6.m3u8?appId=7plus&deviceType=androidtv&platformType=tv&ppId=be191eaf32a61baf8ea60a6acace1d8ed16671a1bb7343a085364945bd6e58d6&videoType=live&accountId=5650355166001&advertId=null&uaId=be191eaf32a61baf8ea60a6acace1d8ed16671a1bb7343a085364945bd6e58d6&optinDeviceType=adid&optinAdTracking=0&pc=6500&deviceId=fm-k_zfMS1it5axvWRqkRt&mstatus=true&omsdk=JnNka19hcGlzPTc%3D&ozid=b09f7dc3-3999-47c7-a09f-8dce404c0455&referenceId=SYD6MPL&vid=6371775817112&yo.hb=10000&yo.ac=true&pp=csai-tv&custParams=y%253D9%2526c%253Dn%2526dpc%253D8023%2526oi1%253D80671533-5a40-64af-c9e8-fbeffb9fb6c7%2526od1%253DA8%2526ois%253D5a6d3bb9-1532-4b1c-81af-cd434c85a6f2%2526ouc%253D1&y=9&c=n&dpc=8023&yo.lb=400&sessionid=ZHQtYW5kcm9pZHR2_Y2ktMEhOUjZOR0NJMEJFQTowMDAwMDAwNg_ZGktZm0ta196Zk1TMWl0NWF4dldScWtSdA_dWktMTk3NTJhNjJmNTNmNDM3NzkxODU0ODY3ODhmNTMzNTE_ci0w&yo.pp=c2Vzc2lvbmlkPVpIUXRZVzVrY205cFpIUjJfWTJrdE1FaE9ValpPUjBOSk1FSkZRVG93TURBd01EQXdOZ19aR2t0Wm0wdGExOTZaazFUTVdsME5XRjRkbGRTY1d0U2RBX2RXa3RNVGszTlRKaE5qSm1OVE5tTkRNM056a3hPRFUwT0RZM09EaG1OVE16TlRFX2NpMHcmaGRudHM9ZXhwPTE3OTg4MDg5NzB-YWNsPS8qfmlkPVpIUXRZVzVrY205cFpIUjJfWTJrdE1FaE9ValpPUjBOSk1FSkZRVG93TURBd01EQXdOZ19aR2t0Wm0wdGExOTZaazFUTVdsME5XRjRkbGRTY1d0U2RBX2RXa3RNVGszTlRKaE5qSm1OVE5tTkRNM056a3hPRFUwT0RZM09EaG1OVE16TlRFX2NpMHd-aG1hYz0wZWUxNmVjMWM0ZTM5ZTYwZjE0YmU1Nzg4N2Y5OWYyNDBmNmEwODY2ODNhZDQ3MjhjMDkxODgxNzliMWUwZDA4JlBvbGljeT1leUpUZEdGMFpXMWxiblFpT2x0N0lsSmxjMjkxY21ObElqb2lhSFIwY0hNNkx5OHFYRnd-S25ObGMzTnBiMjVwWkQxYVNGRjBXVmMxYTJOdE9YQmFTRkl5WDFreWEzUk5SV2hQVldwYVQxSXdUa3BOUlVwR1VWUnZkMDFFUVhkTlJFRjNUbWRmV2tkcmRGcHRNSFJoTVRrMldtc3hWRTFYYkRCT1YwWTBaR3hrVTJOWGRGTmtRVjlrVjJ0MFRWUnJNMDVVU21oT2FrcHRUbFJPYlU1RVRUTk9lbXQ0VDBSVk1FOUVXVE5QUkdodFRsUk5lazVVUlY5amFUQjNLaUlzSWtOdmJtUnBkR2x2YmlJNmV5SkVZWFJsVEdWemMxUm9ZVzRpT25zaVFWZFRPa1Z3YjJOb1ZHbHRaU0k2TVRjNU9EZ3dPRGszTUgwc0lrUmhkR1ZIY21WaGRHVnlWR2hoYmlJNmV5SkJWMU02UlhCdlkyaFVhVzFsSWpveE56azROekl5TlRZNWZYMTlYWDBfJlNpZ25hdHVyZT1kc0JnZ3R0VXBMYXVGRWxUcG5pQnNCSFNZWFdINUFxN2xjU3dtYW5oMTFaMzQzSDlHNDhldlBzTHhBWnZOQ3dtdnd6NTdwN2UwaTlKSDV0VmtsTm9tM3pDNHVhcVNEQlY1NTdXdy01azRSblJ5cGp5ZER4VzFJNzBRMVhjQkc4Z0p-TUFzcURmSmFUS09kZkUyWXZrSEJ2WWFiRUtnNGFIQUVIfkcweTEwUWd6fmxsRnZJRHgtWGtOdHZYYTZRQm5oejdCaGxXMXotTk1Bc29kem45VzBCeUdZUTdncnFkeVFnbkw3d1ZGYUZTUE1BOFZmLVltRnp1ZGUwck4zUn53ZmdSWn5zeUNtaXZuaklxdmItVnNyd1lMVTg1UHc5U2t0aXNjUmpGdjBHNDMyMlR-LWE4WG5DWkxVcUNKV05Cc0s5cjhVdWc4ODJvWGpUUDlQN3oydmdfXyZLZXktUGFpci1JZD1BUEtBSU9UNE02S042Q1FPQVdFUQ&yo.oh=Y3NtLWUtc2V2ZW5leHRwcmRsaXZlLWViLmJsbjEueW9zcGFjZS5jb20=
+https://csm-e-cesevextprdausw2live-0ffdca2d672e44360.bln1.yospace.com/csm/extlive/sevenprd01,SYD6.m3u8?appId=7plus&deviceType=androidtv&platformType=tv&ppId=be191eaf32a61baf8ea60a6acace1d8ed16671a1bb7343a085364945bd6e58d6&videoType=live&accountId=5650355166001&advertId=null&uaId=be191eaf32a61baf8ea60a6acace1d8ed16671a1bb7343a085364945bd6e58d6&optinDeviceType=adid&optinAdTracking=0&pc=6500&deviceId=fm-k_zfMS1it5axvWRqkRt&mstatus=true&omsdk=JnNka19hcGlzPTc%3D&ozid=b09f7dc3-3999-47c7-a09f-8dce404c0455&referenceId=SYD6MPL&vid=6371775817112&yo.hb=10000&yo.ac=true&pp=csai-tv&custParams=y%253D9%2526c%253Dn%2526dpc%253D8023&y=9&c=n&dpc=8023&yo.lb=400&sessionid=ZHQtYW5kcm9pZHR2_Y2ktMEhOUjdHTExGTzU1RTowMDAwMDAwMg_ZGktZm0ta196Zk1TMWl0NWF4dldScWtSdA_dWktMTk3NTJhNjJmNTNmNDM3NzkxODU0ODY3ODhmNTMzNTE_ci0w&yo.pp=c2Vzc2lvbmlkPVpIUXRZVzVrY205cFpIUjJfWTJrdE1FaE9VamRIVEV4R1R6VTFSVG93TURBd01EQXdNZ19aR2t0Wm0wdGExOTZaazFUTVdsME5XRjRkbGRTY1d0U2RBX2RXa3RNVGszTlRKaE5qSm1OVE5tTkRNM056a3hPRFUwT0RZM09EaG1OVE16TlRFX2NpMHcmaGRudHM9ZXhwPTE3OTg4NDEzNzB-YWNsPS8qfmlkPVpIUXRZVzVrY205cFpIUjJfWTJrdE1FaE9VamRIVEV4R1R6VTFSVG93TURBd01EQXdNZ19aR2t0Wm0wdGExOTZaazFUTVdsME5XRjRkbGRTY1d0U2RBX2RXa3RNVGszTlRKaE5qSm1OVE5tTkRNM056a3hPRFUwT0RZM09EaG1OVE16TlRFX2NpMHd-aG1hYz03NGRmZGNiNWFhNzEzNTU3NjYwYTkyZGEyY2JmNmU1YjgwNzMyNTg3NDI2NzhlODljNjRmNmQwYWQxNDU2NWU4JlBvbGljeT1leUpUZEdGMFpXMWxiblFpT2x0N0lsSmxjMjkxY21ObElqb2lhSFIwY0hNNkx5OHFYRnd-S25ObGMzTnBiMjVwWkQxYVNGRjBXVmMxYTJOdE9YQmFTRkl5WDFreWEzUk5SV2hQVldwa1NGUkZlRWRVZWxVeFVsUnZkMDFFUVhkTlJFRjNUV2RmV2tkcmRGcHRNSFJoTVRrMldtc3hWRTFYYkRCT1YwWTBaR3hrVTJOWGRGTmtRVjlrVjJ0MFRWUnJNMDVVU21oT2FrcHRUbFJPYlU1RVRUTk9lbXQ0VDBSVk1FOUVXVE5QUkdodFRsUk5lazVVUlY5amFUQjNLaUlzSWtOdmJtUnBkR2x2YmlJNmV5SkVZWFJsVEdWemMxUm9ZVzRpT25zaVFWZFRPa1Z3YjJOb1ZHbHRaU0k2TVRjNU9EZzBNVE0zTUgwc0lrUmhkR1ZIY21WaGRHVnlWR2hoYmlJNmV5SkJWMU02UlhCdlkyaFVhVzFsSWpveE56azROelUwT1RZNWZYMTlYWDBfJlNpZ25hdHVyZT1XUExDaFJnfmRiT1g2MFRRdldsTGQ3YkNLODJqbFQtNTJtcX5BdkQtYTlmYUVSYTY0Y3F6SEZHaDVxbDRqSUJRNFVZbXlyZlVqbW1uMENPV0RhQk0yfjFTV2g5dGN3bWlacklydDhMMDNEVklFRnpTd21vcllQS0o0cHdEa2NSR2xacXFrc3JCTWZuZEhKTmlzbUFWMnk1dTF3cUprQklwMzhZQmI0dmdyU3B6ZmRYVjMzSm9qQ3VUbGdEWnlwcDB6U35EVH5ncnlVSzFLRk5LQ0J0YVh0OE5TT1NaaU9takNHdU85Y25CUkkzZ3VhODdxc1c3WG13Nm9lfnVSWExHRTlxVjJ5THRLU0gtUWtFYkpCVnV0cHdqanlpam82OU9ISzh1Ylg1VndrWDF-dnRxQzNrVXpkLUpZbTZ4aUlCRkFmSXlUWHhPQ1hkflkzVnEwZjB0elFfXyZLZXktUGFpci1JZD1BUEtBSU9UNE02S042Q1FPQVdFUQ&yo.oh=Y3NtLWUtc2V2ZW5leHRwcmRsaXZlLWViLmJsbjEueW9zcGFjZS5jb20=
 #EXTINF:-1 tvg-id="7mate.au" tvg-name="7mate" tvg-logo="https://i.imgur.com/zpr12HP.png" group-title="General" tvg-country="AU" tvg-quality="720p HD",7mate [720p HD]
 #EXTGRP:General
-https://csm-e-cesevextprdausw2live-0a758e73f5bdb8a2a.bln1.yospace.com/csm/extlive/sevenprd01,SYD3.m3u8?appId=7plus&deviceType=androidtv&platformType=tv&ppId=be191eaf32a61baf8ea60a6acace1d8ed16671a1bb7343a085364945bd6e58d6&videoType=live&accountId=5650355166001&advertId=null&uaId=be191eaf32a61baf8ea60a6acace1d8ed16671a1bb7343a085364945bd6e58d6&optinDeviceType=adid&optinAdTracking=0&pc=6500&deviceId=fm-k_zfMS1it5axvWRqkRt&mstatus=true&omsdk=JnNka19hcGlzPTc%3D&ozid=b09f7dc3-3999-47c7-a09f-8dce404c0455&referenceId=SYD3MPL&vid=6363902449112&yo.hb=10000&yo.ac=true&pp=csai-tv&custParams=y%253D9%2526c%253Dn%2526dpc%253D8023%2526oi1%253D80671533-5a40-64af-c9e8-fbeffb9fb6c7%2526od1%253DA8%2526ois%253D5a6d3bb9-1532-4b1c-81af-cd434c85a6f2%2526ouc%253D1&y=9&c=n&dpc=8023&yo.lb=400&sessionid=ZHQtYW5kcm9pZHR2_Y2ktMEhOUjVVQk5FNTU2RTowMDAwMDAwMQ_ZGktZm0ta196Zk1TMWl0NWF4dldScWtSdA_dWktMTk3NTJhNjJmNTNmNDM3NzkxODU0ODY3ODhmNTMzNTE_ci0w&yo.pp=c2Vzc2lvbmlkPVpIUXRZVzVrY205cFpIUjJfWTJrdE1FaE9ValZWUWs1Rk5UVTJSVG93TURBd01EQXdNUV9aR2t0Wm0wdGExOTZaazFUTVdsME5XRjRkbGRTY1d0U2RBX2RXa3RNVGszTlRKaE5qSm1OVE5tTkRNM056a3hPRFUwT0RZM09EaG1OVE16TlRFX2NpMHcmaGRudHM9ZXhwPTE3OTg4MDg5NzB-YWNsPS8qfmlkPVpIUXRZVzVrY205cFpIUjJfWTJrdE1FaE9ValZWUWs1Rk5UVTJSVG93TURBd01EQXdNUV9aR2t0Wm0wdGExOTZaazFUTVdsME5XRjRkbGRTY1d0U2RBX2RXa3RNVGszTlRKaE5qSm1OVE5tTkRNM056a3hPRFUwT0RZM09EaG1OVE16TlRFX2NpMHd-aG1hYz03ODZhY2YyODBlOWViMjE0YmFmODJhYTgyNTQyNTE0YTkxMTdhZTk3YjFhOWFlNGNkNTE2ZTQ3ZDcyM2Q1YjdmJlBvbGljeT1leUpUZEdGMFpXMWxiblFpT2x0N0lsSmxjMjkxY21ObElqb2lhSFIwY0hNNkx5OHFYRnd-S25ObGMzTnBiMjVwWkQxYVNGRjBXVmMxYTJOdE9YQmFTRkl5WDFreWEzUk5SV2hQVldwV1ZsRnJOVVpPVkZVeVVsUnZkMDFFUVhkTlJFRjNUVkZmV2tkcmRGcHRNSFJoTVRrMldtc3hWRTFYYkRCT1YwWTBaR3hrVTJOWGRGTmtRVjlrVjJ0MFRWUnJNMDVVU21oT2FrcHRUbFJPYlU1RVRUTk9lbXQ0VDBSVk1FOUVXVE5QUkdodFRsUk5lazVVUlY5amFUQjNLaUlzSWtOdmJtUnBkR2x2YmlJNmV5SkVZWFJsVEdWemMxUm9ZVzRpT25zaVFWZFRPa1Z3YjJOb1ZHbHRaU0k2TVRjNU9EZ3dPRGszTUgwc0lrUmhkR1ZIY21WaGRHVnlWR2hoYmlJNmV5SkJWMU02UlhCdlkyaFVhVzFsSWpveE56azROekl5TlRZNWZYMTlYWDBfJlNpZ25hdHVyZT1SZX5pZ01FeVk1WEV5ZUpjYzNlb2VoM1VwWDdDcnlBdFdSZWpKZ25sQldFSnFnMlF3NXdMM3p4U2l0cTY4cU15Wi1Ga3VOYno1Q0EyWUJwWWpWSGo4RTNTUklJZjJxODk2Z1lnUk5qSThZMEFjdEZqZG12Ym5pMWRuNi1ObXdmNFZkeWoyLXM5c3dhLUNoOXJmdnN1Wk1wUU40aTlqak9ZMFJRLWp1NldFcC15cnZKTnVveFNUNm1jbUhnM1BicEFHVWxtZUh1bC0yaVYzVXM2SH40N3FPZUlZRk1Ia0VJMEF3VHdYR1NHWTk4S21vfmVpUlZkU1BnUjZYfkx6SGxqVGZjVmJNNU5Ga0tOWWo3MURITWVzU1hlOVdyWngxRmlSYzVTdmdTZFp3b1N6TE85MkJZTTRFSGpKNE5RZ0h-YUF5WjN5MUJZblZsTmZFNjJDQmhkV1FfXyZLZXktUGFpci1JZD1BUEtBSU9UNE02S042Q1FPQVdFUQ&yo.oh=Y3NtLWUtc2V2ZW5leHRwcmRsaXZlLWViLmJsbjEueW9zcGFjZS5jb20=
+https://csm-e-cesevextprdausw2live-061bc57c5d13904ec.bln1.yospace.com/csm/extlive/sevenprd01,SYD3.m3u8?appId=7plus&deviceType=androidtv&platformType=tv&ppId=be191eaf32a61baf8ea60a6acace1d8ed16671a1bb7343a085364945bd6e58d6&videoType=live&accountId=5650355166001&advertId=null&uaId=be191eaf32a61baf8ea60a6acace1d8ed16671a1bb7343a085364945bd6e58d6&optinDeviceType=adid&optinAdTracking=0&pc=6500&deviceId=fm-k_zfMS1it5axvWRqkRt&mstatus=true&omsdk=JnNka19hcGlzPTc%3D&ozid=b09f7dc3-3999-47c7-a09f-8dce404c0455&referenceId=SYD3MPL&vid=6363902449112&yo.hb=10000&yo.ac=true&pp=csai-tv&custParams=y%253D9%2526c%253Dn%2526dpc%253D8023%2526oi1%253D80671533-5a40-64af-c9e8-fbeffb9fb6c7%2526od1%253DA8%2526ois%253D5a6d3bb9-1532-4b1c-81af-cd434c85a6f2%2526ouc%253D1&y=9&c=n&dpc=8023&yo.lb=400&sessionid=ZHQtYW5kcm9pZHR2_Y2ktMEhOUjdHTExGTkIwUzowMDAwMDAwMw_ZGktZm0ta196Zk1TMWl0NWF4dldScWtSdA_dWktMTk3NTJhNjJmNTNmNDM3NzkxODU0ODY3ODhmNTMzNTE_ci0w&yo.pp=c2Vzc2lvbmlkPVpIUXRZVzVrY205cFpIUjJfWTJrdE1FaE9VamRIVEV4R1RrSXdVem93TURBd01EQXdNd19aR2t0Wm0wdGExOTZaazFUTVdsME5XRjRkbGRTY1d0U2RBX2RXa3RNVGszTlRKaE5qSm1OVE5tTkRNM056a3hPRFUwT0RZM09EaG1OVE16TlRFX2NpMHcmaGRudHM9ZXhwPTE3OTg4NDEzNzB-YWNsPS8qfmlkPVpIUXRZVzVrY205cFpIUjJfWTJrdE1FaE9VamRIVEV4R1RrSXdVem93TURBd01EQXdNd19aR2t0Wm0wdGExOTZaazFUTVdsME5XRjRkbGRTY1d0U2RBX2RXa3RNVGszTlRKaE5qSm1OVE5tTkRNM056a3hPRFUwT0RZM09EaG1OVE16TlRFX2NpMHd-aG1hYz1hNDM5NzI3MWY5MGRmNThmZmJmMzUzOTJhMjVmNjQ4N2ZlN2RiN2E3NTIwMDZjZTI1MjUxYmQwZThlMGE0MWNlJlBvbGljeT1leUpUZEdGMFpXMWxiblFpT2x0N0lsSmxjMjkxY21ObElqb2lhSFIwY0hNNkx5OHFYRnd-S25ObGMzTnBiMjVwWkQxYVNGRjBXVmMxYTJOdE9YQmFTRkl5WDFreWEzUk5SV2hQVldwa1NGUkZlRWRVYTBsM1ZYcHZkMDFFUVhkTlJFRjNUWGRmV2tkcmRGcHRNSFJoTVRrMldtc3hWRTFYYkRCT1YwWTBaR3hrVTJOWGRGTmtRVjlrVjJ0MFRWUnJNMDVVU21oT2FrcHRUbFJPYlU1RVRUTk9lbXQ0VDBSVk1FOUVXVE5QUkdodFRsUk5lazVVUlY5amFUQjNLaUlzSWtOdmJtUnBkR2x2YmlJNmV5SkVZWFJsVEdWemMxUm9ZVzRpT25zaVFWZFRPa1Z3YjJOb1ZHbHRaU0k2TVRjNU9EZzBNVE0zTUgwc0lrUmhkR1ZIY21WaGRHVnlWR2hoYmlJNmV5SkJWMU02UlhCdlkyaFVhVzFsSWpveE56azROelUwT1RZNWZYMTlYWDBfJlNpZ25hdHVyZT1MRWVGcmZlYnVrfmJndzdEYnNlM1VHajFSUnFPYUNjQVNLOEVBMC14SS05RWxzTS1mUXhXTG5WT3NMWTBMOHdTYUt6REZOZjBjcUhLTGxXZEdoOWNPbS01T0NlbUIzSXJlUGxSeEJTbk5KUFBjbGJka1BsdEt2Vk9hemMzQnM5QX56aXZFSUY0ZUVnaHZjdm9aN2MySVk4ZUM3Umdnd05EdmlGb20xQmlIR1FTeDRxSkFRN1duWENuVGdmZGJWMDM0am9MdTRsd0FZWEhscERMRH5-S1dXLX54UE40Z3JrT2J4U3VBeUs1bzJhaUpzTEZzNzFXb1oyNGlveElUV35iOG5RYnI2dVF0emtVMFhKcnprLWl4ODBTd2gyNTlVUkM3a35wMGRweTk5c05RaXhPZUZCMld0Mk1DaWpTYjlZS2d2LWlRTWd5QXJRQmhxcUNQWjJORlFfXyZLZXktUGFpci1JZD1BUEtBSU9UNE02S042Q1FPQVdFUQ&yo.oh=Y3NtLWUtc2V2ZW5leHRwcmRsaXZlLWViLmJsbjEueW9zcGFjZS5jb20=
 #EXTINF:-1 tvg-id="7two.au" tvg-name="7two" tvg-logo="https://i.imgur.com/6pyIg02.png" group-title="General" tvg-country="AU" tvg-quality="720p HD",7two [720p HD]
 #EXTGRP:General
-https://csm-e-cesevextprdausw2live-0ac9a6f276ffd8d0a.bln1.yospace.com/csm/extlive/sevenprd01,SYD2.m3u8?appId=7plus&deviceType=androidtv&platformType=tv&ppId=be191eaf32a61baf8ea60a6acace1d8ed16671a1bb7343a085364945bd6e58d6&videoType=live&accountId=5650355166001&advertId=null&uaId=be191eaf32a61baf8ea60a6acace1d8ed16671a1bb7343a085364945bd6e58d6&optinDeviceType=adid&optinAdTracking=0&pc=6500&deviceId=fm-k_zfMS1it5axvWRqkRt&mstatus=true&omsdk=JnNka19hcGlzPTc%3D&ozid=b09f7dc3-3999-47c7-a09f-8dce404c0455&referenceId=SYD2MPL&vid=6371773730112&yo.hb=10000&yo.ac=true&pp=csai-tv&custParams=y%253D9%2526c%253Dn%2526dpc%253D8023%2526oi1%253D80671533-5a40-64af-c9e8-fbeffb9fb6c7%2526od1%253DA8%2526ois%253D5a6d3bb9-1532-4b1c-81af-cd434c85a6f2%2526ouc%253D1&y=9&c=n&dpc=8023&yo.lb=400&sessionid=ZHQtYW5kcm9pZHR2_Y2ktMEhOUjVVQk5FNE5PNDowMDAwMDAwMQ_ZGktZm0ta196Zk1TMWl0NWF4dldScWtSdA_dWktMTk3NTJhNjJmNTNmNDM3NzkxODU0ODY3ODhmNTMzNTE_ci0w&yo.pp=c2Vzc2lvbmlkPVpIUXRZVzVrY205cFpIUjJfWTJrdE1FaE9ValZWUWs1Rk5FNVBORG93TURBd01EQXdNUV9aR2t0Wm0wdGExOTZaazFUTVdsME5XRjRkbGRTY1d0U2RBX2RXa3RNVGszTlRKaE5qSm1OVE5tTkRNM056a3hPRFUwT0RZM09EaG1OVE16TlRFX2NpMHcmaGRudHM9ZXhwPTE3OTg4MDg5Njl-YWNsPS8qfmlkPVpIUXRZVzVrY205cFpIUjJfWTJrdE1FaE9ValZWUWs1Rk5FNVBORG93TURBd01EQXdNUV9aR2t0Wm0wdGExOTZaazFUTVdsME5XRjRkbGRTY1d0U2RBX2RXa3RNVGszTlRKaE5qSm1OVE5tTkRNM056a3hPRFUwT0RZM09EaG1OVE16TlRFX2NpMHd-aG1hYz0zZmE3M2NmODU2OGE0ODMzNDdjODc2MjA0MGMxNzc3MGM3M2IyYjc4MGQwZWEzMWY5OGM1NzkzNjI2MzQ3MjJlJlBvbGljeT1leUpUZEdGMFpXMWxiblFpT2x0N0lsSmxjMjkxY21ObElqb2lhSFIwY0hNNkx5OHFYRnd-S25ObGMzTnBiMjVwWkQxYVNGRjBXVmMxYTJOdE9YQmFTRkl5WDFreWEzUk5SV2hQVldwV1ZsRnJOVVpPUlRWUVRrUnZkMDFFUVhkTlJFRjNUVkZmV2tkcmRGcHRNSFJoTVRrMldtc3hWRTFYYkRCT1YwWTBaR3hrVTJOWGRGTmtRVjlrVjJ0MFRWUnJNMDVVU21oT2FrcHRUbFJPYlU1RVRUTk9lbXQ0VDBSVk1FOUVXVE5QUkdodFRsUk5lazVVUlY5amFUQjNLaUlzSWtOdmJtUnBkR2x2YmlJNmV5SkVZWFJsVEdWemMxUm9ZVzRpT25zaVFWZFRPa1Z3YjJOb1ZHbHRaU0k2TVRjNU9EZ3dPRGsyT1gwc0lrUmhkR1ZIY21WaGRHVnlWR2hoYmlJNmV5SkJWMU02UlhCdlkyaFVhVzFsSWpveE56azROekl5TlRZNGZYMTlYWDBfJlNpZ25hdHVyZT1QWWZEV3BEdDdzbTNiQWFGR1RMZnJFbTNFaW5QblJiUkJNR2tJWkZWZnl-eHdpZVhjflg3STZVcnZCOXNFZC1KVkE2QUUxYWVHbUItRXZiMnpyYVBYVHZrclZnSU9UaWl3QnhZU0g5akxzZE81UFoyZGF0NjF4M1JwbXlLNkNrRjg0TXJTcFl0MEdZMGtXfmpVVmdiflduazVaMGkya3Y5NXV4cjZHSTJXSGs0a1ZCeFJsYnZkeURRRVYxcWxocG4wb0RxSmR0UlVydU1-U3VnQ3ZmZWNwb1FSbFhQbVAwMm5XMEpRRlZxVkRrajVNbDg1STd-S1lyY1oxTWlsVDJzcldDMGVTTU51djlHLUtORHdSeHltbXhSSW5xTldRR0hjUjYtWlNDb1FsNDd4Ylhhbm1aMDViLTFxYlNmUTRob0xwZDdIQVF6bWQzWDlyenZtQm1DUUFfXyZLZXktUGFpci1JZD1BUEtBSU9UNE02S042Q1FPQVdFUQ&yo.oh=Y3NtLWUtc2V2ZW5leHRwcmRsaXZlLWViLmJsbjEueW9zcGFjZS5jb20=
+https://csm-e-cesevextprdausw2live-0ac9a6f276ffd8d0a.bln1.yospace.com/csm/extlive/sevenprd01,SYD2.m3u8?appId=7plus&deviceType=androidtv&platformType=tv&ppId=be191eaf32a61baf8ea60a6acace1d8ed16671a1bb7343a085364945bd6e58d6&videoType=live&accountId=5650355166001&advertId=null&uaId=be191eaf32a61baf8ea60a6acace1d8ed16671a1bb7343a085364945bd6e58d6&optinDeviceType=adid&optinAdTracking=0&pc=6500&deviceId=fm-k_zfMS1it5axvWRqkRt&mstatus=true&omsdk=JnNka19hcGlzPTc%3D&ozid=b09f7dc3-3999-47c7-a09f-8dce404c0455&referenceId=SYD2MPL&vid=6371773730112&yo.hb=10000&yo.ac=true&pp=csai-tv&custParams=y%253D9%2526c%253Dn%2526dpc%253D8023%2526oi1%253D80671533-5a40-64af-c9e8-fbeffb9fb6c7%2526od1%253DA8%2526ois%253D5a6d3bb9-1532-4b1c-81af-cd434c85a6f2%2526ouc%253D1&y=9&c=n&dpc=8023&yo.lb=400&sessionid=ZHQtYW5kcm9pZHR2_Y2ktMEhOUjdHTExHMFYyUDowMDAwMDAwMw_ZGktZm0ta196Zk1TMWl0NWF4dldScWtSdA_dWktMTk3NTJhNjJmNTNmNDM3NzkxODU0ODY3ODhmNTMzNTE_ci0w&yo.pp=c2Vzc2lvbmlkPVpIUXRZVzVrY205cFpIUjJfWTJrdE1FaE9VamRIVEV4SE1GWXlVRG93TURBd01EQXdNd19aR2t0Wm0wdGExOTZaazFUTVdsME5XRjRkbGRTY1d0U2RBX2RXa3RNVGszTlRKaE5qSm1OVE5tTkRNM056a3hPRFUwT0RZM09EaG1OVE16TlRFX2NpMHcmaGRudHM9ZXhwPTE3OTg4NDEzNzB-YWNsPS8qfmlkPVpIUXRZVzVrY205cFpIUjJfWTJrdE1FaE9VamRIVEV4SE1GWXlVRG93TURBd01EQXdNd19aR2t0Wm0wdGExOTZaazFUTVdsME5XRjRkbGRTY1d0U2RBX2RXa3RNVGszTlRKaE5qSm1OVE5tTkRNM056a3hPRFUwT0RZM09EaG1OVE16TlRFX2NpMHd-aG1hYz0yMDlkMGE1ZGU5Y2Q1MTczZGJiZDg2YzdkMWNiZDUxMDViMTZlMDczZWRmZTZmNTM0Mjk3NGY0NTI2M2M3OTFlJlBvbGljeT1leUpUZEdGMFpXMWxiblFpT2x0N0lsSmxjMjkxY21ObElqb2lhSFIwY0hNNkx5OHFYRnd-S25ObGMzTnBiMjVwWkQxYVNGRjBXVmMxYTJOdE9YQmFTRkl5WDFreWEzUk5SV2hQVldwa1NGUkZlRWhOUmxsNVZVUnZkMDFFUVhkTlJFRjNUWGRmV2tkcmRGcHRNSFJoTVRrMldtc3hWRTFYYkRCT1YwWTBaR3hrVTJOWGRGTmtRVjlrVjJ0MFRWUnJNMDVVU21oT2FrcHRUbFJPYlU1RVRUTk9lbXQ0VDBSVk1FOUVXVE5QUkdodFRsUk5lazVVUlY5amFUQjNLaUlzSWtOdmJtUnBkR2x2YmlJNmV5SkVZWFJsVEdWemMxUm9ZVzRpT25zaVFWZFRPa1Z3YjJOb1ZHbHRaU0k2TVRjNU9EZzBNVE0zTUgwc0lrUmhkR1ZIY21WaGRHVnlWR2hoYmlJNmV5SkJWMU02UlhCdlkyaFVhVzFsSWpveE56azROelUwT1RZNWZYMTlYWDBfJlNpZ25hdHVyZT1JVU1nSmFtQmo2dWlPSEF3LVJ3VX5haEZsWGhvaFBvdHZpYzJQN3Vqc2UyWTJBQ2tieDEyOHk4QVctc2I1NWxIS0NjREppZjRjWkRPbDIwVW11dERveDFSM0xrNHZEUkdBeGxBTml3NkZaaFp6OEIzUXNHdTd0blhpLU8xaXJoS2FLMjlIQUpNWDU5RXFhcTJMWFRxaEtKb1FwMzBlR3dXR3NxVU5-STRBWFk5Y1BwaWpQYWQ3RUpXZjJRUTJPUE1nVkZTaFJ1QW9Wc0hMdlp2LWVPeDNhYUtncjF4WHdyOW9Gbmo3by1UdnhNcDA5TDhBS2FBRFQxbzFXQUFNb1hwfnFmflNxVkFoWUNpbVlJN3M1WjZoVzdqNFFBUnI1QnFqOGVvd3ptWUNEUk9Fc2JPRHJuZnZuSTdxVW5ab1cxeFhHaW91UFRzelFUN0lJZkhCU09sb0FfXyZLZXktUGFpci1JZD1BUEtBSU9UNE02S042Q1FPQVdFUQ&yo.oh=Y3NtLWUtc2V2ZW5leHRwcmRsaXZlLWViLmJsbjEueW9zcGFjZS5jb20=
 #EXTINF:-1 tvg-id="80sRewind.int" tvg-name="80s Rewind" tvg-logo="https://i.imgur.com/0FaLAhK.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",80s Rewind [720p HD]
 #EXTGRP:General
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ca525b650be2571e3943c63/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=95&deviceId=5ca525b650be2571e3943c63&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
@@ -160,7 +160,7 @@ https://amg01438-amg01438c18-vizio-us-10901.playouts.now.amagi.tv/playlist.m3u8
 https://amg01438-amg01438c28-vizio-us-10893.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ABCNews.au" tvg-name="ABC News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/df/ABC_News_Channel.svg/500px-ABC_News_Channel.svg.png" group-title="General" tvg-country="AU" tvg-quality="720p HD",ABC News [720p HD]
 #EXTGRP:General
-https://abc-iview-mediapackagestreams-2.akamaized.net/out/v1/7c7a6abe4d604faca4d6b91f6567558f/index.m3u8?hdnea=st=1798724961~exp=1798725861~acl=/*~hmac=bdeb952377e583debfc37eb70b492db1e42bc482a9cb8b4e4100d6afb1d32f49
+https://abc-iview-mediapackagestreams-2.akamaized.net/out/v1/7c7a6abe4d604faca4d6b91f6567558f/index.m3u8?hdnea=st=1798758612~exp=1798759512~acl=/*~hmac=2472fe787b1c029f4db9ea6df477acb0339c115a942f8558ea26f581a6074e68
 #EXTINF:-1 tvg-id="ABCNews.us" tvg-name="ABC News" tvg-logo="https://i.imgur.com/7sJLzKi.png" group-title="General" tvg-country="US" tvg-quality="720p HD",ABC News [720p HD]
 #EXTGRP:General
 https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8
@@ -190,7 +190,7 @@ https://amg00327-coxmediagroup-wftvbreakingnews-vizious-bfgi2.amagi.tv/ts-eu-w1-
 https://amg01438-amg01438c22-vizio-us-10908.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ABC.us@WSBTV" tvg-name="ABC WSB-TV (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",ABC WSB-TV (1080p) [Geo-blocked] [1080p FHD]
 #EXTGRP:General
-https://amg00327-coxmediagroup-wsbbreaking-vizious-lg4u0.amagi.tv/playlist/amg00327-coxmediagroup-wsbbreaking-vizious/playlist.m3u8
+https://amg00327-coxmediagroup-wsbbreaking-vizious-lg4u0.amagi.tv/ts-us-e2-n1/playlist/amg00327-coxmediagroup-wsbbreaking-vizious/playlist.m3u8?route_version=v2
 #EXTINF:-1 tvg-id="ABC.us@WSOCTV" tvg-name="ABC WSOC-TV (1080p)" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",ABC WSOC-TV (1080p) [1080p FHD]
 #EXTGRP:General
 https://amg00327-coxmediagroup-wsocbreaking-ono-1smz5.amagi.tv/playlist/amg00327-coxmediagroup-wsocbreaking-ono/playlist.m3u8
@@ -395,9 +395,6 @@ https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlkarmaTVYouthEnglish.us@SD" tvg-name="Alkarma TV Youth & English (1080p)" tvg-logo="https://i.imgur.com/kpuO8m7.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Alkarma TV Youth & English (1080p) [1080p FHD]
 #EXTGRP:General
 https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmaus.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AlmaTV.it" tvg-name="Alma TV" tvg-logo="https://i.imgur.com/Y8JiDwN.png" group-title="General" tvg-country="IT" tvg-quality="720p HD",Alma TV [720p HD]
-#EXTGRP:General
-https://5f11919dca3bd.streamlock.net/almatv/almatv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlmagdTVMiddleEast.us@SD" tvg-name="Almagd TV Middle East (1080p)" tvg-logo="https://i.imgur.com/3pUik3b.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Almagd TV Middle East (1080p) [1080p FHD]
 #EXTGRP:General
 https://597f64b67707a.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8
@@ -428,9 +425,6 @@ https://live.gideo.video/americateve2/master.m3u8
 #EXTINF:-1 tvg-id="AmericasVoice.us" tvg-name="America's Voice" tvg-logo="https://graph.facebook.com/RealAmericasVoice/picture?width=200&height=200" group-title="General" tvg-country="US" tvg-quality="720p HD",America's Voice [720p HD]
 #EXTGRP:General
 https://d2jiqiw4g5lj5k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/AmericasVoiceChannel-prod/AVSamsung/AVSamsung.m3u8
-#EXTINF:-1 tvg-id="AMGATV.us@SD" tvg-name="AMGA TV (720p)" tvg-logo="https://i.imgur.com/NTlC6e7.png" group-title="General" tvg-country="US" tvg-quality="720p HD",AMGA TV (720p) [720p HD]
-#EXTGRP:General
-https://streamer1.connectto.com/AMGA_WEB_1202/playlist.m3u8
 #EXTINF:-1 tvg-id="AMP1.us@SD" tvg-name="AMP 1 (720p)" tvg-logo="https://i.imgur.com/3ZhrthD.png" group-title="General" tvg-country="US" tvg-quality="720p HD",AMP 1 (720p) [720p HD]
 #EXTGRP:General
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch1/video.m3u8
@@ -500,6 +494,9 @@ https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Ashgabat.tm" tvg-name="Ashgabat" tvg-logo="" group-title="General" tvg-country="TM" tvg-quality="720p HD",Ashgabat [720p HD]
 #EXTGRP:General
 https://alpha.tv.online.tm/hls/ch006.m3u8
+#EXTINF:-1 tvg-id="AsianCultureTV.us@HD" tvg-name="Asian Culture TV (1080p)" tvg-logo="https://i.imgur.com/o1icKZu.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Asian Culture TV (1080p) [1080p FHD]
+#EXTGRP:General
+https://cdn.vegasplus.us/vegas/actv/playlist.m3u8
 #EXTINF:-1 tvg-id="AsianBox.mn" tvg-name="AsianBox" tvg-logo="" group-title="General" tvg-country="MN" tvg-quality="720p HD",AsianBox [720p HD]
 #EXTGRP:General
 https://cdn4.skygo.mn/live/disk1/AsianBOX/HLSv3-FTA/AsianBOX.m3u8
@@ -586,7 +583,7 @@ https://live2.mediacdn.ru/sr1/tro/playlist.m3u8
 https://iptv.prosto.tv/ch171/index.m3u8
 #EXTINF:-1 tvg-id="BergamoTv.it" tvg-name="Bergamo Tv" tvg-logo="https://i.imgur.com/1doR6Vl.png" group-title="General" tvg-country="IT" tvg-quality="720p HD",Bergamo Tv [720p HD]
 #EXTGRP:General
-https://streamcdnb2-db142859fd5541b09de25d6507f1f2d3.msvdn.net/live/S17501676/oIxAsgEEA46M/playlist.m3u8?DVR
+https://streamcdnp10-db142859fd5541b09de25d6507f1f2d3.msvdn.net/live/S17501676/oIxAsgEEA46M/playlist.m3u8?DVR
 #EXTINF:-1 tvg-id="BerksCommunityTV.us@SD" tvg-name="Berks Community TV (1080p)" tvg-logo="https://i.imgur.com/vQ6a4VL.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Berks Community TV (1080p) [1080p FHD]
 #EXTGRP:General
 https://livestream.telvue.com/berkscmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
@@ -616,7 +613,7 @@ https://103f01c3ff79408e83c9212f8a374ecc.mediatailor.us-east-1.amazonaws.com/v1/
 https://videostack1.cdnstream1.com:1936/binge-tv/binge-tv/playlist.m3u8
 #EXTINF:-1 tvg-id="biobiochile.cl" tvg-name="Bio Bio TV" tvg-logo="https://i.imgur.com/wrRufts.png" group-title="General" tvg-country="CL" tvg-quality="720p HD",Bio Bio TV [720p HD]
 #EXTGRP:General
-https://jireh-5-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8?dpssid=f0dc52bb78db65a1d32669e9&sid=e6d8d40523e76de7c5c6beb1&ndvc=1
+https://jireh-4-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8?dpssid=5808b9de43e2e947cd0eafe0&sid=eb1a773599de1c5b606584f2&ndvc=1
 #EXTINF:-1 tvg-id="BlackCinema.int" tvg-name="Black Cinema" tvg-logo="https://i.imgur.com/Zh1QGW9.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Black Cinema [720p HD]
 #EXTGRP:General
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/58af4c093a41ca9d4ecabe96/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=80&deviceId=58af4c093a41ca9d4ecabe96&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
@@ -698,18 +695,6 @@ https://635320cd397eb.streamlock.net/live/calabriaunolive/playlist.m3u8
 #EXTINF:-1 tvg-id="CameradeiDeputati.it" tvg-name="Camera dei Deputati Ⓢ" tvg-logo="https://i.imgur.com/fqGn1k9.png" group-title="General" tvg-country="IT" tvg-quality="720p HD",Camera dei Deputati Ⓢ [720p HD]
 #EXTGRP:General
 https://video-ar.radioradicale.it/diretta/camera2/playlist.m3u8
-#EXTINF:-1 tvg-id="CANTV19.us@SD" tvg-name="CAN TV19 (1080p)" tvg-logo="https://i.imgur.com/PUQtIa3.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",CAN TV19 (1080p) [1080p FHD]
-#EXTGRP:General
-https://cantv.streamguys1.com/cantv/cantv19hls/playlist.m3u8
-#EXTINF:-1 tvg-id="CANTV21.us@SD" tvg-name="CAN TV21 (1080p)" tvg-logo="https://i.imgur.com/KP5bCYr.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",CAN TV21 (1080p) [1080p FHD]
-#EXTGRP:General
-https://cantv.streamguys1.com/cantv/cantv21hls/playlist.m3u8
-#EXTINF:-1 tvg-id="CANTV27.us@SD" tvg-name="CAN TV27 (1080p)" tvg-logo="https://i.imgur.com/43EpWsD.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",CAN TV27 (1080p) [1080p FHD]
-#EXTGRP:General
-https://cantv.streamguys1.com/cantv/cantv27hls/playlist.m3u8
-#EXTINF:-1 tvg-id="CANTV36.us@SD" tvg-name="CAN TV36 (1080p)" tvg-logo="https://i.imgur.com/43EpWsD.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",CAN TV36 (1080p) [1080p FHD]
-#EXTGRP:General
-https://cantv.streamguys1.com/cantv/cantv36hls/playlist.m3u8
 #EXTINF:-1 tvg-id="CanadaOne.ca@SD" tvg-name="Canada One (720p)" tvg-logo="" group-title="General" tvg-country="CA" tvg-quality="720p HD",Canada One (720p) [720p HD]
 #EXTGRP:General
 http://cdn8.live247stream.com/canadaone/tv/playlist.m3u8
@@ -718,7 +703,7 @@ http://cdn8.live247stream.com/canadaone/tv/playlist.m3u8
 https://vid.canal1cr.com:3424/multi_live/play_720.m3u8
 #EXTINF:-1 tvg-id="Canal13.cl" tvg-name="Canal 13" tvg-logo="https://i.imgur.com/JIo1HBs.png" group-title="General" tvg-country="CL" tvg-quality="720p HD",Canal 13 [720p HD]
 #EXTGRP:General
-https://dai.google.com/linear/hls/pa/event/nthipJzGQY-A-N0t6xCZhA/stream/9cd19d30-ffce-4b2c-9b5b-7b99c100805e:CHS/master.m3u8
+https://dai.google.com/linear/hls/pa/event/nthipJzGQY-A-N0t6xCZhA/stream/c6fe92b8-1966-4a3c-ae3e-532778e37314:DLS/master.m3u8
 #EXTINF:-1 tvg-id="Canal33Tijuana.mx@SD" tvg-name="Canal 33 Tijuana (720p)" tvg-logo="https://iili.io/JCt1Nbn.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Canal 33 Tijuana (720p) [720p HD]
 #EXTGRP:General
 https://5f2c1b0d880e5.streamlock.net/canal33tijuana/videocanal33tijuana/playlist.m3u8
@@ -788,9 +773,6 @@ http://msh0062.stream.seeweb.it/live/flv:stream00.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="CatfishPlutoTV.int" tvg-name="Catfish – Pluto TV" tvg-logo="https://i.imgur.com/KajHKoP.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Catfish – Pluto TV [720p HD]
 #EXTGRP:General
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6093f9ed2c75660007322bb7/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-#EXTINF:-1 tvg-id="CatholicFaithNetwork.us@SD" tvg-name="Catholic Faith Network (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/07/Catholic_Faith_Network_2018.png" group-title="General" tvg-country="US" tvg-quality="720p HD",Catholic Faith Network (720p) [720p HD]
-#EXTGRP:General
-https://uni8rtmp.tulix.tv/cfntv/cfntv/playlist.m3u8
 #EXTINF:-1 tvg-id="CatholicTV.us@SD" tvg-name="Catholic TV (1080p)" tvg-logo="https://i.imgur.com/EL0rWD3.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Catholic TV (1080p) [1080p FHD]
 #EXTGRP:General
 https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8
@@ -814,7 +796,7 @@ https://amg00312-amg00312c41-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playli
 https://amg00327-coxmediagroup-kirobreaking-ono-sjf3c.amagi.tv/playlist/amg00327-coxmediagroup-kirobreaking-ono/playlist.m3u8
 #EXTINF:-1 tvg-id="CBS.us@KMOV" tvg-name="CBS KMOV (1080p) [Geo-blocked]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/91/KMOV_(2023).svg/revision/latest/scale-to-width-down/512" group-title="General" tvg-country="US" tvg-quality="1080p FHD",CBS KMOV (1080p) [Geo-blocked] [1080p FHD]
 #EXTGRP:General
-https://amg00312-amg00312c44-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00312-amg00312c44-amgplt0022/playlist.m3u8?route_version=v2
+https://amg00312-amg00312c44-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c44-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="CBS.us@KMTVTV" tvg-name="CBS KMTV-TV (1080p)" tvg-logo="https://i.imgur.com/E4PkyqN.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",CBS KMTV-TV (1080p) [1080p FHD]
 #EXTGRP:General
 https://amg01438-amg01438c9-vizio-us-10858.playouts.now.amagi.tv/playlist.m3u8
@@ -868,7 +850,7 @@ https://amg00327-coxmediagroup-wjaxbreaking-ono-se64o.amagi.tv/playlist/amg00327
 https://amg00312-amg00312c38-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c38-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="CBS.us@WOIO" tvg-name="CBS WOIO (1080p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",CBS WOIO (1080p) [Geo-blocked] [1080p FHD]
 #EXTGRP:General
-https://amg00312-amg00312c60-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00312-amg00312c60-amgplt0022/playlist.m3u8?route_version=v2
+https://amg00312-amg00312c60-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c60-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="CBS.us@WTKR" tvg-name="CBS WTKR (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",CBS WTKR (1080p) [1080p FHD]
 #EXTGRP:General
 https://amg01438-amg01438c24-vizio-us-10860.playouts.now.amagi.tv/playlist.m3u8
@@ -886,19 +868,19 @@ https://amg00312-amg00312c37-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playli
 https://cdn3.wowza.com/5/cHYzekYzM2kvTVFH/charlotte/G0055_009/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV1.cn" tvg-name="CCTV-1 综合" tvg-logo="https://i.imgur.com/uHU6Vc0.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-1 综合 [720p HD]
 #EXTGRP:General
-http://192.187.115.106:81/live/cctv1md.m3u8?tm=1798725542&key=f441e9438c6dccefe83ce284c539f808
+http://192.187.115.106:81/live/cctv1md.m3u8?tm=1798758832&key=8a3e7a81d4d1b6e3e7cba98280057d09
 #EXTINF:-1 tvg-id="CCTV10.cn" tvg-name="CCTV-10 科教" tvg-logo="https://i.imgur.com/W8JNs1s.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-10 科教 [720p HD]
 #EXTGRP:General
-http://63.141.239.226:81/live/cctv10md.m3u8?tm=1798725542&key=e03b26ac7ff3c0fd59072630e20e3a8f
+http://63.141.239.226:81/live/cctv10md.m3u8?tm=1798758832&key=0e63bfbf1b40e1dc2c77364278af62ef
 #EXTINF:-1 tvg-id="CCTV12.cn" tvg-name="CCTV-12 社会与法" tvg-logo="https://i.imgur.com/gZNwF1a.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-12 社会与法 [720p HD]
 #EXTGRP:General
-http://74.91.26.218:81/live/cctv12md.m3u8?tm=1798725542&key=479b55f328f55ddbcc24efc59a88d63f
+http://74.91.26.218:81/live/cctv12md.m3u8?tm=1798758832&key=8cd75f3f51ac9e66011498014e56f9bc
 #EXTINF:-1 tvg-id="CCTV17.cn" tvg-name="CCTV-17 农业农村" tvg-logo="https://i.imgur.com/XMsoHut.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-17 农业农村 [720p HD]
 #EXTGRP:General
-http://107.150.50.82:81/live/cctv17.m3u8?tm=1798725542&key=1fbb2acb37efc17cd4a020fb79b4d797
+http://107.150.50.82:81/live/cctv17.m3u8?tm=1798758832&key=0bb9e84ae6963b92f3d0473b3e0f4642
 #EXTINF:-1 tvg-id="CCTV2.cn" tvg-name="CCTV-2 财经" tvg-logo="https://i.imgur.com/6C9JEYt.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-2 财经 [720p HD]
 #EXTGRP:General
-http://192.187.115.106:81/live/cctv2md.m3u8?tm=1798725542&key=f7d8f47616fdbe315032f260b74a7a56
+http://192.187.115.106:81/live/cctv2md.m3u8?tm=1798758832&key=dac5074a28e263b0c693e103d9f5bdde
 #EXTINF:-1 tvg-id="CCTV4Europe.cn" tvg-name="CCTV-4 中文国际（欧）" tvg-logo="https://i.imgur.com/kx8metk.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-4 中文国际（欧） [720p HD]
 #EXTGRP:General
 https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
@@ -907,13 +889,13 @@ https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 https://global.cgtn.cicc.media.caton.cloud/master/cgtn-america.m3u8
 #EXTINF:-1 tvg-id="CCTV7.cn" tvg-name="CCTV-7 国防军事" tvg-logo="https://i.imgur.com/GhXlUpM.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-7 国防军事 [720p HD]
 #EXTGRP:General
-http://192.187.115.106:81/live/cctv7md.m3u8?tm=1798725542&key=4be78870080e704d418aa76743b502c2
+http://192.187.115.106:81/live/cctv7md.m3u8?tm=1798758832&key=1261e141cdf9ea4b96a7ce15ecfab460
 #EXTINF:-1 tvg-id="CCTV8.cn" tvg-name="CCTV-8 电视剧" tvg-logo="https://i.imgur.com/Qg1opg9.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-8 电视剧 [720p HD]
 #EXTGRP:General
-http://192.187.115.106:81/live/cctv8md.m3u8?tm=1798725542&key=9fa35614fb8fca4ed4c730fa0c19764c
+http://192.187.115.106:81/live/cctv8md.m3u8?tm=1798758832&key=098230586bbbc7bd8739387efa0c3187
 #EXTINF:-1 tvg-id="CCTV9.cn" tvg-name="CCTV-9 纪录" tvg-logo="https://i.imgur.com/Ruyzhu5.png" group-title="General" tvg-country="CN" tvg-quality="720p HD",CCTV-9 纪录 [720p HD]
 #EXTGRP:General
-http://74.91.26.218:81/live/cctv9md.m3u8?tm=1798725542&key=1bcdd044ec21904e9471d9fe49a893b2
+http://74.91.26.218:81/live/cctv9md.m3u8?tm=1798758832&key=c463ba7c26aa2a86cb0f7247b55bc861
 #EXTINF:-1 tvg-id="CEACOMTV.bo@SD" tvg-name="CEACOM TV (1080p)" tvg-logo="https://i.imgur.com/hutdRfk.png" group-title="General" tvg-country="INT" tvg-quality="1080p FHD",CEACOM TV (1080p) [1080p FHD]
 #EXTGRP:General
 https://eu1.servers10.com:8081/ceacom/index.m3u8
@@ -1028,6 +1010,9 @@ https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/costamesa/G0075_002/playlist.m3u8
 #EXTINF:-1 tvg-id="CNNPortugal.pt" tvg-name="CNN Portugal" tvg-logo="https://i.imgur.com/NYH39xs.png" group-title="General" tvg-country="PT" tvg-quality="720p HD",CNN Portugal [720p HD]
 #EXTGRP:General
 https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/CNN_Portugal.m3u8
+#EXTINF:-1 tvg-id="COMBrasil.br" tvg-name="COM Brasil" tvg-logo="https://i.imgur.com/c8ztQnF.png" group-title="General" tvg-country="BR" tvg-quality="720p HD",COM Brasil [720p HD]
+#EXTGRP:General
+https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
 #EXTINF:-1 tvg-id="ComercioTV.us@SD" tvg-name="Comercio TV (1080p)" tvg-logo="https://www.amagi.com/hubfs/Group%202-3.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Comercio TV (1080p) [1080p FHD]
 #EXTGRP:General
 http://45.70.201.81:8000/play/a014/index.m3u8
@@ -1037,9 +1022,15 @@ https://company.fluid.stream/CompanyTV/smil:Company_ALL.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ConsulenzeillegaliPlutoTV.int" tvg-name="Consulenze illegali – Pluto TV" tvg-logo="https://i.imgur.com/AoOiYJX.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Consulenze illegali – Pluto TV [720p HD]
 #EXTGRP:General
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60b9dc99521a1400079bdfba/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-id="CopticTV.eg" tvg-name="Coptic TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/4c/Coptic_news.jpg" group-title="General" tvg-country="EG" tvg-quality="720p HD",Coptic TV [720p HD]
+#EXTGRP:General
+https://ctv.icopts.app/CTV/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="CornerstoneTV.us@SD" tvg-name="Cornerstone TV (720p)" tvg-logo="https://i.imgur.com/gqEDwPn.png" group-title="General" tvg-country="US" tvg-quality="720p HD",Cornerstone TV (720p) [720p HD]
 #EXTGRP:General
 https://2-fss-1.themediacdn.com/pl_122/206280-3059514-1/playlist.m3u8
+#EXTINF:-1 tvg-id="CosmosTV.pe" tvg-name="Cosmos TV" tvg-logo="https://pbs.twimg.com/profile_images/1904206504753811457/66CbqvH1_200x200.jpg" group-title="General" tvg-country="PE" tvg-quality="720p HD",Cosmos TV [720p HD]
+#EXTGRP:General
+https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8
 #EXTINF:-1 tvg-id="CourtTV.us" tvg-name="Court TV" tvg-logo="https://graph.facebook.com/courttv/picture?width=200&height=200" group-title="General" tvg-country="US" tvg-quality="720p HD",Court TV [720p HD]
 #EXTGRP:General
 https://content.uplynk.com/channel/6c0bd0f94b1d4526a98676e9699a10ef.m3u8
@@ -1117,7 +1108,7 @@ https://video.oct.dc.gov/out/u/97_12.m3u8
 https://video.oct.dc.gov/out/u/15_12.m3u8
 #EXTINF:-1 tvg-id="DeejayTV.it" tvg-name="Deejay TV" tvg-logo="https://i.imgur.com/rlaKH6k.png" group-title="General" tvg-country="IT" tvg-quality="720p HD",Deejay TV [720p HD]
 #EXTGRP:General
-https://streamcdnp4-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
+https://streamcdnl2-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
 #EXTINF:-1 tvg-id="DelfiTV.lt" tvg-name="Delfi TV" tvg-logo="https://i.imgur.com/IFoHP5M.png" group-title="General" tvg-country="LT" tvg-quality="720p HD",Delfi TV [720p HD]
 #EXTGRP:General
 https://s1.dcdn.lt/live/televizija/playlist.m3u8
@@ -1166,9 +1157,6 @@ https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa8a57
 #EXTINF:-1 tvg-id="DongNaiTV1.vn@SD" tvg-name="Dong Nai TV 1 (720p)" tvg-logo="https://i.imgur.com/oQyioVa.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Dong Nai TV 1 (720p) [720p HD]
 #EXTGRP:General
 https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8
-#EXTINF:-1 tvg-id="DonnaTV.it" tvg-name="Donna TV Ⓢ" tvg-logo="https://i.imgur.com/Aa1Abme.png" group-title="General" tvg-country="IT" tvg-quality="720p HD",Donna TV Ⓢ [720p HD]
-#EXTGRP:General
-https://5f11919dca3bd.streamlock.net/donnatv/donnatv/playlist.m3u8
 #EXTINF:-1 tvg-id="DrGMedicalExaminer.pl" tvg-name="Dr G Medical Examiner" tvg-logo="" group-title="General" tvg-country="PL" tvg-quality="720p HD",Dr G Medical Examiner [720p HD]
 #EXTGRP:General
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883008
@@ -1237,7 +1225,7 @@ https://cdn4.skygo.mn/live/disk1/Education/HLSv3-FTA/Education.m3u8
 https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u
 #EXTINF:-1 tvg-id="ElPinguinoTV.cl" tvg-name="El Pingüino TV" tvg-logo="https://i.imgur.com/ohXs2NV.png" group-title="General" tvg-country="CL" tvg-quality="720p HD",El Pingüino TV [720p HD]
 #EXTGRP:General
-https://jireh-8-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/pinguinotv/pinguinotv.smil/playlist.m3u8?dpssid=5da549ef1e1ca391ff12f99d&sid=bdbf24e6ba14af4a59e62710&ndvc=1
+https://jireh-8-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/pinguinotv/pinguinotv.smil/playlist.m3u8?dpssid=feee2fc5316d6239f4046d8d&sid=8c16f7b06efd6a97a1e77abd&ndvc=1
 #EXTINF:-1 tvg-id="ElTrece.ar" tvg-name="El Trece" tvg-logo="https://i.imgur.com/ZK7AQFg.png" group-title="General" tvg-country="AR" tvg-quality="720p HD",El Trece [720p HD]
 #EXTGRP:General
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
@@ -1319,9 +1307,6 @@ https://tvsnhlslivetest.akamaized.net/hls/live/2034711/EXPO-MSL4/master.m3u8
 #EXTINF:-1 tvg-id="ExtraTv.it" tvg-name="Extra Tv" tvg-logo="https://i.imgur.com/KCBurST.png" group-title="General" tvg-country="IT" tvg-quality="720p HD",Extra Tv [720p HD]
 #EXTGRP:General
 https://rst2.saiuzwebnetwork.it:8081/extratvlive/index.m3u8
-#EXTINF:-1 tvg-id="ExtremaTV.us@SD" tvg-name="Extrema TV (United States) (720p)" tvg-logo="https://i.imgur.com/Z1QVkqu.png" group-title="General" tvg-country="US" tvg-quality="720p HD",Extrema TV (United States) (720p) [720p HD]
-#EXTGRP:General
-http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="FailarmyPlutoTV.int" tvg-name="Fail army – Pluto TV" tvg-logo="https://i.imgur.com/SqRDd2U.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Fail army – Pluto TV [720p HD]
 #EXTGRP:General
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608014d19a26320007c92ab6/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
@@ -1330,10 +1315,10 @@ https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608014d19
 https://failarmy-international-it.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FaithTV.us@SD" tvg-name="Faith TV (1080p)" tvg-logo="https://i.imgur.com/lUBnKK1.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Faith TV (1080p) [1080p FHD]
 #EXTGRP:General
-https://vse2-eu-all31.secdn.net/faithnow-holland-channel/play/FaithTV.smil/playlist.m3u8
+https://vse2-na-us-nm89.secdn.net/faithnow-holland-channel/play/FaithTV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="FaithUK.uk@SD" tvg-name="Faith UK (1080p)" tvg-logo="https://i.imgur.com/mn8I2wt.png" group-title="General" tvg-country="UK" tvg-quality="1080p FHD",Faith UK (1080p) [1080p FHD]
 #EXTGRP:General
-https://vse2-eu-all31.secdn.net/faithnow-c-channel/play/FaithUK.smil/playlist.m3u8
+https://vse2-na-us-nm89.secdn.net/faithnow-c-channel/play/FaithUK.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="FaithWorldTV.uk@SD" tvg-name="Faith World TV (1080p)" tvg-logo="https://i.imgur.com/RLHRjQ3.png" group-title="General" tvg-country="UK" tvg-quality="1080p FHD",Faith World TV (1080p) [1080p FHD]
 #EXTGRP:General
 https://faithworldtv.abs.tv/1826926230/index.m3u8
@@ -1352,6 +1337,9 @@ https://edge-f.swagit.com/live/fernandinabeachfl/live-1-a/playlist.m3u8
 #EXTINF:-1 tvg-id="FierroaFondoTV.us@SD" tvg-name="Fierro a Fondo TV (1080p)" tvg-logo="https://pbs.twimg.com/profile_images/1903618079696773120/maQJpd9__400x400.jpg" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Fierro a Fondo TV (1080p) [1080p FHD]
 #EXTGRP:General
 http://45.70.201.81:8000/play/a00x/index.m3u8
+#EXTINF:-1 tvg-id="FilAmTVNetwork.us@HD" tvg-name="FilAmTV Network (1080p)" tvg-logo="https://i.imgur.com/nRiApdI.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",FilAmTV Network (1080p) [1080p FHD]
+#EXTGRP:General
+https://cdn.vegasplus.us/vegas/ftv/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFilmAzioneItaly.it" tvg-name="Film Azione – Pluto TV" tvg-logo="https://i.imgur.com/ZmAuf3H.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Film Azione – Pluto TV [720p HD]
 #EXTGRP:General
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa20a2e7f270007c4878d/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
@@ -1408,7 +1396,7 @@ https://live.field59.com/kbsi/kbsi1/playlist.m3u8
 https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@KDFW" tvg-name="Fox KDFW (1080p)" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Fox KDFW (1080p) [1080p FHD]
 #EXTGRP:General
-https://amg00488-foxdigital-fox4dallaskdfw-vizious-g5zvc.amagi.tv/playlist/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8
+https://amg00488-foxdigital-fox4dallaskdfw-vizious-g5zvc.amagi.tv/ts-us-w2-n1/playlist/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8?route_version=v2
 #EXTINF:-1 tvg-id="Fox.us@KMSPTV" tvg-name="Fox KMSP-TV (1080p) [Geo-blocked]" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Fox KMSP-TV (1080p) [Geo-blocked] [1080p FHD]
 #EXTGRP:General
 https://amg00488-foxdigital-amg00488c8-vizio-us-904.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox9minneapoliskmsp-vizious/playlist.m3u8
@@ -1429,7 +1417,7 @@ https://amg01438-amg01438c10-vizio-us-10896.playouts.now.amagi.tv/playlist.m3u8
 https://amg00488-foxdigital-ktbc-lgus-zwsvj.amagi.tv/playlist/amg00488-foxdigital-ktbc-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@KTTV" tvg-name="Fox KTTV (1080p)" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Fox KTTV (1080p) [1080p FHD]
 #EXTGRP:General
-https://amg00488-foxdigital-fox11losangeleskttv-vizious-a7b8z.amagi.tv/playlist/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8
+https://amg00488-foxdigital-fox11losangeleskttv-vizious-a7b8z.amagi.tv/ts-us-e2-n2/playlist/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8?route_version=v2
 #EXTINF:-1 tvg-id="Fox.us@KTVU" tvg-name="Fox KTVU (1080p)" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Fox KTVU (1080p) [1080p FHD]
 #EXTGRP:General
 https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8
@@ -1447,7 +1435,7 @@ https://amg00488-foxdigital-fox5atlantawaga-vizious-3m41r.amagi.tv/ts-us-w2-n1/p
 https://amg00312-amg00312c36-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c36-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WBRC" tvg-name="Fox WBRC (1080p) [Geo-blocked]" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Fox WBRC (1080p) [Geo-blocked] [1080p FHD]
 #EXTGRP:General
-https://amg00312-amg00312c32-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c32-amgplt0022/playlist.m3u8
+https://amg00312-amg00312c32-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00312-amg00312c32-amgplt0022/playlist.m3u8?route_version=v2
 #EXTINF:-1 tvg-id="Fox.us@WDRB" tvg-name="Fox WDRB (1080p)" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Fox WDRB (1080p) [1080p FHD]
 #EXTGRP:General
 https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c33-amgplt0022/playlist.m3u8
@@ -1459,10 +1447,10 @@ https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playli
 https://content.uplynk.com/channel/8975f81e6efd4e609873c3e8e25c7756.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WFXT" tvg-name="Fox WFXT (1080p) [Geo-blocked]" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Fox WFXT (1080p) [Geo-blocked] [1080p FHD]
 #EXTGRP:General
-https://dai.google.com/linear/hls/pa/event/1kItNgwtQUe54NjjBiiTGg/stream/2d09eba7-b2b8-4b2b-a7f7-4608c935618c:DLS/master.m3u8
+https://dai.google.com/linear/hls/pa/event/1kItNgwtQUe54NjjBiiTGg/stream/52b38a48-bae7-412f-ae21-549184e043a7:ATL/master.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WHBQTV" tvg-name="Fox WHBQ-TV (1080p)" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Fox WHBQ-TV (1080p) [1080p FHD]
 #EXTGRP:General
-https://amg02104-imagicommcommun-whbqbreaking-ono-5aheb.amagi.tv/ts-us-e2-n2/playlist/amg02104-imagicommcommun-whbqbreaking-ono/playlist.m3u8?route_version=v2
+https://amg02104-imagicommcommun-whbqbreaking-ono-5aheb.amagi.tv/playlist/amg02104-imagicommcommun-whbqbreaking-ono/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WHNS" tvg-name="Fox WHNS (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/Fa7mQav.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Fox WHNS (1080p) [Geo-blocked] [1080p FHD]
 #EXTGRP:General
 https://amg00312-amg00312c31-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c31-amgplt0022/playlist.m3u8
@@ -1477,19 +1465,19 @@ https://amg00488-foxdigital-fox2detroitwjbk-vizious-v1gln.amagi.tv/playlist/amg0
 https://amg00488-foxdigital-wnyw-lgus-qxl2g.amagi.tv/playlist/amg00488-foxdigital-wnyw-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WOFL" tvg-name="Fox WOFL (1080p)" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Fox WOFL (1080p) [1080p FHD]
 #EXTGRP:General
-https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/ts-us-e2-n1/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8?route_version=v2
+https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WTTG" tvg-name="Fox WTTG (1080p)" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Fox WTTG (1080p) [1080p FHD]
 #EXTGRP:General
 https://amg00488-foxdigital-fox5dcwttg-vizious-c0eh0.amagi.tv/playlist/amg00488-foxdigital-fox5dcwttg-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WTVT" tvg-name="Fox WTVT (1080p)" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Fox WTVT (1080p) [1080p FHD]
 #EXTGRP:General
-https://amg00488-foxdigital-fox13tampabaywtvt-vizious-xr5q9.amagi.tv/ts-us-w2-n1/playlist/amg00488-foxdigital-fox13tampabaywtvt-vizious/playlist.m3u8?route_version=v2
+https://amg00488-foxdigital-fox13tampabaywtvt-vizious-xr5q9.amagi.tv/playlist/amg00488-foxdigital-fox13tampabaywtvt-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WTXFTV" tvg-name="Fox WTXF-TV (1080p)" tvg-logo="https://i.imgur.com/fRjmk5r.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Fox WTXF-TV (1080p) [1080p FHD]
 #EXTGRP:General
 https://amg00488-foxdigital-fox29philadelphiawtx-vizious-x0v1b.amagi.tv/playlist/amg00488-foxdigital-fox29philadelphiawtx-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WVUEDT" tvg-name="Fox WVUE-DT (1080p) [Geo-blocked]" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Fox WVUE-DT (1080p) [Geo-blocked] [1080p FHD]
 #EXTGRP:General
-https://amg00312-amg00312c34-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c34-amgplt0022/playlist.m3u8
+https://amg00312-amg00312c34-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00312-amg00312c34-amgplt0022/playlist.m3u8?route_version=v2
 #EXTINF:-1 tvg-id="Fox.us@WXIXTV" tvg-name="Fox WXIX-TV (1080p) [Geo-blocked]" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Fox WXIX-TV (1080p) [Geo-blocked] [1080p FHD]
 #EXTGRP:General
 https://amg00312-amg00312c56-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c56-amgplt0022/playlist.m3u8
@@ -1553,6 +1541,15 @@ https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/619263ee9
 #EXTINF:-1 tvg-id="Glendale11AZ.us@SD" tvg-name="Glendale 11 AZ (360p)" tvg-logo="https://i.imgur.com/jehiyV7.png" group-title="General" tvg-country="US" tvg-quality="720p HD",Glendale 11 AZ (360p) [720p HD]
 #EXTGRP:General
 https://edge-f.swagit.com/live/glendaleaz/live-1-a-1/playlist.m3u8
+#EXTINF:-1 tvg-id="GlobalNews.ca" tvg-name="Global News" tvg-logo="https://i.imgur.com/IpfmG93.png" group-title="General" tvg-country="CA" tvg-quality="720p HD",Global News [720p HD]
+#EXTGRP:General
+https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/62cbef9ebb857100072fc187/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjJjOTdmNTgzLWFiNGItNDA5My1iZTNjLTg5MTJmYjgyOGRiYiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI4NTg5YjllNC0wNTNlLTExZjItOWI4NS1mZTdmN2NmMWM5OWMiLCJjbGllbnRJUCI6IjE5Mi4yMDYuMTUxLjEzMSIsImNpdHkiOiJUb3JvbnRvIiwicG9zdGFsQ29kZSI6Im01diAwczgiLCJjb3VudHJ5IjoiQ0EiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkNBIiwiZGV2aWNlTGF0Ijo0My42NTAwMDE1MjU4Nzg5MDYsImRldmljZUxvbiI6LTc5LjM3OTk5NzI1MzQxNzk3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiZDRiYzFkMWYtM2ZmNi00MWZiLWE2MjMtNWJhMWY1OGQ2Y2IyIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvVG9yb250byIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6ImQ0YmMxZDFmLTNmZjYtNDFmYi1hNjIzLTViYTFmNThkNmNiMiIsImZ3VmNJRDJDb3BwYSI6ImQ0YmMxZDFmLTNmZjYtNDFmYi1hNjIzLTViYTFmNThkNmNiMiIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiZDRiYzFkMWYtM2ZmNi00MWZiLWE2MjMtNWJhMWY1OGQ2Y2IyIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSwxMDM1LDEwMTUiLCJfZndfM1BfVUlEIjoiSURMOkFub08ycjluenNieFpOWDh3QjBJZjRYVVBMVktfbzZXakR4N0N6QW1JZ1hPWjVUMjVFZERWRFEyMXJ5Xzdpck5WSDFYcnBQM1hFd2dtVm91MV9YVnJZa3pwWWZfN2xBMExLcTBIbzJ1QWxjY01Ha3hOU2I1cWF1dXNvLUhIbUdhenVoSS1GTjdfaTdaU25zbFVMMHZ0OElQeGJZMUpkSUlLRWVYTWM2V1ZMb1kyYWZzZmQzYWVaQmFNTHg1OTdYZzQ5ZWVBMUZKTmF3NzhGbVY0NnM0Q0t0QXJnSE5UUVotWnlDamhpM0RDY0xpTERKSTQxWlcwRUV4NS1NRGI4OXN6UFNCSTJadDJvYm5mMnlndEJuSThZUzRudkFwTHBLdEpNMXBmbHNqdENKQlpWaVVPTXFEalNMUG01UEl1RUgxNl9LR0VTQ0xYQUF0RlRrV2ZiUERhTkpIVFRwSVNGblRqbFVyMnJBU3pBLGNvbm5lY3RpZDpWYkRhSEJMUDRtZDJhVWlZUU1sdG9LdDFrVmZDci1CMU0yaEZDTzAyaXZlZUpyNklaazNjcGNsa3dsbU5ObVo3MWF4QkZGNGh2U19kQXZwcEhKZmFVdyxVSUQyOkE0QUFBRk56WEJVN3NGaGdTa21leDNTanoxUEU3NGRuY2dDNUhPYzFsRV9xUjJ3ZC1QdGw2R3E0NlcyMUdZNy1VX21DQk5pdmx6ZE1FNW83YVB3a19nWXBzaGNWTnBiMElrWVJ6aUxxOWUtRGdPS0F4eFlvYVZCR08wSXV1SFhnTXlMeTkxbldQV3kzenZzMUphU1RiUzh6M0IzbUlyYkdncUYyTmVxQ2FwRnZrTWZhYnZ5VWx6X2t6U3p3cnlLcV84LXRUaE9GTEdNdl9lUzJxUkZ2MTQ4QVFBIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4NzM3NjQ4ODQxLCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6Q0E6WkRSaVl6RmtNV1l0TTJabU5pMDBNV1ppTFdFMk1qTXROV0poTVdZMU9HUTJZMkl5IiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODgyNDA0OCwiaWF0IjoxNzk4NzM3NjQ4LCJqdGkiOiI4YTkyOGQ3Mi0zNmE3LTQ5MDctYTM1Ny1jMGU5MWViNTcyYjgifQ.pd1JR-_GmKP2-va5-IJ6q8sDIZ0WBN5e-43IegYwmAI&includeExtendedEvents=true
+#EXTINF:-1 tvg-id="CFSKDT.ca" tvg-name="Global News Saskatoon" tvg-logo="https://i.imgur.com/IpfmG93.png" group-title="General" tvg-country="CA" tvg-quality="720p HD",Global News Saskatoon [720p HD]
+#EXTGRP:General
+https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/62cc00359cb58900088dc840/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjJjOTdmNTgzLWFiNGItNDA5My1iZTNjLTg5MTJmYjgyOGRiYiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI5MGU4MDllNC0wNTE0LTExZjItODgwZC00ZWUyYTY2OWExMGMiLCJjbGllbnRJUCI6IjE5Mi4yMDYuMTUxLjEzMSIsImNpdHkiOiJUb3JvbnRvIiwicG9zdGFsQ29kZSI6Im01diAwczgiLCJjb3VudHJ5IjoiQ0EiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkNBIiwiZGV2aWNlTGF0Ijo0My42NTAwMDE1MjU4Nzg5MDYsImRldmljZUxvbiI6LTc5LjM3OTk5NzI1MzQxNzk3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiNTIzYmI2MjUtNWJjNi00ODJmLTkwYmMtMTQxZjhiY2FmYWE1IiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvVG9yb250byIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6IjUyM2JiNjI1LTViYzYtNDgyZi05MGJjLTE0MWY4YmNhZmFhNSIsImZ3VmNJRDJDb3BwYSI6IjUyM2JiNjI1LTViYzYtNDgyZi05MGJjLTE0MWY4YmNhZmFhNSIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiNTIzYmI2MjUtNWJjNi00ODJmLTkwYmMtMTQxZjhiY2FmYWE1IiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSwxMDM1LDEwMTUiLCJfZndfM1BfVUlEIjoiSURMOkFub08ycjluenNieFpOWDh3QjBJZjRYVVBMVktfbzZXakR4N0N6QW1JZ1hPWjVUMjVFZERWRFEyMXJ5Xzdpck5WSDFYcnBQM1hFd2dtVm91MV9YVnJZa3pwWWZfN2xBMExLcTBIbzJ1QWxjY01Ha3hOU2I1cWF1dXNvLUhIbUdhenVoSS1GTjdfaTdaU25zbFVMMHZ0OElQeGJZMUpkSUlLRWVYTWM2V1ZMb1kyYWZzZmQzYWVaQmFNTHg1OTdYZzQ5ZWVBMUZKTmF3NzhGbVY0NnM0Q0t0QXJnSE5UUVotWnlDamhpM0RDY0xpTERKSTQxWlcwRUV4NS1NRGI4OXN6UFNCSTJadDJvYm5mMnlndEJuSThZUzRudkFwTHBLdEpNMXBmbHNqdENKQlpWaVVPTXFEalNMUG01UEl1RUgxNl9LR0VTQ0xYQUF0RlRrV2ZiUERhTkpIVFRwSVNGblRqbFVyMnJBU3pBLGNvbm5lY3RpZDpWYkRhSEJMUDRtZDJhVWlZUU1sdG9LdDFrVmZDci1CMU0yaEZDTzAyaXZlZUpyNklaazNjcGNsa3dsbU5ObVo3MWF4QkZGNGh2U19kQXZwcEhKZmFVdyxVSUQyOkE0QUFBRk50YkpUUlJWeWR2aW93R3hSenZiQ0hKMDlnTUlRT1U3c0IwcUFaOENZejlPaTlyTlBwWGZreXk4SkNmVEtDeFhfTnhLek9oQjhSdGFpODAwd0RwbmRIaWdsU0I1MHd0czB3RXJkeVBIR0xBaEVPVmpGQjhza19TUEg5dXV5c2VycDJ4TUNWSHhfRkhxMkMyMGZkaWp6Y01MQ3lvblZaQXlYa3doLTVxTzNmR1U0eEhWNzM3SWRMNnVhYWdUZlg5RGhoMWVBZU1hcDBDNlRkZkFpbm53IiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4NzE5NjI5MDUxLCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6Q0E6TlRJelltSTJNalV0TldKak5pMDBPREptTFRrd1ltTXRNVFF4WmpoaVkyRm1ZV0UxIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODgwNjAyOSwiaWF0IjoxNzk4NzE5NjI5LCJqdGkiOiI3MWFlOWY5ZS03MWJlLTRhYTAtODZlZi1hMzJmYjNkMTg5NDkifQ.UpZ7PfFAGLmtSST9u2YdCr6tYZuT28SbZ8hRxz3x4kE&includeExtendedEvents=true
+#EXTINF:-1 tvg-id="CKNDDT.ca" tvg-name="Global News Winnipeg" tvg-logo="https://i.imgur.com/IpfmG93.png" group-title="General" tvg-country="CA" tvg-quality="720p HD",Global News Winnipeg [720p HD]
+#EXTGRP:General
+https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/62cc0120880c890007191016/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjJjOTdmNTgzLWFiNGItNDA5My1iZTNjLTg5MTJmYjgyOGRiYiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI4OThhMTYzZS0wNTI3LTExZjItYmJiNS1jZWJmZWJiODUyNTEiLCJjbGllbnRJUCI6IjE5Mi4yMDYuMTUxLjEzMSIsImNpdHkiOiJUb3JvbnRvIiwicG9zdGFsQ29kZSI6Im01diAwczgiLCJjb3VudHJ5IjoiQ0EiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkNBIiwiZGV2aWNlTGF0Ijo0My42NTAwMDE1MjU4Nzg5MDYsImRldmljZUxvbiI6LTc5LjM3OTk5NzI1MzQxNzk3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiNTcxZTdmZDgtNWUyOS00YTdjLWEwNDAtMzdiNjc1OTY4ZjIwIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvVG9yb250byIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6IjU3MWU3ZmQ4LTVlMjktNGE3Yy1hMDQwLTM3YjY3NTk2OGYyMCIsImZ3VmNJRDJDb3BwYSI6IjU3MWU3ZmQ4LTVlMjktNGE3Yy1hMDQwLTM3YjY3NTk2OGYyMCIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiNTcxZTdmZDgtNWUyOS00YTdjLWEwNDAtMzdiNjc1OTY4ZjIwIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSwxMDM1LDEwMTUiLCJfZndfM1BfVUlEIjoiSURMOkFub08ycjluenNieFpOWDh3QjBJZjRYVVBMVktfbzZXakR4N0N6QW1JZ1hPWjVUMjVFZERWRFEyMXJ5Xzdpck5WSDFYcnBQM1hFd2dtVm91MV9YVnJZa3pwWWZfN2xBMExLcTBIbzJ1QWxjY01Ha3hOU2I1cWF1dXNvLUhIbUdhenVoSS1GTjdfaTdaU25zbFVMMHZ0OElQeGJZMUpkSUlLRWVYTWM2V1ZMb1kyYWZzZmQzYWVaQmFNTHg1OTdYZzQ5ZWVBMUZKTmF3NzhGbVY0NnM0Q0t0QXJnSE5UUVotWnlDamhpM0RDY0xpTERKSTQxWlcwRUV4NS1NRGI4OXN6UFNCSTJadDJvYm5mMnlndEJuSThZUzRudkFwTHBLdEpNMXBmbHNqdENKQlpWaVVPTXFEalNMUG01UEl1RUgxNl9LR0VTQ0xYQUF0RlRrV2ZiUERhTkpIVFRwSVNGblRqbFVyMnJBU3pBLGNvbm5lY3RpZDpWYkRhSEJMUDRtZDJhVWlZUU1sdG9LdDFrVmZDci1CMU0yaEZDTzAyaXZlZUpyNklaazNjcGNsa3dsbU5ObVo3MWF4QkZGNGh2U19kQXZwcEhKZmFVdyxVSUQyOkE0QUFBRk50YkpUUlJWeWR2aW93R3hSenZiQ0hKMDlnTUlRT1U3c0IwcUFaOENZejlPaTlyTlBwWGZreXk4SkNmVEtDeFhfTnhLek9oQjhSdGFpODAwd0RwbmRIaWdsU0I1MHd0czB3RXJkeVBIR0xBaEVPVmpGQjhza19TUEg5dXV5c2VycDJ4TUNWSHhfRkhxMkMyMGZkaWp6Y01MQ3lvblZaQXlYa3doLTVxTzNmR1U0eEhWNzM3SWRMNnVhYWdUZlg5RGhoMWVBZU1hcDBDNlRkZkFpbm53IiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4NzI3Nzc3MTI5LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6Q0E6TlRjeFpUZG1aRGd0TldVeU9TMDBZVGRqTFdFd05EQXRNemRpTmpjMU9UWTRaakl3IiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODgxNDE3NywiaWF0IjoxNzk4NzI3Nzc3LCJqdGkiOiI5Yzc0ZTYyNy0yYTJiLTQ1NWYtYmNlYi01MTRlMTQ0ZjhiZWEifQ.Z6n1UmXKQqYg3DdTlA6FrHW4pmMsyvBmQiKz3MLI3uw&includeExtendedEvents=true
 #EXTINF:-1 tvg-id="GloboTv.it" tvg-name="Globo Tv" tvg-logo="https://i.imgur.com/lR08pb3.jpeg" group-title="General" tvg-country="IT" tvg-quality="720p HD",Globo Tv [720p HD]
 #EXTGRP:General
 https://nrvideo1.newradio.it:1936/awrgaebshj/awrgaebshj/playlist.m3u8
@@ -1577,9 +1574,6 @@ https://ott.god.tv/live/us/master.m3u8
 #EXTINF:-1 tvg-id="GodsLearningChannel.us@KPCBDT" tvg-name="God's Learning Channel KPCB-DT (480p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f3/God%27s_Learning_Channel_logo_2022.png" group-title="General" tvg-country="US" tvg-quality="SD",God's Learning Channel KPCB-DT (480p) [SD]
 #EXTGRP:General
 https://2-fss-1.streamhoster.com/pl_122/200562-1176456-1/playlist.m3u8
-#EXTINF:-1 tvg-id="GoldTV.it" tvg-name="Gold Tv" tvg-logo="https://i.imgur.com/3rVi4kD.png" group-title="General" tvg-country="IT" tvg-quality="720p HD",Gold Tv [720p HD]
-#EXTGRP:General
-https://5f11919dca3bd.streamlock.net/goldtv/goldtv/playlist.m3u8
 #EXTINF:-1 tvg-id="GoodLife45.us@SD" tvg-name="GoodLife 45 (720p)" tvg-logo="https://i.imgur.com/AQfVNMK.png" group-title="General" tvg-country="US" tvg-quality="720p HD",GoodLife 45 (720p) [720p HD]
 #EXTGRP:General
 https://2-fss-2.streamhoster.com/pl_118/201450-1248872-1/playlist.m3u8
@@ -1679,9 +1673,6 @@ https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1uswest/master.m3u8
 #EXTINF:-1 tvg-id="HSN2.us@SD" tvg-name="HSN2 (720p)" tvg-logo="https://i.imgur.com/uXBPJHZ.png" group-title="General" tvg-country="US" tvg-quality="720p HD",HSN2 (720p) [720p HD]
 #EXTGRP:General
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn2us/master.m3u8
-#EXTINF:-1 tvg-id="HSTV.in@SD" tvg-name="HSTV (720p)" tvg-logo="https://ibb.co/Ng5nkX6F" group-title="General" tvg-country="INT" tvg-quality="720p HD",HSTV (720p) [720p HD]
-#EXTGRP:General
-https://live.castmaxcloud.com/live/hstv.m3u8
 #EXTINF:-1 tvg-id="HTV1HoustonTelevision.us@SD" tvg-name="HTV 1 Houston Television (720p)" tvg-logo="https://i.imgur.com/zvj1boM.jpg" group-title="General" tvg-country="US" tvg-quality="720p HD",HTV 1 Houston Television (720p) [720p HD]
 #EXTGRP:General
 https://stream.swagit.com/live-edge/houstontx/smil:hd-16x9-2-a/playlist.m3u8
@@ -1784,6 +1775,9 @@ https://live-fi.tvkaista.net/jim/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="JoelOsteenNetwork.us@HD" tvg-name="Joel Osteen Network (1080p)" tvg-logo="https://www.tablotv.com/wp-content/uploads/2025/05/Osteen_black.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Joel Osteen Network (1080p) [1080p FHD]
 #EXTGRP:General
 https://linear-860.frequency.stream/mt/vizio/860/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="JTV.kr" tvg-name="JTV TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Jtv_logo.svg/500px-Jtv_logo.svg.png" group-title="General" tvg-country="KR" tvg-quality="720p HD",JTV TV [720p HD]
+#EXTGRP:General
+https://61ff3340258d2.streamlock.net/jtv_live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="JustforlaughsPlutoTV.int" tvg-name="Just for laughs – Pluto TV" tvg-logo="https://i.imgur.com/VvEz0XX.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Just for laughs – Pluto TV [720p HD]
 #EXTGRP:General
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6093f48c95132a00075fd859/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
@@ -1795,7 +1789,7 @@ https://budapest-cache-1.antik.sk/live/juventus/index.m3u8
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60c8b75fb0a68400074b86fc/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="Kanal10.se" tvg-name="Kanal 10 Sverige" tvg-logo="https://i.imgur.com/vlh699v.png" group-title="General" tvg-country="SE" tvg-quality="720p HD",Kanal 10 Sverige [720p HD]
 #EXTGRP:General
-https://w1.cdn.jetstre.am/session/a1ef00e6be2bf690c48928074b61d106/vod/_definst_/sz/VDO-X-404.mp4/playlist.m3u8?token=wFs2uHclVCDgSfKjjXIUVw&time=1798725878
+https://w1.cdn.jetstre.am/session/7a09eeed8cccce5d76017a598eb285b5/vod/_definst_/sz/VDO-X-404.mp4/playlist.m3u8?token=XP6_MS9zfMYtOoxIUGZ6gA&time=1798759169
 #EXTINF:-1 tvg-id="Kanal5.mk" tvg-name="Kanal 5 Ⓢ Ⓖ" tvg-logo="https://i.imgur.com/Qw7N3S2.png" group-title="General" tvg-country="MK" tvg-quality="720p HD",Kanal 5 Ⓢ Ⓖ [720p HD]
 #EXTGRP:General
 https://teve.mk/tvstanici/2/playlist.m3u8
@@ -1909,13 +1903,13 @@ https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://customer-yzibk50951uq418a.cloudflarestream.com/a58893dee4b9922a75e41b4ec4243f84/manifest/video.m3u8
 #EXTINF:-1 tvg-id="LaCTvCalabria.it" tvg-name="LaC Tv Calabria" tvg-logo="https://i.imgur.com/2Ef6crS.png" group-title="General" tvg-country="IT" tvg-quality="720p HD",LaC Tv Calabria [720p HD]
 #EXTGRP:General
-https://streamcdnp11-f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S47282891/JWjL3xqPf4bX/playlist.m3u8
+https://streamcdng15-f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S47282891/JWjL3xqPf4bX/playlist.m3u8
 #EXTINF:-1 tvg-id="LakeHavasuCity4.us@SD" tvg-name="Lake Havasu City 4 (360p)" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lQ_vy6By43AoSdSQbFUzQePU0NWWIM-uzsAqnbbQXAql4=s512" group-title="General" tvg-country="US" tvg-quality="720p HD",Lake Havasu City 4 (360p) [720p HD]
 #EXTGRP:General
 https://cdn3.wowza.com/5/cHYzekYzM2kvTVFH/lakehavasucity/G0643_003/playlist.m3u8
 #EXTINF:-1 tvg-id="Latina.pe" tvg-name="Latina" tvg-logo="https://graph.facebook.com/Latina.pe/picture?width=200&height=200" group-title="General" tvg-country="PE" tvg-quality="720p HD",Latina [720p HD]
 #EXTGRP:General
-https://jireh-5-hls-video-us-isp.dps.live/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8?dpssid=d1675ee5d0ccead4521a7add&sid=68367694ded13749a5d5762c&ndvc=1
+https://jireh-3-hls-video-us-isp.dps.live/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8?dpssid=ee973fddaf22e6636098ffd4&sid=7e6a63153abd62cb60c5b588&ndvc=1
 #EXTINF:-1 tvg-id="LatinaTV.ve" tvg-name="Latina TV" tvg-logo="https://intervenhosting.net/imagenes/latinatv.jpg" group-title="General" tvg-country="VE" tvg-quality="720p HD",Latina TV [720p HD]
 #EXTGRP:General
 https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
@@ -1928,9 +1922,6 @@ https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m
 #EXTINF:-1 tvg-id="LeominsterTVGovernment.us@SD" tvg-name="Leominster TV Government (720p)" tvg-logo="https://i.imgur.com/aHkRDQw.png" group-title="General" tvg-country="US" tvg-quality="720p HD",Leominster TV Government (720p) [720p HD]
 #EXTGRP:General
 https://livestream.telvue.com/leominster3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="lepantortv.gr" tvg-name="Lepanto" tvg-logo="https://i.imgur.com/h6Tqe0k.png" group-title="General" tvg-country="GR" tvg-quality="720p HD",Lepanto [720p HD]
-#EXTGRP:General
-https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
 #EXTINF:-1 tvg-id="LGTV.us@SD" tvg-name="LGTV (1080p)" tvg-logo="https://i.imgur.com/d5w2pT4.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",LGTV (1080p) [1080p FHD]
 #EXTGRP:General
 https://livestream.telvue.com/lexmedia3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/lexmedia3/stream1/playlist.m3u8
@@ -1999,7 +1990,7 @@ https://livetv.305streamhd.com:3667/live/majestadtvlive.m3u8
 https://cdn4.skygo.mn/live/disk1/Malchin/HLSv3-FTA/Malchin.m3u8
 #EXTINF:-1 tvg-id="Manga.it" tvg-name="MAN-GA" tvg-logo="https://i.imgur.com/8a6WYU2.png" group-title="General" tvg-country="IT" tvg-quality="720p HD",MAN-GA [720p HD]
 #EXTGRP:General
-https://streamcdnb4-c65b9e710bde44819015af98e72cd7ab.msvdn.net/live/S93572876/aILSQPYFY3pF/playlist.m3u
+https://streamcdnp9-c65b9e710bde44819015af98e72cd7ab.msvdn.net/live/S93572876/aILSQPYFY3pF/playlist.m3u
 #EXTINF:-1 tvg-id="MariaVisionUSA.us@SD" tvg-name="Maria Vision USA (1080p)" tvg-logo="https://i.imgur.com/eaVt8R1.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Maria Vision USA (1080p) [1080p FHD]
 #EXTGRP:General
 https://1601580044.rsc.cdn77.org/live/_jcn_/amls:PALMIAMI/playlist.m3u8
@@ -2047,7 +2038,7 @@ https://5c2974786200d.streamlock.net/live-chan26/ngrp:ch26_all/playlist.m3u8
 https://5c2974786200d.streamlock.net/live-chan29/ngrp:ch29_all/playlist.m3u8
 #EXTINF:-1 tvg-id="MinisterioLaVozDeUnRemanenteTV.us@SD" tvg-name="Ministerio La Voz De Un Remanente TV" tvg-logo="https://new.opencaster.com/uploads/logos/logo_188_1754869413.png" group-title="General" tvg-country="US" tvg-quality="720p HD",Ministerio La Voz De Un Remanente TV [720p HD]
 #EXTGRP:General
-https://vs20.live.opencaster.com/remanente_5925b089/index.m3u8?token=Z3X4CZDdPTNjM1dP8oeISbW/70hNC%2BR2NVtOfpgPYY8%3D
+https://vs20.live.opencaster.com/remanente_5925b089/index.m3u8?token=TcDd30Vqk1aXqA7ItSINgRETz9Ksc%2BO4ape7F0M9gdA%3D
 #EXTINF:-1 tvg-id="MiracleTV.uk@SD" tvg-name="Miracle TV (480p)" tvg-logo="https://i.imgur.com/pTn8Vc3.png" group-title="General" tvg-country="UK" tvg-quality="SD",Miracle TV (480p) [SD]
 #EXTGRP:General
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_030/Stream/playlist.m3u8
@@ -2101,13 +2092,13 @@ https://castus-vod-dev.s3.amazonaws.com/vod_clients/monroe/live/ch1/video.m3u8
 https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="MonsterJam.us" tvg-name="Monster Jam (720p)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" group-title="General" tvg-country="PL" tvg-quality="720p HD",Monster Jam (720p) [720p HD]
 #EXTGRP:General
-https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/65bcc9c8d77d450008b34c6b/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjJjOTdmNTgzLWFiNGItNDA5My1iZTNjLTg5MTJmYjgyOGRiYiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI2NGI4ZWZhMC0wNGUyLTExZjItOWI4NS1mZTdmN2NmMWM5OWMiLCJjbGllbnRJUCI6IjE5Mi4yMDYuMTUxLjEzMSIsImNpdHkiOiJUb3JvbnRvIiwicG9zdGFsQ29kZSI6Im01diAwczgiLCJjb3VudHJ5IjoiQ0EiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkNBIiwiZGV2aWNlTGF0Ijo0My42NTAwMDE1MjU4Nzg5MDYsImRldmljZUxvbiI6LTc5LjM3OTk5NzI1MzQxNzk3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiMDRkNmJlMWYtNjhkOS00MjBjLTk4ODYtMmNlOTMwZjUzZTFmIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvVG9yb250byIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6IjA0ZDZiZTFmLTY4ZDktNDIwYy05ODg2LTJjZTkzMGY1M2UxZiIsImZ3VmNJRDJDb3BwYSI6IjA0ZDZiZTFmLTY4ZDktNDIwYy05ODg2LTJjZTkzMGY1M2UxZiIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiMDRkNmJlMWYtNjhkOS00MjBjLTk4ODYtMmNlOTMwZjUzZTFmIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSwxMDM1LDEwMTUiLCJfZndfM1BfVUlEIjoiSURMOkFub08ycjluenNieFpOWDh3QjBJZjRYVVBMVktfbzZXakR4N0N6QW1JZ1hPWjVUMjVFZERWRFEyMXJ5Xzdpck5WSDFYcnBQM1hFd2dtVm91MV9YVnJZa3pwWWZfN2xBMExLcTBIbzJ1QWxjY01Ha3hOU2I1cWF1dXNvLUhIbUdhenVoSS1GTjdfaTdaU25zbFVMMHZ0OElQeGJZMUpkSUlLRWVYTWM2V1ZMb1kyYWZzZmQzYWVaQmFNTHg1OTdYZzQ5ZWVBMUZKTmF3NzhGbVY0NnM0Q0t0QXJnSE5UUVotWnlDamhpM0RDY0xpTERKSTQxWlcwRUV4NS1NRGI4OXN6UFNCSTJadDJvYm5mMnlndEJuSThZUzRudkFwTHBLdEpNMXBmbHNqdENKQlpWaVVPTXFEalNMUG01UEl1RUgxNl9LR0VTQ0xYQUF0RlRrV2ZiUERhTkpIVFRwSVNGblRqbFVyMnJBU3pBLGNvbm5lY3RpZDpWYkRhSEJMUDRtZDJhVWlZUU1sdG9LdDFrVmZDci1CMU0yaEZDTzAyaXZlZUpyNklaazNjcGNsa3dsbU5ObVo3MWF4QkZGNGh2U19kQXZwcEhKZmFVdyxVSUQyOkE0QUFBRk50YkpUUlJWeWR2aW93R3hSenZiQ0hKMDlnTUlRT1U3c0IwcUFaOENZejlPaTlyTlBwWGZreXk4SkNmVEtDeFhfTnhLek9oQjhSdGFpODAwd0RwbmRIaWdsU0I1MHd0czB3RXJkeVBIR0xBaEVPVmpGQjhza19TUEg5dXV5c2VycDJ4TUNWSHhfRkhxMkMyMGZkaWp6Y01MQ3lvblZaQXlYa3doLTVxTzNmR1U0eEhWNzM3SWRMNnVhYWdUZlg5RGhoMWVBZU1hcDBDNlRkZkFpbm53IiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4Njk4MDgwMDg2LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6Q0E6TURSa05tSmxNV1l0Tmpoa09TMDBNakJqTFRrNE9EWXRNbU5sT1RNd1pqVXpaVEZtIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODc4NDQ4MCwiaWF0IjoxNzk4Njk4MDgwLCJqdGkiOiJmZTk5MDI4YS03ZTJhLTQyZmQtOGE2YS0zMjExOWM5MTYyZWMifQ.JAaev67SG7fbkYYB2ejdZrwqs9Po9zUkB5wZHjUHc8o&includeExtendedEvents=true
+https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/65bcc9c8d77d450008b34c6b/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjJjOTdmNTgzLWFiNGItNDA5My1iZTNjLTg5MTJmYjgyOGRiYiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI4NjcxMmNmNC0wNTNlLTExZjItYmJiZi0yYTI0Yzg4NTgxMjAiLCJjbGllbnRJUCI6IjE5Mi4yMDYuMTUxLjEzMSIsImNpdHkiOiJUb3JvbnRvIiwicG9zdGFsQ29kZSI6Im01diAwczgiLCJjb3VudHJ5IjoiQ0EiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkNBIiwiZGV2aWNlTGF0Ijo0My42NTAwMDE1MjU4Nzg5MDYsImRldmljZUxvbiI6LTc5LjM3OTk5NzI1MzQxNzk3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiMzQ2ZmJmMDQtNTk3YS00NjJhLTg0MjAtMmVlYmU1MGIyOTZmIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvVG9yb250byIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6IjM0NmZiZjA0LTU5N2EtNDYyYS04NDIwLTJlZWJlNTBiMjk2ZiIsImZ3VmNJRDJDb3BwYSI6IjM0NmZiZjA0LTU5N2EtNDYyYS04NDIwLTJlZWJlNTBiMjk2ZiIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiMzQ2ZmJmMDQtNTk3YS00NjJhLTg0MjAtMmVlYmU1MGIyOTZmIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSwxMDM1LDEwMTUiLCJfZndfM1BfVUlEIjoiSURMOkFub08ycjluenNieFpOWDh3QjBJZjRYVVBMVktfbzZXakR4N0N6QW1JZ1hPWjVUMjVFZERWRFEyMXJ5Xzdpck5WSDFYcnBQM1hFd2dtVm91MV9YVnJZa3pwWWZfN2xBMExLcTBIbzJ1QWxjY01Ha3hOU2I1cWF1dXNvLUhIbUdhenVoSS1GTjdfaTdaU25zbFVMMHZ0OElQeGJZMUpkSUlLRWVYTWM2V1ZMb1kyYWZzZmQzYWVaQmFNTHg1OTdYZzQ5ZWVBMUZKTmF3NzhGbVY0NnM0Q0t0QXJnSE5UUVotWnlDamhpM0RDY0xpTERKSTQxWlcwRUV4NS1NRGI4OXN6UFNCSTJadDJvYm5mMnlndEJuSThZUzRudkFwTHBLdEpNMXBmbHNqdENKQlpWaVVPTXFEalNMUG01UEl1RUgxNl9LR0VTQ0xYQUF0RlRrV2ZiUERhTkpIVFRwSVNGblRqbFVyMnJBU3pBLGNvbm5lY3RpZDpWYkRhSEJMUDRtZDJhVWlZUU1sdG9LdDFrVmZDci1CMU0yaEZDTzAyaXZlZUpyNklaazNjcGNsa3dsbU5ObVo3MWF4QkZGNGh2U19kQXZwcEhKZmFVdyxVSUQyOkE0QUFBRk56WEJVN3NGaGdTa21leDNTanoxUEU3NGRuY2dDNUhPYzFsRV9xUjJ3ZC1QdGw2R3E0NlcyMUdZNy1VX21DQk5pdmx6ZE1FNW83YVB3a19nWXBzaGNWTnBiMElrWVJ6aUxxOWUtRGdPS0F4eFlvYVZCR08wSXV1SFhnTXlMeTkxbldQV3kzenZzMUphU1RiUzh6M0IzbUlyYkdncUYyTmVxQ2FwRnZrTWZhYnZ5VWx6X2t6U3p3cnlLcV84LXRUaE9GTEdNdl9lUzJxUkZ2MTQ4QVFBIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4NzM3NjUwMzU4LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6Q0E6TXpRMlptSm1NRFF0TlRrM1lTMDBOakpoTFRnME1qQXRNbVZsWW1VMU1HSXlPVFptIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODgyNDA1MCwiaWF0IjoxNzk4NzM3NjUwLCJqdGkiOiJjMDk1NWZlNi1iNDdiLTQzYTItOGVhNy04MGE4ZGUxZmI5YTYifQ.8XcSPvLw8065_Ok8ORObgk0-lAZzTXMIpPIQc1SzwSc&includeExtendedEvents=true
 #EXTINF:-1 tvg-id="MonsterJamPlutoTV.int" tvg-name="Monster Jam – Pluto TV" tvg-logo="https://i.imgur.com/jxGhINd.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Monster Jam – Pluto TV [720p HD]
 #EXTGRP:General
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/65bce7f1d77d450008b3a430/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="MotorvisionPlus.de@SD" tvg-name="Motorvision+ (720p)" tvg-logo="https://i.imgur.com/5cs5GkJ.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Motorvision+ (720p) [720p HD]
 #EXTGRP:General
-https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MovieBox.mn" tvg-name="MovieBox" tvg-logo="" group-title="General" tvg-country="MN" tvg-quality="720p HD",MovieBox [720p HD]
 #EXTGRP:General
 https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8
@@ -2167,7 +2158,7 @@ https://5ca9af4645e15.streamlock.net/mexicotravel/videomexicotravel/playlist.m3u
 https://cdn4.skygo.mn/live/disk1/ONTV/HLSv3-FTA/ONTV.m3u8
 #EXTINF:-1 tvg-id="N1BosniaHerzegovina.ba" tvg-name="N1 Bosna i Hercegovina" tvg-logo="https://i.imgur.com/72oMSWz.png" group-title="General" tvg-country="BA" tvg-quality="720p HD",N1 Bosna i Hercegovina [720p HD]
 #EXTGRP:General
-https://n1-bg-ku-r1-1.umn.cdn.united.cloud/stream/?i=E_ilDA4wcfl5nwk7jXth5w&a=vyZ-DKdnSyOdE7t-0aIAeY0s1KypX4NS7X6w_VsNsKK8UiohpKV-FL9zUbFGSKpLcGG0bzV7YDP5x0Q9TI6q4YSBLnpAxu056RUWOuFeQZ_lMsKHLxF81nK03WweZ7vHBxtYjeQlHDUXCgTRV9IAjRWURSZD6dZxFhveTsJM9s-Lc_NTHYJt0zpDVMssN885bqv57b27y7uTmQ3icnYDWA&sp=n1info&u=n1info&player=m3u8
+https://n1-bg-ku-r1-1.umn.cdn.united.cloud/stream/?i=21Wd0EHLQ8YW6BOf4zQrHw&a=N0KHTeYpNd2Tewv8tlSL7-z8kHrjVgyJotsfCPKw-RRUsoA_3fzst36Et19xhjSud6SxB_z-Py2D7l-KSuRuQ-HhpPSNFiAP0Xhix12pMDmBQcOtfc-76Jbi8UQyvD7dBN96kLS9RBByT2okaQKyejzuEeJPyCfbWRBx-buS8GaYIOibcwjOvOUcPdisaSMdgAjGtWSR-wV0ut5EI7Wkwg&sp=n1info&u=n1info&player=m3u8
 #EXTINF:-1 tvg-id="NASATVMedia.us" tvg-name="NASA TV Media" tvg-logo="https://i.imgur.com/rmyfoOI.png" group-title="General" tvg-country="US" tvg-quality="720p HD",NASA TV Media [720p HD]
 #EXTGRP:General
 https://ntv2.akamaized.net/hls/live/2013923/NASA-NTV2-HLS/master.m3u8
@@ -2186,7 +2177,7 @@ https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=9998400
 #EXTINF:-1 tvg-id="NDRFernsehenInternational.de" tvg-name="NDR International" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/500px-Logo_NDR_Fernsehen_2017.svg.png" group-title="General" tvg-country="DE" tvg-quality="720p HD",NDR International [720p HD]
 #EXTGRP:General
 https://ndrint.akamaized.net/hls/live/2020766/ndr_int/index.m3u8
-#EXTINF:-1 tvg-id="NDRFernsehenMecklenburgVorpommern.de" tvg-name="NDR Mecklenburg-Vorpommern Ⓖ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/500px-Logo_NDR_Fernsehen_2017.svg.png" group-title="General" tvg-country="DE" tvg-quality="720p HD",NDR Mecklenburg-Vorpommern Ⓖ [720p HD]
+#EXTINF:-1 tvg-id="NDRFernsehenNiedersachsen.de" tvg-name="NDR Niedersachsen Ⓖ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/500px-Logo_NDR_Fernsehen_2017.svg.png" group-title="General" tvg-country="DE" tvg-quality="720p HD",NDR Niedersachsen Ⓖ [720p HD]
 #EXTGRP:General
 https://ndrint.akamaized.net/hls/live/2020766/ndr_int/master.m3u8
 #EXTINF:-1 tvg-id="NDTVIndia.in" tvg-name="NDTV India" tvg-logo="https://i.imgur.com/QjJYohG.png" group-title="General" tvg-country="IN" tvg-quality="720p HD",NDTV India [720p HD]
@@ -2221,10 +2212,10 @@ https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
 https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8
 #EXTINF:-1 tvg-id="NH.nl@SD" tvg-name="NH (1080p)" tvg-logo="https://i.imgur.com/SPkK4md.png" group-title="General" tvg-country="INT" tvg-quality="1080p FHD",NH (1080p) [1080p FHD]
 #EXTGRP:General
-https://n2.cdn.jetstre.am/session/1aa88938af8983c497f98bfeac167127/sz/nhnieuws/wowza4/live/live/playlist.m3u8?token=79cs4TRoDW241Mli3d4waQ&time=1798725797
+https://n2.cdn.jetstre.am/session/2dbe8d88603ad1d5e3239adf6b69ff68/sz/nhnieuws/wowza4/live/live/playlist.m3u8?token=fkY924KVIN5PJoqMZ7ZUVg&time=1798759082
 #EXTINF:-1 tvg-id="NH.nl" tvg-name="NH Nieuws" tvg-logo="https://i.imgur.com/SQPVOwn.png" group-title="General" tvg-country="NL" tvg-quality="720p HD",NH Nieuws [720p HD]
 #EXTGRP:General
-https://n1.cdn.jetstre.am/session/650e38b809167750a13a896eeaf86782/sz/nhnieuws/wowza4/live/live/playlist.m3u8?token=cs9ChDyVY6tWoR6ZERwp5Q&time=1798725863
+https://n2.cdn.jetstre.am/session/0ae0610c8c6d61ca858cae7319bd5e08/sz/nhnieuws/wowza4/live/live/playlist.m3u8?token=18TQFVHNyL1GSGngGb0okw&time=1798759153
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK WORLD JAPAN" tvg-logo="https://i.imgur.com/Mhw1Ihk.png" group-title="General" tvg-country="JP" tvg-quality="720p HD",NHK WORLD JAPAN [720p HD]
 #EXTGRP:General
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
@@ -2246,6 +2237,21 @@ https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="Noursat.lb" tvg-name="NourSAT" tvg-logo="" group-title="General" tvg-country="INT" tvg-quality="720p HD",NourSAT [720p HD]
 #EXTGRP:General
 https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="NovaAction.cz" tvg-name="Nova Action" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-action-cz.png" group-title="General" tvg-country="CZ" tvg-quality="720p HD",Nova Action [720p HD]
+#EXTGRP:General
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaAction
+#EXTINF:-1 tvg-id="NovaCinema.cz" tvg-name="Nova Cinema" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cinema-cz.png" group-title="General" tvg-country="CZ" tvg-quality="720p HD",Nova Cinema [720p HD]
+#EXTGRP:General
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaCinema
+#EXTINF:-1 tvg-id="NovaFun.cz" tvg-name="Nova Fun" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-fun-cz.png" group-title="General" tvg-country="CZ" tvg-quality="720p HD",Nova Fun [720p HD]
+#EXTGRP:General
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaFun
+#EXTINF:-1 tvg-id="NovaGold.cz" tvg-name="Nova Gold" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-gold-cz.png" group-title="General" tvg-country="CZ" tvg-quality="720p HD",Nova Gold [720p HD]
+#EXTGRP:General
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaGold
+#EXTINF:-1 tvg-id="NovaLady.cz" tvg-name="Nova Lady" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-lady-cz.png" group-title="General" tvg-country="CZ" tvg-quality="720p HD",Nova Lady [720p HD]
+#EXTGRP:General
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaLady
 #EXTINF:-1 tvg-id="Now70s.uk" tvg-name="Now 70s" tvg-logo="https://i.imgur.com/qiCCX5X.png" group-title="General" tvg-country="GB" tvg-quality="720p HD",Now 70s [720p HD]
 #EXTGRP:General
 https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
@@ -2290,7 +2296,7 @@ https://allanf181.github.io/adaptive-streams/streams/kr/OBSGyeonginTV.m3u8
 https://stream.ocionews.com/ocionews/index.m3u8
 #EXTINF:-1 tvg-id="OCNTV.us@SD" tvg-name="OCN TV" tvg-logo="https://i.imgur.com/iSB5Obl.png" group-title="General" tvg-country="US" tvg-quality="720p HD",OCN TV [720p HD]
 #EXTGRP:General
-https://m3.livecdn.io/ocnbroadcasting.com/ocnbroadcasting2/playlist.m3u8
+https://m5.livecdn.io/ocnbroadcasting.com/ocnbroadcasting2/playlist.m3u8
 #EXTINF:-1 tvg-id="Oe24TV.at" tvg-name="oe24" tvg-logo="https://i.imgur.com/8UTkcPn.png" group-title="General" tvg-country="AT" tvg-quality="720p HD",oe24 [720p HD]
 #EXTGRP:General
 https://oe24.mdn.ors.at/live/eds/oe24tv_hd/hls_nodrm/oe24tv_hd-nodrm.m3u8
@@ -2341,7 +2347,7 @@ https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
 https://livestream.telvue.com/ogat1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="ORFIII.at" tvg-name="ORF III Ⓖ" tvg-logo="https://i.imgur.com/6BuiUE7.png" group-title="General" tvg-country="AT" tvg-quality="720p HD",ORF III Ⓖ [720p HD]
 #EXTGRP:General
-https://apasfiis.sf.apa.at/gp_nas/_definst_/nas/gp/online/insert_geoprotection_hr.smil/playlist.m3u8
+https://orf3.mdn.ors.at/orf/orf3/qxa/manifest.m3u8
 #EXTINF:-1 tvg-id="OroszlanyiVarosiTelevizio.hu" tvg-name="Oroszlányi Városi Televízió" tvg-logo="https://i.imgur.com/P0fxUH5.png" group-title="General" tvg-country="HU" tvg-quality="720p HD",Oroszlányi Városi Televízió [720p HD]
 #EXTGRP:General
 https://cloudfront44.lexanetwork.com:1344/relay01/broadcast002.sdp/playlist.m3u8
@@ -2363,6 +2369,9 @@ http://45.171.108.253:8888/PANAMERICANA/index.m3u8
 #EXTINF:-1 tvg-id="Panico.mx@SD" tvg-name="Panico (576p)" tvg-logo="https://i.imgur.com/XOJzlfS.png" group-title="General" tvg-country="INT" tvg-quality="SD",Panico (576p) [SD]
 #EXTGRP:General
 http://181.78.8.199:8000/play/a0bt/index.m3u8
+#EXTINF:-1 tvg-id="PannonRTV.hu" tvg-name="Pannon RTV" tvg-logo="https://i.imgur.com/iD5tCjX.png" group-title="General" tvg-country="HU" tvg-quality="720p HD",Pannon RTV [720p HD]
+#EXTGRP:General
+https://stream2.nmih.hu:4102/hls/b6486998c52c3e21c0d692ec733bc32f/live.m3u8
 #EXTINF:-1 tvg-id="ParamountMovieChannel.int" tvg-name="Paramount Movie Channel" tvg-logo="https://i.imgur.com/CfqRav0.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Paramount Movie Channel [720p HD]
 #EXTGRP:General
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5cb0cae7a461406ffe3f5213/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=100&deviceId=5cb0cae7a461406ffe3f5213&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
@@ -2438,15 +2447,15 @@ https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/636a4eaf7
 #EXTINF:-1 tvg-id="PixLTV.us@SD" tvg-name="PixL TV (720p)" tvg-logo="https://i.imgur.com/ysRh3Nl.png" group-title="General" tvg-country="US" tvg-quality="720p HD",PixL TV (720p) [720p HD]
 #EXTGRP:General
 https://frndlymsl.akamaized.net/hls/live/2006426/pixlmsl/pixlmsl/playlist.m3u8?hdnts=st=1606053234~exp=3216054041~acl=*~hmac=208d261d9f98d76a5ac30aa2ce51751f88ee50cfc24812b7cbea8b0397489a07
-#EXTINF:-1 tvg-id="PlavaVinkovacka.hr" tvg-name="Plava Vinkovačka" tvg-logo="https://i.imgur.com/WJJNtQ3.jpg" group-title="General" tvg-country="HR" tvg-quality="720p HD",Plava Vinkovačka [720p HD]
-#EXTGRP:General
-https://edge2.livebroadcastsolutions.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PlusTLT.bo@SD" tvg-name="Plus TLT (720p)" tvg-logo="https://plustlt.tv/wp-content/uploads/2026/07/cropped-PLUSTLT_LOGO-2.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Plus TLT (720p) [720p HD]
 #EXTGRP:General
 http://190.181.61.93:8000/play/a007/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAction.int" tvg-name="Pluto TV Action" tvg-logo="https://i.imgur.com/g8PCdh6.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Pluto TV Action [720p HD]
 #EXTGRP:General
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/561d7d484dc7c8770484914a/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=54&deviceId=561d7d484dc7c8770484914a&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-id="PlutoTVCars.us@CA" tvg-name="Pluto TV Cars CA" tvg-logo="https://images.pluto.tv/channels/69c592dff0f1a7d732dc6e36/colorLogoPNG_1774557827331.png" group-title="General" tvg-country="CA" tvg-quality="720p HD",Pluto TV Cars CA [720p HD]
+#EXTGRP:General
+https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/69c592dff0f1a7d732dc6e36/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjJjOTdmNTgzLWFiNGItNDA5My1iZTNjLTg5MTJmYjgyOGRiYiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI4NjExZTk2ZC0wNTNlLTExZjItOTZmMS05YTIwMTIyNjE0NDkiLCJjbGllbnRJUCI6IjE5Mi4yMDYuMTUxLjEzMSIsImNpdHkiOiJUb3JvbnRvIiwicG9zdGFsQ29kZSI6Im01diAwczgiLCJjb3VudHJ5IjoiQ0EiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkNBIiwiZGV2aWNlTGF0Ijo0My42NTAwMDE1MjU4Nzg5MDYsImRldmljZUxvbiI6LTc5LjM3OTk5NzI1MzQxNzk3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiNjYzNzJiMjctMWVmOS00ODQ1LWE2Y2YtNDEwYTRhMzAyYmJkIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvVG9yb250byIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6IjY2MzcyYjI3LTFlZjktNDg0NS1hNmNmLTQxMGE0YTMwMmJiZCIsImZ3VmNJRDJDb3BwYSI6IjY2MzcyYjI3LTFlZjktNDg0NS1hNmNmLTQxMGE0YTMwMmJiZCIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiNjYzNzJiMjctMWVmOS00ODQ1LWE2Y2YtNDEwYTRhMzAyYmJkIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSwxMDM1LDEwMTUiLCJfZndfM1BfVUlEIjoiSURMOkFub08ycjluenNieFpOWDh3QjBJZjRYVVBMVktfbzZXakR4N0N6QW1JZ1hPWjVUMjVFZERWRFEyMXJ5Xzdpck5WSDFYcnBQM1hFd2dtVm91MV9YVnJZa3pwWWZfN2xBMExLcTBIbzJ1QWxjY01Ha3hOU2I1cWF1dXNvLUhIbUdhenVoSS1GTjdfaTdaU25zbFVMMHZ0OElQeGJZMUpkSUlLRWVYTWM2V1ZMb1kyYWZzZmQzYWVaQmFNTHg1OTdYZzQ5ZWVBMUZKTmF3NzhGbVY0NnM0Q0t0QXJnSE5UUVotWnlDamhpM0RDY0xpTERKSTQxWlcwRUV4NS1NRGI4OXN6UFNCSTJadDJvYm5mMnlndEJuSThZUzRudkFwTHBLdEpNMXBmbHNqdENKQlpWaVVPTXFEalNMUG01UEl1RUgxNl9LR0VTQ0xYQUF0RlRrV2ZiUERhTkpIVFRwSVNGblRqbFVyMnJBU3pBLGNvbm5lY3RpZDpWYkRhSEJMUDRtZDJhVWlZUU1sdG9LdDFrVmZDci1CMU0yaEZDTzAyaXZlZUpyNklaazNjcGNsa3dsbU5ObVo3MWF4QkZGNGh2U19kQXZwcEhKZmFVdyxVSUQyOkE0QUFBRk56WEJVN3NGaGdTa21leDNTanoxUEU3NGRuY2dDNUhPYzFsRV9xUjJ3ZC1QdGw2R3E0NlcyMUdZNy1VX21DQk5pdmx6ZE1FNW83YVB3a19nWXBzaGNWTnBiMElrWVJ6aUxxOWUtRGdPS0F4eFlvYVZCR08wSXV1SFhnTXlMeTkxbldQV3kzenZzMUphU1RiUzh6M0IzbUlyYkdncUYyTmVxQ2FwRnZrTWZhYnZ5VWx6X2t6U3p3cnlLcV84LXRUaE9GTEdNdl9lUzJxUkZ2MTQ4QVFBIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4NzM3NjQ5NzMzLCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6Q0E6TmpZek56SmlNamN0TVdWbU9TMDBPRFExTFdFMlkyWXROREV3WVRSaE16QXlZbUprIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODgyNDA0OSwiaWF0IjoxNzk4NzM3NjQ5LCJqdGkiOiI1NzhkYWY3MS1mN2M0LTRjNDItODE2NC0wMjJlMzg5MGQzMzIifQ.2lyVJ5v4WK0Y4ywkaLq7jfp9T-J5r_bqf56EcIEKFkI&includeExtendedEvents=true
 #EXTINF:-1 tvg-id="PlutoTVComedy.int" tvg-name="Pluto TV Comedy" tvg-logo="https://i.imgur.com/Pjs4lgs.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Pluto TV Comedy [720p HD]
 #EXTGRP:General
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5a4d3a00ad95e4718ae8d8db/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=57&deviceId=5a4d3a00ad95e4718ae8d8db&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
@@ -2468,6 +2477,9 @@ http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5b64a245a202b3337f0
 #EXTINF:-1 tvg-id="PlutoTVHorror.int" tvg-name="Pluto TV Horror" tvg-logo="https://i.imgur.com/An93hAh.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Pluto TV Horror [720p HD]
 #EXTGRP:General
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/569546031a619b8f07ce6e25/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=75&deviceId=569546031a619b8f07ce6e25&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-id="PlutoTVRetroCrimeDrama.us@CA" tvg-name="Pluto TV Retro Crime Drama" tvg-logo="https://images.pluto.tv/channels/630f1e6073bd1800082107f0/colorLogoPNG.png" group-title="General" tvg-country="CA" tvg-quality="720p HD",Pluto TV Retro Crime Drama [720p HD]
+#EXTGRP:General
+https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/630f1e6073bd1800082107f0/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjEyM2YzNzMxLTExMGMtNGViYS05Y2I0LTFhZTY0NWExNTAxZiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJjODNmNDdkNC0wNTU3LTExZjItYjEzYi1iNjQ2YjMzNDEyMGIiLCJjbGllbnRJUCI6IjE5Mi4yMDYuMTUxLjEzMSIsImNpdHkiOiJUb3JvbnRvIiwicG9zdGFsQ29kZSI6Im01diAwczgiLCJjb3VudHJ5IjoiQ0EiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkNBIiwiZGV2aWNlTGF0Ijo0My42NTAwMDE1MjU4Nzg5MDYsImRldmljZUxvbiI6LTc5LjM3OTk5NzI1MzQxNzk3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiZDRkMmJlMzItYWRhMS00NTUxLTkzNWUtM2U4ZjZjM2IyZmVmIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvVG9yb250byIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6ImQ0ZDJiZTMyLWFkYTEtNDU1MS05MzVlLTNlOGY2YzNiMmZlZiIsImZ3VmNJRDJDb3BwYSI6ImQ0ZDJiZTMyLWFkYTEtNDU1MS05MzVlLTNlOGY2YzNiMmZlZiIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiZDRkMmJlMzItYWRhMS00NTUxLTkzNWUtM2U4ZjZjM2IyZmVmIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSwxMDM1LDEwMTUiLCJfZndfM1BfVUlEIjoiSURMOkFub08ycjluenNieFpOWDh3QjBJZjRYVVBMVktfbzZXakR4N0N6QW1JZ1hPWjVUMjVFZERWRFEyMXJ5Xzdpck5WSDFYcnBQM1hFd2dtVm91MV9YVnJZa3pwWWZfN2xBMExLcTBIbzJ1QWxjY01Ha3hOU2I1cWF1dXNvLUhIbUdhenVoSS1GTjdfaTdaU25zbFVMMHZ0OElQeGJZMUpkSUlLRWVYTWM2V1ZMb1kyYWZzZmQzYWVaQmFNTHg1OTdYZzQ5ZWVBMUZKTmF3NzhGbVY0NnM0Q0t0QXJnSE5UUVotWnlDamhpM0RDY0xpTERKSTQxWlcwRUV4NS1NRGI4OXN6UFNCSTJadDJvYm5mMnlndEJuSThZUzRudkFwTHBLdEpNMXBmbHNqdENKQlpWaVVPTXFEalNMUG01UEl1RUgxNl9LR0VTQ0xYQUF0RlRrV2ZiUERhTkpIVFRwSVNGblRqbFVyMnJBU3pBLGNvbm5lY3RpZDpWYkRhSEJMUDRtZDJhVWlZUU1sdG9LdDFrVmZDci1CMU0yaEZDTzAyaXZlZUpyNklaazNjcGNsa3dsbU5ObVo3MWF4QkZGNGh2U19kQXZwcEhKZmFVdyxVSUQyOkE0QUFBRk56WEJVN3NGaGdTa21leDNTanoxUEU3NGRuY2dDNUhPYzFsRV9xUjJ3ZC1QdGw2R3E0NlcyMUdZNy1VX21DQk5pdmx6ZE1FNW83YVB3a19nWXBzaGNWTnBiMElrWVJ6aUxxOWUtRGdPS0F4eFlvYVZCR08wSXV1SFhnTXlMeTkxbldQV3kzenZzMUphU1RiUzh6M0IzbUlyYkdncUYyTmVxQ2FwRnZrTWZhYnZ5VWx6X2t6U3p3cnlLcV84LXRUaE9GTEdNdl9lUzJxUkZ2MTQ4QVFBIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4NzQ4NDk4MTc5LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6Q0E6WkRSa01tSmxNekl0WVdSaE1TMDBOVFV4TFRrek5XVXRNMlU0Wmpaak0ySXlabVZtIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODgzNDg5OCwiaWF0IjoxNzk4NzQ4NDk4LCJqdGkiOiIxOWI1NDAwNS02ZTdjLTQ1NDEtYTMyZS0wNzczMjU1ZTIxM2MifQ.j6nTuGEmQq_El0qB21EZ5-aYrX-m0OcotJzk7pYt9t0&includeExtendedEvents=true
 #EXTINF:-1 tvg-id="PlutoTVRomance.int" tvg-name="Pluto TV Romance" tvg-logo="https://i.imgur.com/j6livg0.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Pluto TV Romance [720p HD]
 #EXTGRP:General
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5a66795ef91fef2c7031c599/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=70&deviceId=5a66795ef91fef2c7031c599&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
@@ -2513,6 +2525,9 @@ https://1977134029.rsc.cdn77.org/1977134029/index.m3u8
 #EXTINF:-1 tvg-id="PraiseTV.pk@SD" tvg-name="Praise TV (720p)" tvg-logo="https://i.imgur.com/T9fIdLs.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Praise TV (720p) [720p HD]
 #EXTGRP:General
 https://livecdn.live247stream.com/praise/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PrimaKrimi.cz" tvg-name="Prima Krimi" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-krimi-cz.png" group-title="General" tvg-country="CZ" tvg-quality="720p HD",Prima Krimi [720p HD]
+#EXTGRP:General
+https://sktv.mxnticek.eu/new/stream.php?ch=PrimaKrimi
 #EXTINF:-1 tvg-id="Prime.sy@HD" tvg-name="Prime (Syria) (1080p)" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" group-title="General" tvg-country="INT" tvg-quality="1080p FHD",Prime (Syria) (1080p) [1080p FHD]
 #EXTGRP:General
 https://cdn.bestream.io/prime/prime.m3u8
@@ -2597,9 +2612,6 @@ https://radioitalia-samsungitaly.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="KissKissTV.it" tvg-name="Radio KISS KISS TV" tvg-logo="https://i.imgur.com/UTStxDW.png" group-title="General" tvg-country="IT" tvg-quality="720p HD",Radio KISS KISS TV [720p HD]
 #EXTGRP:General
 https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioMonteCarloTV.it" tvg-name="Radio Montecarlo TV Ⓖ" tvg-logo="https://i.imgur.com/3TMMXmS.png" group-title="General" tvg-country="IT" tvg-quality="720p HD",Radio Montecarlo TV Ⓖ [720p HD]
-#EXTGRP:General
-https://live02-seg.msr.cdn.mediaset.net/live/ch-bb/bb-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="RadioRomaniaIasi.ro@SD" tvg-name="Radio Romania Iasi (576p)" tvg-logo="https://www.radioiasi.ro/wp-content/themes/radioiasi/images/custom/logo-iasi.svg" group-title="General" tvg-country="INT" tvg-quality="SD",Radio Romania Iasi (576p) [SD]
 #EXTGRP:General
 https://stream3.srr.ro/live/radio-iasi/playlist.m3u8
@@ -2608,7 +2620,7 @@ https://stream3.srr.ro/live/radio-iasi/playlist.m3u8
 https://stream3.srr.ro/live/radio-muresr/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioZetaTV.it" tvg-name="Radio ZETA" tvg-logo="https://i.imgur.com/0MgCm1n.png" group-title="General" tvg-country="IT" tvg-quality="720p HD",Radio ZETA [720p HD]
 #EXTGRP:General
-https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist.m3u8
+https://streamcdng16-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist.m3u8
 #EXTINF:-1 tvg-id="Radio24TV.it" tvg-name="Radio24-IlSole24OreTV" tvg-logo="https://i.imgur.com/NTqrdWW.png" group-title="General" tvg-country="IT" tvg-quality="720p HD",Radio24-IlSole24OreTV [720p HD]
 #EXTGRP:General
 https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8
@@ -2698,7 +2710,7 @@ https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/
 https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="RedCarpetTVInternational.pl" tvg-name="Red Carpet TV International (1080p)" tvg-logo="https://i.imgur.com/xf7UXCA.png" group-title="General" tvg-country="PL" tvg-quality="1080p FHD",Red Carpet TV International (1080p) [1080p FHD]
 #EXTGRP:General
-https://fast-rakuten.okast.tv/channels/1a6ecfaa-40c6-41b8-8634-595c424f856e/21f67fd1-4d21-43ba-8ad8-3afac9982c25/master.m3u8?bpkio_sessionid=10b1c156d193-72eac011-fc25-4830-bc7c-9545fb32b5d3&bpkio_serviceid=fa2e8c4385712f9a9076eaf728c751de&category=all
+https://fast-rakuten.okast.tv/channels/1a6ecfaa-40c6-41b8-8634-595c424f856e/21f67fd1-4d21-43ba-8ad8-3afac9982c25/master.m3u8?bpkio_sessionid=10f1c225d17-1b797d21-c834-49b1-a959-c4657ce8c5a9&bpkio_serviceid=fa2e8c4385712f9a9076eaf728c751de&category=all
 #EXTINF:-1 tvg-id="RedCCTV.bo@SD" tvg-name="Red CCTV (480p)" tvg-logo="https://i.imgur.com/YC5FRmq.png" group-title="General" tvg-country="INT" tvg-quality="SD",Red CCTV (480p) [SD]
 #EXTGRP:General
 https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8
@@ -2714,6 +2726,9 @@ https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 #EXTINF:-1 tvg-id="RenegadePlutoTV.int" tvg-name="Renegade – Pluto TV" tvg-logo="https://i.imgur.com/Qsd9wuS.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Renegade – Pluto TV [720p HD]
 #EXTGRP:General
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/634926e4b51d2d00077819a2/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-id="ResurrectionTV.gh@SD" tvg-name="Resurrection TV (720p)" tvg-logo="https://i.imgur.com/IncyJW8.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Resurrection TV (720p) [720p HD]
+#EXTGRP:General
+https://1681360479.rsc.cdn77.org/1681360479/index.m3u8
 #EXTINF:-1 tvg-id="RetroMusicTV.cz" tvg-name="Retro Music TV Ⓢ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/retro-cz.png" group-title="General" tvg-country="CZ" tvg-quality="720p HD",Retro Music TV Ⓢ [720p HD]
 #EXTGRP:General
 https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
@@ -2746,7 +2761,7 @@ https://tv.riahstudio.com/live.m3u8
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61fbd721e5b49e00079bfedc/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="Riigikogu.ee" tvg-name="Riigikogu" tvg-logo="https://i.imgur.com/7uWaZLF.png" group-title="General" tvg-country="EE" tvg-quality="720p HD",Riigikogu [720p HD]
 #EXTGRP:General
-https://le305.euddn.net/fd405303bbfed58273ad2a057bf7884098de2d5f5e66a57402738b1c801d316cb03e31a8268ac5cfeae369abefe8bdec09c8895bb2daecb3721a7e9a6bb5cb0c782d53a9daddea6f016655dce5ca66aa44e04092f4d398c1752dc821d7b8a6fdf4a148a923380474827e2a0656b4c3c9cad3d07ad0f9180d95f7e6286649b1f06924ec3e605dc991b315f958914c581fb890d09b6d9274e8a0055e3e6787b29705809cf292aa076f1693aa448b0842e78577586b0ddd58154b626a806ee3fabf/smil:rk_live_1.smil/playlist.m3u8
+https://le302.euddn.net/31ec2ed6043f4f5d692148e29614750f678826d3e72a7aeafc5031fb15159726d30fc79c707f6c6cc97568faaf7407a1fb44b6870a4bf862312f0ca05a8aca0b5381f874fce102ac712738dba42ddf9afc4a254a40a51c884fd2dcf2e1911d996eb72fc91541812a2db0abffc94a2b21179e76a4e5d3ddc73daf4ff7c05409bf0c3866c567a16e8a83f4d74e42a19217b21580dc8e0dec4129f619fc33ec7decf867bc398d81c81b539cd3002234f8d0/smil:rk_live_1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RIKSat.cy" tvg-name="RIK Sat" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Logo_RIK_Sat_2017.svg/500px-Logo_RIK_Sat_2017.svg.png" group-title="General" tvg-country="CY" tvg-quality="720p HD",RIK Sat [720p HD]
 #EXTGRP:General
 https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
@@ -2771,18 +2786,12 @@ https://live.rte.ie/live/a/channel3/channel3.isml/channel3.m3u8
 #EXTINF:-1 tvg-id="RTEjr.ie@SD" tvg-name="RTEjr" tvg-logo="https://i.imgur.com/E3jxqu9.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",RTEjr [720p HD]
 #EXTGRP:General
 http://41.180.140.146:4200/bysid/2117
-#EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK TV 31" tvg-logo="https://i.imgur.com/kf818kM.png" group-title="General" tvg-country="HK" tvg-quality="720p HD",RTHK TV 31 [720p HD]
-#EXTGRP:General
-https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="RTK3.xk" tvg-name="RTK 3" tvg-logo="https://i.imgur.com/Ut9VcT3.png" group-title="General" tvg-country="XK" tvg-quality="720p HD",RTK 3 [720p HD]
 #EXTGRP:General
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk3/index.m3u8
-#EXTINF:-1 tvg-id="RTL.102.5.HD.it" tvg-name="RTL 102.5" tvg-logo="https://i.imgur.com/KdissvS.png" group-title="General" tvg-country="IT" tvg-quality="720p HD",RTL 102.5 [720p HD]
-#EXTGRP:General
-https://streamcdnp6-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist.m3u8
 #EXTINF:-1 tvg-id="RTL1025Traffic.it" tvg-name="RTL 102.5 Traffic" tvg-logo="https://i.imgur.com/GH7byqm.jpeg" group-title="General" tvg-country="IT" tvg-quality="720p HD",RTL 102.5 Traffic [720p HD]
 #EXTGRP:General
-https://streamcdng9-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist.m3u8
+https://streamcdnp9-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist.m3u8
 #EXTINF:-1 tvg-id="RTL3.hu" tvg-name="RTL Három" tvg-logo="https://www.tvmustra.hu/logok/csatikon/rtl_harom.gif" group-title="General" tvg-country="HU" tvg-quality="720p HD",RTL Három [720p HD]
 #EXTGRP:General
 http://88.212.7.14/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8
@@ -2795,9 +2804,6 @@ https://stream.rtl.lu/data/live/tele/channel1/playlist.m3u8
 #EXTINF:-1 tvg-id="RTLTeleLuxembourg.lu" tvg-name="RTL Zwee" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/RTL_Zwee_2023.svg/960px-RTL_Zwee_2023.svg.png" group-title="General" tvg-country="LU" tvg-quality="720p HD",RTL Zwee [720p HD]
 #EXTGRP:General
 https://stream.rtl.lu/data/live/tele/channel2/playlist.m3u8
-#EXTINF:-1 tvg-id="RTRSplus.ba" tvg-name="RTRS PLUS Ⓢ" tvg-logo="https://i.imgur.com/k06WvYl.png" group-title="General" tvg-country="BA" tvg-quality="720p HD",RTRS PLUS Ⓢ [720p HD]
-#EXTGRP:General
-https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
 #EXTINF:-1 tvg-id="RTV.at" tvg-name="RTV" tvg-logo="https://i.imgur.com/oD7GQxT.png" group-title="General" tvg-country="AT" tvg-quality="720p HD",RTV [720p HD]
 #EXTGRP:General
 http://iptv.rtv-ooe.at/stream.m3u8
@@ -2843,9 +2849,6 @@ https://ruvlive.akamaized.net/out/v1/2ff7673de40f419fa5164498fae89089/index.m3u8
 #EXTINF:-1 tvg-id="SaabTV.so" tvg-name="Saab TV Ⓢ" tvg-logo="https://i.imgur.com/JEC1J89.png" group-title="General" tvg-country="SO" tvg-quality="720p HD",Saab TV Ⓢ [720p HD]
 #EXTGRP:General
 https://cd198.anystream.uk:9092/iqapp/s03btv/playlist.m3u8
-#EXTINF:-1 tvg-id="CenterTV.gr" tvg-name="Samiaki TV" tvg-logo="https://i.imgur.com/aV5QoNG.png" group-title="General" tvg-country="GR" tvg-quality="720p HD",Samiaki TV [720p HD]
-#EXTGRP:General
-http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8
 #EXTINF:-1 tvg-id="SamsungWildlife.us@SD" tvg-name="Samsung Wildlife (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/x06npU2.png" group-title="General" tvg-country="US" tvg-quality="720p HD",Samsung Wildlife (720p) [Geo-blocked] [720p HD]
 #EXTGRP:General
 https://pb-olm46bexcljjf.akamaized.net/Samsung_Wild_Life.m3u8
@@ -2923,7 +2926,7 @@ https://rbmn-live.akamaized.net/hls/live/2002825/geoSTVATweb/master.m3u8
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6245d3792792150007e20634/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="SevenNetwork.au" tvg-name="Seven" tvg-logo="https://i.imgur.com/6zwKJaa.png" group-title="General" tvg-country="AU" tvg-quality="720p HD",Seven [720p HD]
 #EXTGRP:General
-https://csm-e-cesevextprdausw2live-02bb25ee905d923e9.bln1.yospace.com/csm/extlive/sevenprd01,SYD1.m3u8?appId=7plus&deviceType=androidtv&platformType=tv&ppId=be191eaf32a61baf8ea60a6acace1d8ed16671a1bb7343a085364945bd6e58d6&videoType=live&accountId=5650355166001&advertId=null&uaId=be191eaf32a61baf8ea60a6acace1d8ed16671a1bb7343a085364945bd6e58d6&optinDeviceType=adid&optinAdTracking=0&pc=6500&deviceId=fm-k_zfMS1it5axvWRqkRt&mstatus=true&omsdk=JnNka19hcGlzPTc%3D&ozid=b09f7dc3-3999-47c7-a09f-8dce404c0455&referenceId=SYD1MPL&vid=6363892690112&yo.hb=10000&yo.ac=true&pp=csai-tv&custParams=y%253D9%2526c%253Dn%2526dpc%253D8023%2526oi1%253D80671533-5a40-64af-c9e8-fbeffb9fb6c7%2526od1%253DA8%2526ois%253D5a6d3bb9-1532-4b1c-81af-cd434c85a6f2%2526ouc%253D1&y=9&c=n&dpc=8023&yo.lb=400&sessionid=ZHQtYW5kcm9pZHR2_Y2ktMEhOUjVVQk5FNFRQSjowMDAwMDAwMQ_ZGktZm0ta196Zk1TMWl0NWF4dldScWtSdA_dWktMTk3NTJhNjJmNTNmNDM3NzkxODU0ODY3ODhmNTMzNTE_ci0w&yo.pp=c2Vzc2lvbmlkPVpIUXRZVzVrY205cFpIUjJfWTJrdE1FaE9ValZWUWs1Rk5GUlFTam93TURBd01EQXdNUV9aR2t0Wm0wdGExOTZaazFUTVdsME5XRjRkbGRTY1d0U2RBX2RXa3RNVGszTlRKaE5qSm1OVE5tTkRNM056a3hPRFUwT0RZM09EaG1OVE16TlRFX2NpMHcmaGRudHM9ZXhwPTE3OTg4MDg5Njl-YWNsPS8qfmlkPVpIUXRZVzVrY205cFpIUjJfWTJrdE1FaE9ValZWUWs1Rk5GUlFTam93TURBd01EQXdNUV9aR2t0Wm0wdGExOTZaazFUTVdsME5XRjRkbGRTY1d0U2RBX2RXa3RNVGszTlRKaE5qSm1OVE5tTkRNM056a3hPRFUwT0RZM09EaG1OVE16TlRFX2NpMHd-aG1hYz1jMDM2MTc5NDY5M2NhODMyZDA5ZTQ1MDU0MGI4NmNmMDg0N2U4ZmJjZmVjMTY2OGZiNmU1NDAxZjY0OGFjM2U5JlBvbGljeT1leUpUZEdGMFpXMWxiblFpT2x0N0lsSmxjMjkxY21ObElqb2lhSFIwY0hNNkx5OHFYRnd-S25ObGMzTnBiMjVwWkQxYVNGRjBXVmMxYTJOdE9YQmFTRkl5WDFreWEzUk5SV2hQVldwV1ZsRnJOVVpPUmxKUlUycHZkMDFFUVhkTlJFRjNUVkZmV2tkcmRGcHRNSFJoTVRrMldtc3hWRTFYYkRCT1YwWTBaR3hrVTJOWGRGTmtRVjlrVjJ0MFRWUnJNMDVVU21oT2FrcHRUbFJPYlU1RVRUTk9lbXQ0VDBSVk1FOUVXVE5QUkdodFRsUk5lazVVUlY5amFUQjNLaUlzSWtOdmJtUnBkR2x2YmlJNmV5SkVZWFJsVEdWemMxUm9ZVzRpT25zaVFWZFRPa1Z3YjJOb1ZHbHRaU0k2TVRjNU9EZ3dPRGsyT1gwc0lrUmhkR1ZIY21WaGRHVnlWR2hoYmlJNmV5SkJWMU02UlhCdlkyaFVhVzFsSWpveE56azROekl5TlRZNGZYMTlYWDBfJlNpZ25hdHVyZT1Ub05aOGhmR3pzWTJXNHAtcEVYRmYxaEJSQm9IcDFCTy1WVUFHZnJjcElMUTRraU9zcTNrZ2haZVdMUkZDWkQtUUdlbXVuaFFJQ1FNM2xud0V-T21mMWcwUzJnUTV6Y296flhXUnpRUUlnd3ZNM0p1QnpHeW51M0x2ME4td3RKMDYwVHR-RmIwemZhbFdQNUZBTHRZekEwaVdUZnlIcU1MOFc2ejUyUVBRQjRTRlo0QUlFYVJKbm9SZ3NGMzhXUDh0aml1eVZya1dsNDRFUXkxTzJmcHZLQ09iUWxwWHJ1SUh3T04ySDBFRTVENkhmTy1MZmxDNzBZOXFyOWh2Q1dBaUNRQ0dOb0w3RS1pNDllT1pSVFBnMDR5OGVjeXpPc2RiZXV1RVpvVnRxeXp1V2FvMExyRGRBSTBwUFAzSnNkNDJKcmJMWGRiSm5QSzNZLVp5NUs5YkFfXyZLZXktUGFpci1JZD1BUEtBSU9UNE02S042Q1FPQVdFUQ&yo.oh=Y3NtLWUtc2V2ZW5leHRwcmRsaXZlLWViLmJsbjEueW9zcGFjZS5jb20=
+https://csm-e-cesevextprdausw2live-0eaccb7cb714cbebf.bln1.yospace.com/csm/extlive/sevenprd01,SYD1.m3u8?appId=7plus&deviceType=androidtv&platformType=tv&ppId=be191eaf32a61baf8ea60a6acace1d8ed16671a1bb7343a085364945bd6e58d6&videoType=live&accountId=5650355166001&advertId=null&uaId=be191eaf32a61baf8ea60a6acace1d8ed16671a1bb7343a085364945bd6e58d6&optinDeviceType=adid&optinAdTracking=0&pc=6500&deviceId=fm-k_zfMS1it5axvWRqkRt&mstatus=true&omsdk=JnNka19hcGlzPTc%3D&ozid=b09f7dc3-3999-47c7-a09f-8dce404c0455&referenceId=SYD1MPL&vid=6363892690112&yo.hb=10000&yo.ac=true&pp=csai-tv&custParams=y%253D9%2526c%253Dn%2526dpc%253D8023%2526oi1%253D80671533-5a40-64af-c9e8-fbeffb9fb6c7%2526od1%253DA8%2526ois%253D5a6d3bb9-1532-4b1c-81af-cd434c85a6f2%2526ouc%253D1&y=9&c=n&dpc=8023&yo.lb=400&sessionid=ZHQtYW5kcm9pZHR2_Y2ktMEhOUjdHTExGSk5VMTowMDAwMDAwMg_ZGktZm0ta196Zk1TMWl0NWF4dldScWtSdA_dWktMTk3NTJhNjJmNTNmNDM3NzkxODU0ODY3ODhmNTMzNTE_ci0w&yo.pp=c2Vzc2lvbmlkPVpIUXRZVzVrY205cFpIUjJfWTJrdE1FaE9VamRIVEV4R1NrNVZNVG93TURBd01EQXdNZ19aR2t0Wm0wdGExOTZaazFUTVdsME5XRjRkbGRTY1d0U2RBX2RXa3RNVGszTlRKaE5qSm1OVE5tTkRNM056a3hPRFUwT0RZM09EaG1OVE16TlRFX2NpMHcmaGRudHM9ZXhwPTE3OTg4NDEzNjl-YWNsPS8qfmlkPVpIUXRZVzVrY205cFpIUjJfWTJrdE1FaE9VamRIVEV4R1NrNVZNVG93TURBd01EQXdNZ19aR2t0Wm0wdGExOTZaazFUTVdsME5XRjRkbGRTY1d0U2RBX2RXa3RNVGszTlRKaE5qSm1OVE5tTkRNM056a3hPRFUwT0RZM09EaG1OVE16TlRFX2NpMHd-aG1hYz0zMDlhYTQ1YmE4ZThhN2RkM2M0MzhkN2QzZmZlN2UwMDg5ZDMxZTYzZjYyOTZhN2ZjMDczZTE4ODJjZTI2NjcwJlBvbGljeT1leUpUZEdGMFpXMWxiblFpT2x0N0lsSmxjMjkxY21ObElqb2lhSFIwY0hNNkx5OHFYRnd-S25ObGMzTnBiMjVwWkQxYVNGRjBXVmMxYTJOdE9YQmFTRkl5WDFreWEzUk5SV2hQVldwa1NGUkZlRWRUYXpWV1RWUnZkMDFFUVhkTlJFRjNUV2RmV2tkcmRGcHRNSFJoTVRrMldtc3hWRTFYYkRCT1YwWTBaR3hrVTJOWGRGTmtRVjlrVjJ0MFRWUnJNMDVVU21oT2FrcHRUbFJPYlU1RVRUTk9lbXQ0VDBSVk1FOUVXVE5QUkdodFRsUk5lazVVUlY5amFUQjNLaUlzSWtOdmJtUnBkR2x2YmlJNmV5SkVZWFJsVEdWemMxUm9ZVzRpT25zaVFWZFRPa1Z3YjJOb1ZHbHRaU0k2TVRjNU9EZzBNVE0yT1gwc0lrUmhkR1ZIY21WaGRHVnlWR2hoYmlJNmV5SkJWMU02UlhCdlkyaFVhVzFsSWpveE56azROelUwT1RZNGZYMTlYWDBfJlNpZ25hdHVyZT1DcEJrcEkyYjF3RFFEYVRnSEczUGh0NGxkeXQtWEtUZU5taE0wTDhubHlMWUNYLW02RVp3VExEYmZYfndUYW41dFlGN21aenVWRVNnTnBPM0pHbXQxZ1laVE12SjNHUXhPdHZTRk9-TXo4SUJPNHdpbzBheW45Ums5cFdGN1N3Vi1keDdUS0lmaVB2SFBGWmhXTDhUamJIMWdBNDVjNEQ0WUtrUjMySn5xQnp1LWRIRURrS1BCVTBXemJTeEs3VmFSRkNJMEQ5SEcyTWI3Q3F5fkx1a0NqT35OSXRQRGJjYW52a1pvS3MtdUZvRGdRS1FxSDZYOS0yZEx6NldQQXJ1T2ZMMGdOMks5QlBPQXpramR0ZlcwRmFoQVd5YnlZT210YTJUR2hKc3ItTE1mRmM3Zk1wZndKRFVXSUV0bFhycGxvakl4dGdUYndBWXhJOXhJVmI2WHdfXyZLZXktUGFpci1JZD1BUEtBSU9UNE02S042Q1FPQVdFUQ&yo.oh=Y3NtLWUtc2V2ZW5leHRwcmRsaXZlLWViLmJsbjEueW9zcGFjZS5jb20=
 #EXTINF:-1 tvg-id="SevenChannel.mn" tvg-name="Seven Channel" tvg-logo="" group-title="General" tvg-country="MN" tvg-quality="720p HD",Seven Channel [720p HD]
 #EXTGRP:General
 https://cdn4.skygo.mn/live/disk1/TV7/HLS-FTA/TV7.m3u8
@@ -2984,6 +2987,9 @@ https://cd198.anystream.uk:9092/iqapp/s4ne/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyKALHindi.us@SD" tvg-name="Sony KAL Hindi (1080p)" tvg-logo="https://i.imgur.com/9Qq8DKh.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Sony KAL Hindi (1080p) [1080p FHD]
 #EXTGRP:General
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="SorTV.md" tvg-name="Sor TV" tvg-logo="https://i.imgur.com/BcfZgD8.png" group-title="General" tvg-country="MD" tvg-quality="720p HD",Sor TV [720p HD]
+#EXTGRP:General
+http://188.237.212.16:8888/live/cameraFeed.m3u8
 #EXTINF:-1 tvg-id="SouthParkPlutoTV.int" tvg-name="South Park – Pluto TV" tvg-logo="https://i.imgur.com/06wIdRV.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",South Park – Pluto TV [720p HD]
 #EXTGRP:General
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62bc1f502b70e3000706298e/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
@@ -3056,6 +3062,15 @@ https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/chunklist.m3u8
 #EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk" tvg-name="Strongman Champions League (720p)" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png" group-title="General" tvg-country="PL" tvg-quality="720p HD",Strongman Champions League (720p) [720p HD]
 #EXTGRP:General
 https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVS24.sk" tvg-name="STVR :24" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/rtvs-24-sk.png" group-title="General" tvg-country="SK" tvg-quality="720p HD",STVR :24 [720p HD]
+#EXTGRP:General
+https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20:24
+#EXTINF:-1 tvg-id="STVRO.sk" tvg-name="STVR :O" tvg-logo=":" group-title="General" tvg-country="SK" tvg-quality="720p HD",STVR :O [720p HD]
+#EXTGRP:General
+https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20:O
+#EXTINF:-1 tvg-id="STVRLive.sk" tvg-name="STVR Live" tvg-logo="Liv" group-title="General" tvg-country="SK" tvg-quality="720p HD",STVR Live [720p HD]
+#EXTGRP:General
+https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20Live
 #EXTINF:-1 tvg-id="SuaraSurabayaVisualRadio.id@Surabaya" tvg-name="Suara Surabaya Visual Radio (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/id/f/f8/Suara_Surabaya.svg" group-title="General" tvg-country="INT" tvg-quality="720p HD",Suara Surabaya Visual Radio (720p) [720p HD]
 #EXTGRP:General
 https://ssfm.siar.us/ssfm/live/playlist.m3u8
@@ -3127,7 +3142,10 @@ https://stream.swamiji.tv/YogaIPTV/smil:YogaStream.smil/playlist.m3u8
 https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8
 #EXTINF:-1 tvg-id="T13.cl" tvg-name="T13 en vivo" tvg-logo="https://i.imgur.com/3CEijac.png" group-title="General" tvg-country="CL" tvg-quality="720p HD",T13 en vivo [720p HD]
 #EXTGRP:General
-https://jireh-6-hls-video-us-isp.dps.live/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8?dpssid=13d926dee4a683a8c44a253f&sid=7ab1254eaae2adfdc10e09f1&ndvc=1
+https://jireh-4-hls-video-us-isp.dps.live/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8?dpssid=dde700c05d7097766fc2f18d&sid=dedd7ac58721dee55e58db43&ndvc=1
+#EXTINF:-1 tvg-id="TA3.sk" tvg-name="TA3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/ta3-sk.png" group-title="General" tvg-country="SK" tvg-quality="720p HD",TA3 [720p HD]
+#EXTGRP:General
+https://sktv.mxnticek.eu/new/stream.php?ch=TA3
 #EXTINF:-1 tvg-id="TaevasTV7.fi" tvg-name="Taevas TV7" tvg-logo="https://i.imgur.com/usXedIj.png" group-title="General" tvg-country="EE" tvg-quality="720p HD",Taevas TV7 [720p HD]
 #EXTGRP:General
 https://vod.tv7.fi/tv7-ee/_definst_/smil:tv7-ee.smil/playlist.m3u8
@@ -3199,7 +3217,7 @@ https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62619405c
 https://live.iplanay.gob.mx/hls/nayarittv.m3u8
 #EXTINF:-1 tvg-id="TeleFormula.mx" tvg-name="TeleFormula" tvg-logo="https://i.imgur.com/jR6taXt.png" group-title="General" tvg-country="MX" tvg-quality="720p HD",TeleFormula [720p HD]
 #EXTGRP:General
-https://us-b4-p-e-pb13.cdn.mdstrm.com/live-stream-gdai/62f2c855f7981b5a5a2d8763/linear/hls/pa/event/pEN-eKQqS3OyqwKvMshcoQ/stream/b2abd438-ae64-4b43-ad5d-604cf04deb20:MRN2/master.m3u8?aid=602140ecd1277a077ef81b34&adInsertionGoogleStreamId=b2abd438-ae64-4b43-ad5d-604cf04deb20:MRN2&pid=6zWkEbu99CkJ4QsyjYwEHmRI78RiLck4&sid=ipXneOWN9cppDsKTMcfJOjQQatXtBcyS&uid=OWU4evvJ9xQDr3S3Fdn4vDzCPHsVFInE&es=us-b4-p-e-pb13.cdn.mdstrm.com&ote=1798811961073&ot=A0poecS2Xnh-zSlcZjqSbg&proto=https&pz=us&access_token=x78nVjmjk2AZsf1nHX5jWHAw9eNvbDvMsiGQ8GvR2NZpXXLJwhRUCK2kzxhSMmvt0Q84zGrvdx0
+https://us-b4-p-e-pb13.cdn.mdstrm.com/live-stream-gdai/62f2c855f7981b5a5a2d8763/linear/hls/pa/event/pEN-eKQqS3OyqwKvMshcoQ/stream/01e576dc-2d3c-4abf-ae18-581e6966202f:DLS/master.m3u8?aid=602140ecd1277a077ef81b34&adInsertionGoogleStreamId=01e576dc-2d3c-4abf-ae18-581e6966202f:DLS&pid=j2WEJDdxmpKUZxs6sK1xRrPcYRYEtBXP&sid=SNvI9l4CLjDtYB73QHfXtuOxI2xk8yff&uid=qkIZzMvlplrIRhCyxlLjHQljaNXHdjmv&es=us-b4-p-e-pb13.cdn.mdstrm.com&ote=1798845250875&ot=4ZswnSQzSOp0UgrR7c-Elg&proto=https&pz=us&access_token=UwmIHvnMY2aLkznYuEBVLoUpoCJ6wh0uCImuSQk2XQ9DgVAHldlf02GmhyeM28jlfySlcjAthtC
 #EXTINF:-1 tvg-id="TelekanalRAI.ua" tvg-name="Telekanal RAI" tvg-logo="https://i.imgur.com/Ouv51WB.png" group-title="General" tvg-country="UA" tvg-quality="720p HD",Telekanal RAI [720p HD]
 #EXTGRP:General
 https://stream.rai.ua/rai/stream.m3u8
@@ -3310,7 +3328,7 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c9627573574
 https://timelesstv1.b-cdn.net/hls/TimelessTV.m3u8
 #EXTINF:-1 tvg-id="Tingvarp.fo" tvg-name="Tingvarp" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/90/Logo_-_L%C3%B8gting.png" group-title="General" tvg-country="FO" tvg-quality="720p HD",Tingvarp [720p HD]
 #EXTGRP:General
-https://w-live-edge2.kringvarp.fo/tingvarp/_definst_/smil:tingvarp.smil/playlist.m3u8
+https://w-live-edge1.kringvarp.fo/tingvarp/_definst_/smil:tingvarp.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TJC.uk@SD" tvg-name="TJC (1080p)" tvg-logo="https://i.imgur.com/fk5rEje.png" group-title="General" tvg-country="UK" tvg-quality="1080p FHD",TJC (1080p) [1080p FHD]
 #EXTGRP:General
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8
@@ -3326,6 +3344,9 @@ https://stream.fuelmedia.io/play/b29d27bb-88af-42d1-937a-5bdf76b71c17.m3u8
 #EXTINF:-1 tvg-id="TMF.nl@HDFAST" tvg-name="TMF (1080p)" tvg-logo="https://www.maxx-xs.nl/images/assets/3/c/3c123778ef66464786705dc4138303ec/COV/cover_l_01.png" group-title="General" tvg-country="INT" tvg-quality="1080p FHD",TMF (1080p) [1080p FHD]
 #EXTGRP:General
 https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ==/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8
+#EXTINF:-1 tvg-id="TNLive.cz" tvg-name="TN Live" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cz.png" group-title="General" tvg-country="CZ" tvg-quality="720p HD",TN Live [720p HD]
+#EXTGRP:General
+https://sktv.mxnticek.eu/new/stream.php?ch=Nova%20TN%20Live
 #EXTINF:-1 tvg-id="TNAWrestlingChannel.pl" tvg-name="TNA Wrestling Channel (720p)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5d4f68c3-82af-45e7-b2c4-39aff69f3ce0/TNAWrestling_Plex_LogoforDarkBG_1500x1000_-_Alex_TushinghamRDX.png" group-title="General" tvg-country="PL" tvg-quality="720p HD",TNA Wrestling Channel (720p) [720p HD]
 #EXTGRP:General
 https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/59b722526996084038c01e1b/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjJjOTdmNTgzLWFiNGItNDA5My1iZTNjLTg5MTJmYjgyOGRiYiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI5MGE4MzM4Zi0wNTE0LTExZjItYmJiZi0yYTI0Yzg4NTgxMjAiLCJjbGllbnRJUCI6IjE4NS4yMzYuMjAwLjE3MiIsImNpdHkiOiJMb3MgQW5nZWxlcyIsInBvc3RhbENvZGUiOiI5MDAxMSIsImNvdW50cnkiOiJVUyIsImRtYSI6ODAzLCJhY3RpdmVSZWdpb24iOiJVUyIsImRldmljZUxhdCI6MzQuMDA5OTk4MzIxNTMzMiwiZGV2aWNlTG9uIjotMTE4LjI2MDAwMjEzNjIzMDQ3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiMWU3NTgwNTgtMDQxZi00NzFjLWFlZDgtMjZjZWE1OTEzNjUxIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTG9zX0FuZ2VsZXMiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7ImFkTG9hZCI6eyJjb2hvcnQiOiIifSwibXVsdGlBdWRpbyI6eyJlbmFibGVkIjp0cnVlfSwibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6IjFlNzU4MDU4LTA0MWYtNDcxYy1hZWQ4LTI2Y2VhNTkxMzY1MSIsImZ3VmNJRDJDb3BwYSI6IjFlNzU4MDU4LTA0MWYtNDcxYy1hZWQ4LTI2Y2VhNTkxMzY1MSIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiMWU3NTgwNTgtMDQxZi00NzFjLWFlZDgtMjZjZWE1OTEzNjUxIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiIiwiX2Z3XzNQX1VJRCI6IiIsImZtc19ydWxlaWQiOiIxMDAwMCwxMDAwOSJ9fSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5ODcxOTYyODYzMywiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlVTOk1XVTNOVGd3TlRndE1EUXhaaTAwTnpGakxXRmxaRGd0TWpaalpXRTFPVEV6TmpVeCIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTg4MDYwMjgsImlhdCI6MTc5ODcxOTYyOCwianRpIjoiZmMwM2EzNmMtZGEzNS00NzUyLThkZjctOGY0M2Y2Yjc5MTQ4In0.OU1UIbfgDJ2IybQccT4oKbfa00y8O3gl6XRcE7c1kCQ&includeExtendedEvents=true
@@ -3356,9 +3377,6 @@ https://av.hellasnet.tv/rst/trt/index.m3u8
 #EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1" tvg-logo="https://i.imgur.com/j786OLG.png" group-title="General" tvg-country="TR" tvg-quality="720p HD",TRT 1 [720p HD]
 #EXTGRP:General
 https://tv-trt1.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT2.tr" tvg-name="TRT 2 Ⓖ" tvg-logo="https://i.imgur.com/lNWrOE2.png" group-title="General" tvg-country="TR" tvg-quality="720p HD",TRT 2 Ⓖ [720p HD]
-#EXTGRP:General
-https://tv-trt2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTAvaz.tr" tvg-name="TRT Avaz" tvg-logo="https://i.imgur.com/VhTwXu5.png" group-title="General" tvg-country="TR" tvg-quality="720p HD",TRT Avaz [720p HD]
 #EXTGRP:General
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
@@ -3403,13 +3421,13 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 https://livecdn.euw1-0005.jwplive.com/live/sites/J42OBHtp/media/vvNWt4O9/live.isml/.m3u8
 #EXTINF:-1 tvg-id="TV2Nord.dk" tvg-name="TV 2/Nord" tvg-logo="https://i.imgur.com/tEJ22UW.png" group-title="General" tvg-country="DK" tvg-quality="720p HD",TV 2/Nord [720p HD]
 #EXTGRP:General
-https://grevsen.dk/DRTV/7afa04f264439a207b9ea1652d685bb6/tv2nord.m3u8
+https://grevsen.dk/DRTV/134740fe9bce44e7c37ea6bbc0973104/tv2nord.m3u8
 #EXTINF:-1 tvg-id="TV2Ost.dk" tvg-name="TV 2/Øst" tvg-logo="https://i.imgur.com/H9l6Ulw.png" group-title="General" tvg-country="DK" tvg-quality="720p HD",TV 2/Øst [720p HD]
 #EXTGRP:General
-https://grevsen.dk/DRTV/40ab9ada04dd5c442beba4031b35bc21/tveast.m3u8
+https://grevsen.dk/DRTV/e3786b1a2f24ec843b5482423c4f2f91/tveast.m3u8
 #EXTINF:-1 tvg-id="TV2Ostjylland.dk" tvg-name="TV 2/Østjylland" tvg-logo="https://i.imgur.com/qEUXjHp.png" group-title="General" tvg-country="DK" tvg-quality="720p HD",TV 2/Østjylland [720p HD]
 #EXTGRP:General
-https://grevsen.dk/DRTV/69121b4b2bcf8cd0a92def20ba6f878f/tv2oj.m3u8
+https://grevsen.dk/DRTV/13c3ba0af7895aabd5a69bbcdea25565/tv2oj.m3u8
 #EXTINF:-1 tvg-id="TV2000.va" tvg-name="TV 2000" tvg-logo="https://i.imgur.com/x7RaK3a.png" group-title="General" tvg-country="IT" tvg-quality="720p HD",TV 2000 [720p HD]
 #EXTGRP:General
 https://hls.live2.meride.tv/hls/live/2028947/pu934tjb/playlist.m3u8
@@ -3439,7 +3457,7 @@ https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="TVEger.hu" tvg-name="TV Eger" tvg-logo="https://i.imgur.com/GUVW073.png" group-title="General" tvg-country="HU" tvg-quality="720p HD",TV Eger [720p HD]
 #EXTGRP:General
-http://stream.tveger.hu:8010/hls/37c1b5b82509915863adfbfbdfb3686e/live.m3u8
+http://stream.tveger.hu:8010/hls/bc0df4ecde14ac9afb8411e364a1d60a/live.m3u8
 #EXTINF:-1 tvg-id="TVfromtheDanishParliament.dk@SD" tvg-name="TV from the Danish Parliament (1080p)" tvg-logo="https://i.imgur.com/RqQDUzX.png" group-title="General" tvg-country="INT" tvg-quality="1080p FHD",TV from the Danish Parliament (1080p) [1080p FHD]
 #EXTGRP:General
 https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8
@@ -3469,10 +3487,10 @@ https://livecdn.euw1-0005.jwplive.com/live/sites/ZzdficfW/media/bcZFHqNK/live.is
 http://217.173.176.107:1935/live/tvk.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPlus.cl" tvg-name="TV+" tvg-logo="https://i.imgur.com/NtuZIEJ.png" group-title="General" tvg-country="CL" tvg-quality="720p HD",TV+ [720p HD]
 #EXTGRP:General
-https://jireh-9-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8?dpssid=e66553d6c4b1abd3a0d97ff9615f3d8e&sid=383f49bc96873671c80ddcf4&ndvc=0
+https://jireh-5-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8?dpssid=cc83af589a2c9c64d4a67b62dac5a52e&sid=8c43ce4de34255cd639098de&ndvc=0
 #EXTINF:-1 tvg-id="TVMidtvest.dk" tvg-name="TV/Midt-Vest" tvg-logo="https://i.imgur.com/OU7xIVa.png" group-title="General" tvg-country="DK" tvg-quality="720p HD",TV/Midt-Vest [720p HD]
 #EXTGRP:General
-https://grevsen.dk/DRTV/af903b1d56da5a0b0ebf03f8001fc631/tvmidtvest.m3u8
+https://grevsen.dk/DRTV/ecf6dba8b4bfc5b013014bb3686195c0/tvmidtvest.m3u8
 #EXTINF:-1 tvg-id="TV1.bg" tvg-name="TV1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/64/Tv1-new.png" group-title="General" tvg-country="BG" tvg-quality="720p HD",TV1 [720p HD]
 #EXTGRP:General
 https://tv1.cloudcdn.bg/temp/livestream.m3u8
@@ -3485,9 +3503,6 @@ https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/bullheadcity/G0860_002/playlist.m3u8
 #EXTINF:-1 tvg-id="TV5.mn" tvg-name="TV5" tvg-logo="" group-title="General" tvg-country="MN" tvg-quality="720p HD",TV5 [720p HD]
 #EXTGRP:General
 https://cdn4.skygo.mn/live/disk1/TV5HD/HLSv3-FTA/TV5HD.m3u8
-#EXTINF:-1 tvg-id="TV5.fi" tvg-name="TV5 Finland" tvg-logo="https://i.imgur.com/MoukyGs.png" group-title="General" tvg-country="FI" tvg-quality="720p HD",TV5 Finland [720p HD]
-#EXTGRP:General
-https://live-fi.tvkaista.net/tv5/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="TV7Bkscsaba.hu" tvg-name="TV7 Békéscsaba" tvg-logo="https://i.imgur.com/G9Ib5K3.png" group-title="General" tvg-country="HU" tvg-quality="720p HD",TV7 Békéscsaba [720p HD]
 #EXTGRP:General
 https://stream.y5.hu/stream/stream_bekescsaba/stream.m3u8
@@ -3535,7 +3550,7 @@ https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
 https://stream.tvkstella.pl/stella/stella.m3u8
 #EXTINF:-1 tvg-id="TVM3.ch" tvg-name="TVM 3" tvg-logo="https://i.imgur.com/3v6iZE6.png" group-title="General" tvg-country="CH" tvg-quality="720p HD",TVM 3 [720p HD]
 #EXTGRP:General
-https://edge13.vedge.infomaniak.com/livecast/tvm3/playlist.m3u8
+https://edge19.vedge.infomaniak.com/livecast/tvm3/playlist.m3u8
 #EXTINF:-1 tvg-id="TVN3.cl" tvg-name="TVN 3" tvg-logo="https://i.imgur.com/84lWqRi.png" group-title="General" tvg-country="CL" tvg-quality="720p HD",TVN 3 [720p HD]
 #EXTGRP:General
 https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8
@@ -3686,9 +3701,6 @@ https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62e8cc10c
 #EXTINF:-1 tvg-id="VH1RockPlutoTV.int" tvg-name="VH1+ Rock! – Pluto TV" tvg-logo="https://i.imgur.com/P1OCuFl.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",VH1+ Rock! – Pluto TV [720p HD]
 #EXTGRP:General
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/636a4173e34fd50007534542/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-#EXTINF:-1 tvg-id="ViaplayTV.fi" tvg-name="Viaplay TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Viaplay_TV_logo.svg/500px-Viaplay_TV_logo.svg.png" group-title="General" tvg-country="FI" tvg-quality="720p HD",Viaplay TV [720p HD]
-#EXTGRP:General
-https://live-fi.tvkaista.net/viaplay-tv/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="ViasatExploreClassic.pl" tvg-name="Viasat Explore Classic (720p)" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/1f51bd5f-5c9a-486d-8720-800de7f73129-width200-quality90.jpeg" group-title="General" tvg-country="PL" tvg-quality="720p HD",Viasat Explore Classic (720p) [720p HD]
 #EXTGRP:General
 https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8
@@ -3707,6 +3719,9 @@ https://live-virginmedia.simplestreamcdn.com/s3/rewrite/virgin_three/index.m3u8
 #EXTINF:-1 tvg-id="VirginMediaFour.ie" tvg-name="Virgin Media 4" tvg-logo="https://i.imgur.com/x4VsyIm.png" group-title="General" tvg-country="IE" tvg-quality="720p HD",Virgin Media 4 [720p HD]
 #EXTGRP:General
 https://live-virginmedia.simplestreamcdn.com/s3/rewrite/virgin_four/index.m3u8
+#EXTINF:-1 tvg-id="VirginRadioTV.it" tvg-name="Virgin Radio TV Ⓖ" tvg-logo="https://i.imgur.com/7Im3HI1.png" group-title="General" tvg-country="IT" tvg-quality="720p HD",Virgin Radio TV Ⓖ [720p HD]
+#EXTGRP:General
+https://live02-seg.msr.cdn.mediaset.net/live/ch-ew/ew-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="VizionPlus.al" tvg-name="Vizion Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Vizion_Plus.svg/500px-Vizion_Plus.svg.png" group-title="General" tvg-country="AL" tvg-quality="720p HD",Vizion Plus [720p HD]
 #EXTGRP:General
 https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
@@ -3734,9 +3749,6 @@ https://2-fss-2.streamhoster.com/pl_118/amlst:204972-1949480/playlist.m3u8
 #EXTINF:-1 tvg-id="W24.at" tvg-name="W24" tvg-logo="https://i.imgur.com/PGb4wYw.png" group-title="General" tvg-country="AT" tvg-quality="720p HD",W24 [720p HD]
 #EXTGRP:General
 https://ms01.w24.at/W24/smil:liveevent.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="WACX551.us@SD" tvg-name="WACX 55.1 (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/WACX_logo_2021.png/960px-WACX_logo_2021.png" group-title="General" tvg-country="US" tvg-quality="720p HD",WACX 55.1 (720p) [720p HD]
-#EXTGRP:General
-https://6305c8676ce84.streamlock.net/live/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Wanasah.ae" tvg-name="Wanasah" tvg-logo="https://i.imgur.com/nLtiXNf.png" group-title="General" tvg-country="AE" tvg-quality="720p HD",Wanasah [720p HD]
 #EXTGRP:General
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8
@@ -3749,9 +3761,6 @@ https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
 #EXTINF:-1 tvg-id="WATCDT571.us@HD" tvg-name="WATC-DT 57.1 (1080p)" tvg-logo="https://i.imgur.com/FhIRe7O.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",WATC-DT 57.1 (1080p) [1080p FHD]
 #EXTGRP:General
 https://tgn2.bozztv.com/watc57/watc57-1/watc57-1/index.m3u8
-#EXTINF:-1 tvg-id="WATCDT572.us@HD" tvg-name="WATC-DT 57.2 (720p)" tvg-logo="https://i.imgur.com/RAfuLul.png" group-title="General" tvg-country="US" tvg-quality="720p HD",WATC-DT 57.2 (720p) [720p HD]
-#EXTGRP:General
-https://uni01rtmp.tulix.tv/watc57-2/watc57-2/playlist.m3u8
 #EXTINF:-1 tvg-id="WaypointTV.us@SD" tvg-name="Waypoint TV (1080p)" tvg-logo="https://i.imgur.com/9vvlJN9.png" group-title="General" tvg-country="US" tvg-quality="1080p FHD",Waypoint TV (1080p) [1080p FHD]
 #EXTGRP:General
 https://waypoint-waypointtv-firetv.amagi.tv/playlist.m3u8
@@ -3815,9 +3824,6 @@ https://2-fss-2.streamhoster.com/pl_138/amlst:207282-6094500/playlist.m3u8
 #EXTINF:-1 tvg-id="XSport.ua" tvg-name="XSport Ⓢ" tvg-logo="https://i.imgur.com/CHDcfrT.png" group-title="General" tvg-country="UA" tvg-quality="720p HD",XSport Ⓢ [720p HD]
 #EXTGRP:General
 http://cdnua05.hls.tv/946/hls/8743361621b245838bee193c9ec28322/3999/stream.m3u8
-#EXTINF:-1 tvg-id="XtremaCineClasico.ar@SD" tvg-name="Xtrema Cine Clasico" tvg-logo="https://i.imgur.com/j91M4Yf.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",Xtrema Cine Clasico [720p HD]
-#EXTGRP:General
-https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
 #EXTINF:-1 tvg-id="Yaslyk.tm" tvg-name="Yaslyk" tvg-logo="" group-title="General" tvg-country="TM" tvg-quality="720p HD",Yaslyk [720p HD]
 #EXTGRP:General
 https://alpha.tv.online.tm/hls/ch002.m3u8
@@ -3848,12 +3854,18 @@ https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master
 #EXTINF:-1 tvg-id="ZillarBartaNews.in@HD" tvg-name="ZillarBarta News (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zillarbarta.png" group-title="General" tvg-country="INT" tvg-quality="720p HD",ZillarBarta News (720p) [720p HD]
 #EXTGRP:General
 https://server.zillarbarta.com/zillarbarta/index.m3u8
-#EXTINF:-1 tvg-id="OzdiVarosiTV.hu" tvg-name="Ózdi Városi TV" tvg-logo="https://i.imgur.com/5cOpdRp.jpg" group-title="General" tvg-country="HU" tvg-quality="720p HD",Ózdi Városi TV [720p HD]
-#EXTGRP:General
-http://stream.nmih.hu:7980/hls/6e0976a42e60c2896108730a9fd99fea/live.m3u8
 #EXTINF:-1 tvg-id="Ocko.cz" tvg-name="Óčko Ⓢ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-cz.png" group-title="General" tvg-country="CZ" tvg-quality="720p HD",Óčko Ⓢ [720p HD]
 #EXTGRP:General
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8
+#EXTINF:-1 tvg-id="CTDecko.cz" tvg-name="ČT :D" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-d-cz.png" group-title="General" tvg-country="CZ" tvg-quality="720p HD",ČT :D [720p HD]
+#EXTGRP:General
+https://sktv.mxnticek.eu/new/stream.php?ch=CT_D
+#EXTINF:-1 tvg-id="TsportPlus.cz" tvg-name="ČT sport Plus" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-sport-cz.png" group-title="General" tvg-country="CZ" tvg-quality="720p HD",ČT sport Plus [720p HD]
+#EXTGRP:General
+https://sktv.mxnticek.eu/new/stream.php?ch=%C4%8CT%20sport%20Plus
+#EXTINF:-1 tvg-id="RTVSSport.sk" tvg-name="Šport" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/rtvs-sport-sk.png" group-title="General" tvg-country="SK" tvg-quality="720p HD",Šport [720p HD]
+#EXTGRP:General
+https://sktv.mxnticek.eu/new/stream.php?ch=%C5%A0port
 #EXTINF:-1 tvg-id="Arkhyz24.ru" tvg-name="Архыз 24" tvg-logo="https://i.imgur.com/mve0sSS.png" group-title="General" tvg-country="RU" tvg-quality="720p HD",Архыз 24 [720p HD]
 #EXTGRP:General
 https://live.mediacdn.ru/sr1/arhis24/playlist_hdhigh.m3u8
@@ -3875,9 +3887,6 @@ https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8
 #EXTINF:-1 tvg-id="TelekanalZvezda.ru" tvg-name="Звезда" tvg-logo="https://i.imgur.com/c0L0ncA.png" group-title="General" tvg-country="RU" tvg-quality="720p HD",Звезда [720p HD]
 #EXTGRP:General
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
-#EXTINF:-1 tvg-id="Crimea24.ru" tvg-name="Крым 24" tvg-logo="https://i.imgur.com/k4C0uvp.png" group-title="General" tvg-country="RU" tvg-quality="720p HD",Крым 24 [720p HD]
-#EXTGRP:General
-https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
 #EXTINF:-1 tvg-id="tv.minidey.ru" tvg-name="Министерство Идей" tvg-logo="https://minidey.ru/media/images/logo_minidey_tv.png" group-title="General" tvg-country="RU" tvg-quality="720p HD",Министерство Идей [720p HD]
 #EXTGRP:General
 https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
@@ -3953,12 +3962,9 @@ http://fta.hugo.mk:1935/live/tvhugo/stream/2.m3u8
 #EXTINF:-1 tvg-id="PeretzInternational.ru" tvg-name="Че" tvg-logo="" group-title="General" tvg-country="RU" tvg-quality="720p HD",Че [720p HD]
 #EXTGRP:General
 https://cdn4.skygo.mn/live/disk1/Che/HLSv3-FTA/Che.m3u8
-#EXTINF:-1 tvg-id="Yakutiya24.ru" tvg-name="Якутия 24" tvg-logo="https://i.imgur.com/2BAQklm.png" group-title="General" tvg-country="RU" tvg-quality="720p HD",Якутия 24 [720p HD]
-#EXTGRP:General
-https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Kan11.il" tvg-name="כאן 11" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/500px-Kan11Logo.svg.png" group-title="General" tvg-country="IL" tvg-quality="720p HD",כאן 11 [720p HD]
 #EXTGRP:General
-https://n-121-7.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
+https://n-160-6.cdn.avcom-bezeq.tv/webcache/redge-il/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel13.il" tvg-name="ערוץ 13" tvg-logo="https://upload.wikimedia.org/wikipedia/he/thumb/1/17/Reshet13Logo2022.svg/500px-Reshet13Logo2022.svg.png" group-title="General" tvg-country="IL" tvg-quality="720p HD",ערוץ 13 [720p HD]
 #EXTGRP:General
 https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8
