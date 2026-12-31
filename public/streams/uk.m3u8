@@ -2,6 +2,9 @@
 #PLAYLIST:Free IPTV - UK
 #EXT-X-VERSION:3
 
+#EXTINF:-1 tvg-id="DiscoveryScienceEurope.uk@UK" tvg-name="Discovery Science Europe UK (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Discovery_Science_2017_Logo.svg/960px-Discovery_Science_2017_Logo.svg.png" group-title="Documentary" tvg-country="UK" tvg-quality="720p HD",Discovery Science Europe UK (720p) [720p HD]
+#EXTGRP:Documentary
+http://85.237.89.70:9590/uk-s/Discovery-Science/index.m3u8
 #EXTINF:-1 tvg-id="Wonder.uk@SD" tvg-name="Wonder (1080p)" tvg-logo="https://i.imgur.com/LquGNbh.png" group-title="Documentary" tvg-country="UK" tvg-quality="1080p FHD",Wonder (1080p) [1080p FHD]
 #EXTGRP:Documentary
 https://lds-wonder-rakuten.amagi.tv/playlist.m3u8
@@ -70,7 +73,7 @@ https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.
 https://hls.autopo.st/hls/britasiatv/index.m3u8
 #EXTINF:-1 tvg-id="FaithUK.uk@SD" tvg-name="Faith UK (1080p)" tvg-logo="https://i.imgur.com/mn8I2wt.png" group-title="General" tvg-country="UK" tvg-quality="1080p FHD",Faith UK (1080p) [1080p FHD]
 #EXTGRP:General
-https://vse2-na-all51.secdn.net/faithnow-c-channel/play/FaithUK.smil/playlist.m3u8
+https://vse2-na-all49.secdn.net/faithnow-c-channel/play/FaithUK.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="FaithWorldTV.uk@SD" tvg-name="Faith World TV (1080p)" tvg-logo="https://i.imgur.com/RLHRjQ3.png" group-title="General" tvg-country="UK" tvg-quality="1080p FHD",Faith World TV (1080p) [1080p FHD]
 #EXTGRP:General
 https://faithworldtv.abs.tv/1826926230/index.m3u8
@@ -92,6 +95,9 @@ https://ibc.massstream.net/IBC2/index.m3u8
 #EXTINF:-1 tvg-id="IslamChannel.uk@SD" tvg-name="Islam Channel (576p)" tvg-logo="https://i.imgur.com/bJdFH7x.png" group-title="General" tvg-country="UK" tvg-quality="SD",Islam Channel (576p) [SD]
 #EXTGRP:General
 https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index.m3u8
+#EXTINF:-1 tvg-id="KanshiTV.uk@SD" tvg-name="Kanshi TV (720p)" tvg-logo="https://i.imgur.com/w6uXMrK.png" group-title="General" tvg-country="UK" tvg-quality="720p HD",Kanshi TV (720p) [720p HD]
+#EXTGRP:General
+https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8
 #EXTINF:-1 tvg-id="KICCTV.uk@SD" tvg-name="KICC TV (1080p)" tvg-logo="https://i.imgur.com/4kU1VNx.png" group-title="General" tvg-country="UK" tvg-quality="1080p FHD",KICC TV (1080p) [1080p FHD]
 #EXTGRP:General
 https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8
