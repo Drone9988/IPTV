@@ -130,7 +130,7 @@ https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d
 https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8
 #EXTINF:-1 tvg-id="ABCTVParaguay.py@SD" tvg-name="ABC-TV Paraguay" tvg-logo="https://i.imgur.com/OqfBMGy.png" group-title="News" tvg-country="INT" tvg-quality="720p HD",ABC-TV Paraguay [720p HD]
 #EXTGRP:News
-http://45.184.109.11/auth/qg9VWUdkWT-PwhsHUoMkOANr00F_91goZ4VSgPpWCHl3lz9LLCzwyzis6V1P2uH7dFX8_y1qd--FzFe4p7-MiNkvS0sI4uFNopBoJOmm1Ie7jeggFCaWOuXtLLX7lJt8m9iJ6UV96GOdv1gFm8GfrSLkbuuJBximIFO2m0s23A7z98CngAUXO7qXGl-AlMr0pRQvLtNfOg2lrIV2dFVtCy0jE4O_6isq5rb7w3JxndzmgSYsJ6or3agP7U7aZF49Elg7U0I9WNbTqH0HVaW3D_u16u7E5NkBrKa3vLx8A4AlTqIH1Qc2SSwzEhquogrh9QBww3KDS7lYN1Y01cwLXf-W_NeJi5vCZ_660QvsRinamtWcjlNG2XgmkCjG6fi15mVxjGdCGRBxnDoxZf-uixAuT0-MY-92C42hAMD4Eub7mhb_C4IncIz2O78p9wxbg2KTWYeRFQ8vgovk0CCTgfKQImbALkbCtT_DzaOSxG7TPK0RntjAORhQhhhZnhJxGuEev5DsYYD8Tvgjq_SBmELDJaM3o_WLd_4lxABqBbF77EHFWJUKsTiDZZixtwz2X_LAP4bJGekP1rlW9hPK6Ie7zCeWFOW_KPmBErfSZyo
+http://45.184.109.11/auth/qg9VWUdkWT-PwhsHUoMkOANr00F_91goZ4VSgPpWCHl3lz9LLCzwyzis6V1P2uH7dFX8_y1qd--FzFe4p7-MiNkvS0sI4uFNopBoJOmm1Icu9ZJVU7DxTpJuNGw8kC7Ypo6vuRI2y9WtxUDNQzxbhxLPPB19KQj22_X3AIwstVvLbxCgbEXy92lmL4m_QMfwwpLofEbHEII5wnOJH4M11vmcB03voKkkv6tPAmwl4H4n9uwDH9-1gHkMduH4YiTbcTaTnOjBxqURbccjpRIl8Rz8IsCbIu9FKGzwmHrVjYyoRdVGHLY9AENQcuACpYutHe4CVrLaNKzcU38OPB34Mf9o3xoCDrk29BQO3JvCiuDpmXg3PlxELhOzoypyisB3p5u6Us0p_bLf_R5tn_zFelQRJCVvQ3YVUPgl46LUqGXB-fGwmRWVsLfoPmL-nuLLvROlu2RKH_1aCv96TdaQAPXycGIlKwmF2-TQ_8HLiIoDYgNx9u83yFtl55qjF9yI8VEGm0nvLdgQ98CggberK_99U9REilktJgOJHI-Yp-4QEyPJzuBDkYt8ZkjSQMZfcdexz4lLgR6t16lFS3fCdDdS5521Y5jKJc3o9cmwCh8
 #EXTINF:-1 tvg-id="ABNAndhraJyoti.in@SD" tvg-name="ABN Andhra Jyoti (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/s142517_ld_h15_aa.png?lock=720x540" group-title="News" tvg-country="INT" tvg-quality="1080p FHD",ABN Andhra Jyoti (1080p) [1080p FHD]
 #EXTGRP:News
 https://stream.ottlive.co.in/abnandhrajyothycdn/index.m3u8
@@ -160,25 +160,25 @@ https://amg00684-accuweather-accuweather-plex-jbd2s.amagi.tv/playlist/amg00684-a
 https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8
 #EXTINF:-1 tvg-id="Actualidad360.es@SD" tvg-name="Actualidad 360" tvg-logo="https://i.imgur.com/3YeTu0n.png" group-title="News" tvg-country="INT" tvg-quality="720p HD",Actualidad 360 [720p HD]
 #EXTGRP:News
-https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/67517fae5534bb0008187997/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjEyM2YzNzMxLTExMGMtNGViYS05Y2I0LTFhZTY0NWExNTAxZiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI2MDczYTE5YS0wNWU2LTExZjItYmFjNS0wNjI0NTkxNTgzOGEiLCJjbGllbnRJUCI6Ijg4LjI2LjI0MS4yNDgiLCJjaXR5IjoiRWl2aXNzYSIsInBvc3RhbENvZGUiOiIwNzgwMCIsImNvdW50cnkiOiJFUyIsImRtYSI6MCwiYWN0aXZlUmVnaW9uIjoiRVMiLCJkZXZpY2VMYXQiOjM4LjkwOTk5OTg0NzQxMjExLCJkZXZpY2VMb24iOjEuNDE5OTk5OTU3MDg0NjU1OCwicHJlZmVycmVkTGFuZ3VhZ2UiOiJlbiIsImRldmljZVR5cGUiOiJ3ZWIiLCJkZXZpY2VWZXJzaW9uIjoiMTIyLjAuMCIsImRldmljZU1ha2UiOiJjaHJvbWUiLCJkZXZpY2VNb2RlbCI6IndlYiIsImFwcE5hbWUiOiJ3ZWIiLCJhcHBWZXJzaW9uIjoiOS4yMC4wLTg5MjU4MjkwMjY0ODM4NTE1ZTI2NGY1YjA1MWI3YzE2MDJhNTg0ODIiLCJjbGllbnRJRCI6ImU1MGI3NGY1LThkZjQtNDY3Ni05YjZhLWY3ZjBhMTM0MDBjNiIsImNtQXVkaWVuY2VJRCI6IiIsImlzQ2xpZW50RE5UIjpmYWxzZSwidXNlcklEIjoiIiwibG9nTGV2ZWwiOiJERUZBVUxUIiwidGltZVpvbmUiOiJFdXJvcGUvTWFkcmlkIiwic2VydmVyU2lkZUFkcyI6ZmFsc2UsImUyZUJlYWNvbnMiOmZhbHNlLCJmZWF0dXJlcyI6eyJtdWx0aVBvZEFkcyI6eyJjb2hvcnQiOiIiLCJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6ImU1MGI3NGY1LThkZjQtNDY3Ni05YjZhLWY3ZjBhMTM0MDBjNiIsImZ3VmNJRDJDb3BwYSI6ImU1MGI3NGY1LThkZjQtNDY3Ni05YjZhLWY3ZjBhMTM0MDBjNiIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiZTUwYjc0ZjUtOGRmNC00Njc2LTliNmEtZjdmMGExMzQwMGM2IiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiIiwiX2Z3XzNQX1VJRCI6IiIsImZtc19ydWxlaWQiOiIxMDAxNiwxMDAxNSwxMDAyMiwxMDAyMywxMDAyNSwxMDAwOSwxMDAxMywxMDAxNCwxMDAyMCwxMDAyMSwxMDAwMCJ9fSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5ODgwOTc0MjA3MSwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOkVTOlpUVXdZamMwWmpVdE9HUm1OQzAwTmpjMkxUbGlObUV0WmpkbU1HRXhNelF3TUdNMiIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTg4OTYxNDIsImlhdCI6MTc5ODgwOTc0MiwianRpIjoiOWRmY2U4YmEtYWQ2OC00ZTAwLWJiODYtYWRhMjgxNDYyNGI5In0.byHs1uBzbVNnUrQKb19MPr1CB2zqq_knCKHxXq4JMH0&includeExtendedEvents=true
+https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/67517fae5534bb0008187997/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjE4MWEyNGM2LWFkMjItNGYwOS04MWZjLWQyY2U5NzU1MjEyNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI4ODAwNzAwNi0wNjQyLTExZjItOGNhMC1hZTFiMTE0YjRkYjciLCJjbGllbnRJUCI6Ijg4LjI2LjI0MS4yNDgiLCJjaXR5IjoiRWl2aXNzYSIsInBvc3RhbENvZGUiOiIwNzgwMCIsImNvdW50cnkiOiJFUyIsImRtYSI6MCwiYWN0aXZlUmVnaW9uIjoiRVMiLCJkZXZpY2VMYXQiOjM4LjkwOTk5OTg0NzQxMjExLCJkZXZpY2VMb24iOjEuNDE5OTk5OTU3MDg0NjU1OCwicHJlZmVycmVkTGFuZ3VhZ2UiOiJlbiIsImRldmljZVR5cGUiOiJ3ZWIiLCJkZXZpY2VWZXJzaW9uIjoiMTIyLjAuMCIsImRldmljZU1ha2UiOiJjaHJvbWUiLCJkZXZpY2VNb2RlbCI6IndlYiIsImFwcE5hbWUiOiJ3ZWIiLCJhcHBWZXJzaW9uIjoiOS4yMC4wLTg5MjU4MjkwMjY0ODM4NTE1ZTI2NGY1YjA1MWI3YzE2MDJhNTg0ODIiLCJjbGllbnRJRCI6IjQxM2E1Zjg5LWEzMTUtNDhmMS1iOWVlLTRiYzZjNjAyN2RhYiIsImNtQXVkaWVuY2VJRCI6IiIsImlzQ2xpZW50RE5UIjpmYWxzZSwidXNlcklEIjoiIiwibG9nTGV2ZWwiOiJERUZBVUxUIiwidGltZVpvbmUiOiJFdXJvcGUvTWFkcmlkIiwic2VydmVyU2lkZUFkcyI6ZmFsc2UsImUyZUJlYWNvbnMiOmZhbHNlLCJmZWF0dXJlcyI6eyJtdWx0aVBvZEFkcyI6eyJjb2hvcnQiOiIiLCJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6IjQxM2E1Zjg5LWEzMTUtNDhmMS1iOWVlLTRiYzZjNjAyN2RhYiIsImZ3VmNJRDJDb3BwYSI6IjQxM2E1Zjg5LWEzMTUtNDhmMS1iOWVlLTRiYzZjNjAyN2RhYiIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiNDEzYTVmODktYTMxNS00OGYxLWI5ZWUtNGJjNmM2MDI3ZGFiIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiIiwiX2Z3XzNQX1VJRCI6IiIsImZtc19ydWxlaWQiOiIxMDAxNCwxMDAxNSwxMDAyMSwxMDAyMiwxMDAwOSwxMDAxMywxMDAxNiwxMDAyMCwxMDAyMywxMDAyNSwxMDAwMCJ9fSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5ODg0OTMyMjEyNCwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOkVTOk5ERXpZVFZtT0RrdFlUTXhOUzAwT0dZeExXSTVaV1V0TkdKak5tTTJNREkzWkdGaSIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTg5MzU3MjIsImlhdCI6MTc5ODg0OTMyMiwianRpIjoiY2YxZmMzYjAtZGMzOS00YjgyLThlZTktYTc4OTIxOGM4ODliIn0.cxIbsW4xlZ_l49SmDGys8tsi62Y6-Qs5QqCRS1sW4Tk&includeExtendedEvents=true
 #EXTINF:-1 tvg-id="ADN40.mx@SD" tvg-name="ADN 40 (720p)" tvg-logo="https://i.imgur.com/Og17U9N.png" group-title="News" tvg-country="INT" tvg-quality="720p HD",ADN 40 (720p) [720p HD]
 #EXTGRP:News
-https://us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-gdai/60b578b060947317de7b57ac/linear/hls/pa/event/ajJQI39aQd69Omr0hRZw9Q/stream/dbaaf511-a5d0-481d-9338-0503dc38c879:ATL/master.m3u8?aid=5fea0f3673148d5d52cf6a76&adInsertionGoogleStreamId=dbaaf511-a5d0-481d-9338-0503dc38c879:ATL&pid=udJo1UMC15Zv5dv8s66KAvlyMbk56Qrq&sid=jzIWzx7YYHB8BCXvdRHpJPUQLEQakmXY&uid=Y4O6xbx9lXzBfQIq7g41UrJO9xMS7nk1&es=us-b4-p-e-zs14.cdn.mdstrm.com&ote=1798931902151&ot=_F3izbbE6JmoHhR__KHn7Q&proto=https&pz=us&access_token=atJh0EsB8IGmeWaEyEzCvCSWYIJdutpGHiMjRnrypETDJaWtZECu86vZhCMEgdH6P6nDO92WBnf
+https://us-b4-p-e-pb13.cdn.mdstrm.com/live-stream-gdai/60b578b060947317de7b57ac/linear/hls/pa/event/ajJQI39aQd69Omr0hRZw9Q/stream/cffedc1e-6cd1-4454-bea4-c0e0eacefbc7:ATL/master.m3u8?aid=5fea0f3673148d5d52cf6a76&adInsertionGoogleStreamId=cffedc1e-6cd1-4454-bea4-c0e0eacefbc7:ATL&pid=0bHiPl5C6OMMHT5JI4u7VIGjFWzshRjz&sid=empxYPYcke75nkfLXmqXIgDfQLInGjtI&uid=Ny8wUuRBMmg7MtL8UnprD8MfopKuwJ1i&es=us-b4-p-e-pb13.cdn.mdstrm.com&ote=1798952598050&ot=p15LykKuhU42w_dD6hOTVg&proto=https&pz=us&access_token=vd2X3rVVrcxsce2LfhkPnrsvSH5JYpw8GEAVEgVbrnnMQR8dCl5YBQKgZL1RZZEoX7QKVztFDn2
 #EXTINF:-1 tvg-id="ADNTV.cl@SD" tvg-name="ADN TV (720p)" tvg-logo="https://i.imgur.com/AVfTwNw.png" group-title="News" tvg-country="INT" tvg-quality="720p HD",ADN TV (720p) [720p HD]
 #EXTGRP:News
-https://jireh-3-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8?dpssid=029a5882a5ce3538486b2e6a&sid=89997cb4dc65cd95ee6d0f60&ndvc=1
+https://jireh-4-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8?dpssid=dfb5d1ad2bfcb80e0eebe685&sid=ef4994a657a4d1f8da889ccd&ndvc=1
 #EXTINF:-1 tvg-id="AfghanistanInternational.uk@SD" tvg-name="Afghanistan International (720p)" tvg-logo="https://i.imgur.com/r8MmFRX.png" group-title="News" tvg-country="INT" tvg-quality="720p HD",Afghanistan International (720p) [720p HD]
 #EXTGRP:News
 https://hls.afintl.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Africa24.fr@SD" tvg-name="Africa 24 (1080p)" tvg-logo="https://africa24tv.com/wp-content/uploads/2021/09/logo.png" group-title="News" tvg-country="INT" tvg-quality="1080p FHD",Africa 24 (1080p) [1080p FHD]
 #EXTGRP:News
-https://edge13.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8
+https://edge16.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8
 #EXTINF:-1 tvg-id="Africa24English.fr@SD" tvg-name="Africa 24 English (1080p)" tvg-logo="https://africa24tv.com/wp-content/uploads/2023/12/logo-Africa24TVEnglish.png" group-title="News" tvg-country="INT" tvg-quality="1080p FHD",Africa 24 English (1080p) [1080p FHD]
 #EXTGRP:News
 https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8
 #EXTINF:-1 tvg-id="Africa24Sport.fr@SD" tvg-name="Africa 24 Sport (1080p)" tvg-logo="https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1" group-title="News" tvg-country="INT" tvg-quality="1080p FHD",Africa 24 Sport (1080p) [1080p FHD]
 #EXTGRP:News
-https://edge15.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
+https://edge11.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
 #EXTINF:-1 tvg-id="AfricanewsEnglish.fr@SD" tvg-name="Africanews English (720p)" tvg-logo="https://i.imgur.com/5UxU4zc.png" group-title="News" tvg-country="INT" tvg-quality="720p HD",Africanews English (720p) [720p HD]
 #EXTGRP:News
 https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
@@ -214,7 +214,7 @@ https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
 #EXTINF:-1 tvg-id="AlGhadTV.eg@SD" tvg-name="Al Ghad TV (1080p)" tvg-logo="https://i.imgur.com/ga6NXb9.png" group-title="News" tvg-country="INT" tvg-quality="1080p FHD",Al Ghad TV (1080p) [1080p FHD]
 #EXTGRP:News
-https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8?sid=M1X77n9C-Em1Y7IaZW4XvQ
+https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8?sid=cKYVc4H-d0KhVzo85JkBVw
 #EXTINF:-1 tvg-id="AlHadath.sa@SD" tvg-name="Al Hadath (1080p)" tvg-logo="https://i.imgur.com/De4SEWE.png" group-title="News" tvg-country="INT" tvg-quality="1080p FHD",Al Hadath (1080p) [1080p FHD]
 #EXTGRP:News
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8
@@ -248,6 +248,9 @@ https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playli
 #EXTINF:-1 tvg-id="AlMasirah.ye@SD" tvg-name="Al Masirah (720p)" tvg-logo="https://i.imgur.com/V055t5e.png" group-title="News" tvg-country="INT" tvg-quality="720p HD",Al Masirah (720p) [720p HD]
 #EXTGRP:News
 https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
+#EXTINF:-1 tvg-id="AlMasirahMubacher.ye@SD" tvg-name="Al Masirah Mubacher (642p)" tvg-logo="https://i.imgur.com/0xHb3XM.jpg" group-title="News" tvg-country="INT" tvg-quality="720p HD",Al Masirah Mubacher (642p) [720p HD]
+#EXTGRP:News
+https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
 #EXTINF:-1 tvg-id="AlMayadeenTV.lb@SD" tvg-name="Al Mayadeen TV (576p)" tvg-logo="https://i.imgur.com/GtQOKeW.png" group-title="News" tvg-country="INT" tvg-quality="SD",Al Mayadeen TV (576p) [SD]
 #EXTGRP:News
 https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
@@ -299,6 +302,9 @@ https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
 #EXTINF:-1 tvg-id="ALWifakNewsTV.lb@SD" tvg-name="ALWifak News TV (720p)" tvg-logo="https://i.imgur.com/1vqhmNz.png" group-title="News" tvg-country="INT" tvg-quality="720p HD",ALWifak News TV (720p) [720p HD]
 #EXTGRP:News
 http://alwifaklive.info:1935/live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="AlzargaTV.sd@SD" tvg-name="Alzarga TV (1080p)" tvg-logo="https://i.imgur.com/aMxID9Q.png" group-title="News" tvg-country="INT" tvg-quality="1080p FHD",Alzarga TV (1080p) [1080p FHD]
+#EXTGRP:News
+https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
 #EXTINF:-1 tvg-id="Ameritrade.us@SD" tvg-name="Ameritrade (1080p)" tvg-logo="https://images-na.ssl-images-amazon.com/images/I/71CZKwin9mL.png" group-title="News" tvg-country="US" tvg-quality="1080p FHD",Ameritrade (1080p) [1080p FHD]
 #EXTGRP:News
 https://tdameritrade-vizio.amagi.tv/playlist.m3u8
