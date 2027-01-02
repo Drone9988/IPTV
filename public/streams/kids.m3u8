@@ -7,7 +7,7 @@
 http://200.59.191.177:8000/play/a0lb/index.m3u8
 #EXTINF:-1 tvg-id="13Kids.cl@SD" tvg-name="13 Kids (1080p)" tvg-logo="https://i.imgur.com/8WJUbSD.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",13 Kids (1080p) [1080p FHD]
 #EXTGRP:Kids
-https://dai.google.com/linear/hls/pa/event/LhHrVtyeQkKZ-Ye_xEU75g/stream/ade0f895-130a-4f59-a403-9877964f0c35:CHS/master.m3u8
+https://dai.google.com/linear/hls/pa/event/LhHrVtyeQkKZ-Ye_xEU75g/stream/b320a614-bf6b-42df-93ab-58f5e6860c80:DLS/master.m3u8
 #EXTINF:-1 tvg-id="3ABNKids.us@SD" tvg-name="3ABN Kids (720p)" tvg-logo="https://i.imgur.com/z3npqO1.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",3ABN Kids (720p) [720p HD]
 #EXTGRP:Kids
 https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
@@ -19,7 +19,7 @@ https://stream.4fun.tv:8889/hd/kids.m3u8
 https://n-121-4.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ABCKids.au@Sydney" tvg-name="ABC Kids" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/29/ABC_Kids_%282020%29.svg/revision/latest/scale-to-width-down/512" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",ABC Kids [720p HD]
 #EXTGRP:Kids
-https://abc-iview-mediapackagestreams-2.akamaized.net/out/v1/537787e477cb491b8cfd57eb8cc37da4/index.m3u8?hdnea=st=1798866016~exp=1798866916~acl=/*~hmac=f07a37327e1a2f844bf1c2f0c4847acc5eecc78323b4d4c26f1295e3d77afbe6
+https://abc-iview-mediapackagestreams-2.akamaized.net/out/v1/537787e477cb491b8cfd57eb8cc37da4/index.m3u8?hdnea=st=1798894853~exp=1798895753~acl=/*~hmac=8d2ea5b02243a27dd79fc80a780400b0229cd4b42aafc2c96ce61e46ce9fc9ad
 #EXTINF:-1 tvg-id="AfarinBaxcha.iq@SD" tvg-name="Afarin Baxcha (1080p)" tvg-logo="https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Afarin Baxcha (1080p) [1080p FHD]
 #EXTGRP:Kids
 https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
@@ -62,9 +62,9 @@ https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BabyTime.ru@SD" tvg-name="Baby Time (576p)" tvg-logo="https://i.imgur.com/lW3WIBD.png" group-title="Kids" tvg-country="INT" tvg-quality="SD",Baby Time (576p) [SD]
 #EXTGRP:Kids
 http://178.134.1.158:8081/babytime/index.m3u8
-#EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-name="BabyFirst (720p)" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",BabyFirst (720p) [720p HD]
+#EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-name="BabyFirst (1080p)" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",BabyFirst (1080p) [1080p FHD]
 #EXTGRP:Kids
-https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+https://sxcce.dpdns.org/live/31952.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us@Spanish" tvg-name="BabyFirst Spanish (1080p)" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",BabyFirst Spanish (1080p) [1080p FHD]
 #EXTGRP:Kids
 http://186.33.57.100:8000/play/a1i2/index.m3u8
@@ -74,9 +74,6 @@ http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8
 #EXTINF:-1 tvg-id="Balapan.kz@HD" tvg-name="Balapan HD (1080p)" tvg-logo="https://vote.rtrk.kz/img/balapan-logo.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Balapan HD (1080p) [1080p FHD]
 #EXTGRP:Kids
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
-#EXTINF:-1 tvg-id="BalapanInternational.kz@SD" tvg-name="Balapan International (1080p)" tvg-logo="https://otv.server-img.lfstrm.tv/images/channel_logos/logo_638108d82e47243302bc81f1.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Balapan International (1080p) [1080p FHD]
-#EXTGRP:Kids
-https://live-3.otcnet.ru/Balapan/index.m3u8
 #EXTINF:-1 tvg-id="Balastan.kg@SD" tvg-name="Balastan" tvg-logo="https://i.imgur.com/D5ylCiX.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",Balastan [720p HD]
 #EXTGRP:Kids
 https://stream.utrk.kg/tv/balastan/playlist.m3u8
@@ -95,9 +92,9 @@ http://41.205.93.154/BOOMERANG/index.m3u8
 #EXTINF:-1 tvg-id="Boomerang.uk@SD" tvg-name="Boomerang (United Kingdom) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Boomerang (United Kingdom) (1080p) [1080p FHD]
 #EXTGRP:Kids
 http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
-#EXTINF:-1 tvg-id="Boomerang.us@SD" tvg-name="Boomerang (United States) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",Boomerang (United States) (720p) [720p HD]
+#EXTINF:-1 tvg-id="Boomerang.us@SD" tvg-name="Boomerang (United States) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Boomerang (United States) (1080p) [1080p FHD]
 #EXTGRP:Kids
-http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+https://sxcce.dpdns.org/live/31958.m3u8
 #EXTINF:-1 tvg-id="BotflixKids.us@HD" tvg-name="Botflix Kids (1080p)" tvg-logo="https://botflixkids.com/assets/img/bk-badge-160.webp" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Botflix Kids (1080p) [1080p FHD]
 #EXTGRP:Kids
 https://hls.botflix.tv/kids/index.m3u8
@@ -136,13 +133,10 @@ http://88.218.242.237:8001/Cartoon_Classics
 https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.tr@SD" tvg-name="Cartoon Network (Turkiye) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Cartoon Network (Turkiye) (1080p) [1080p FHD]
 #EXTGRP:Kids
-https://lord.mariuannastluisborg.autos/cartoonnetwork/index.m3u8?expires=1798869600&sig=24o7MpSCm946K7GpwCw3ww
+https://lord.mariuannastluisborg.autos/cartoonnetwork/index.m3u8?expires=1798934400&sig=quXBRu8Ej7VWp1QeAYFJTQ
 #EXTINF:-1 tvg-id="CartoonNetwork.uk@SD" tvg-name="Cartoon Network (United Kingdom) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Cartoon Network (United Kingdom) (1080p) [1080p FHD]
 #EXTGRP:Kids
 http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetwork.us@West" tvg-name="Cartoon Network (United States) West (1080p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Cartoon Network (United States) West (1080p) [Geo-blocked] [1080p FHD]
-#EXTGRP:Kids
-http://212.5.144.156:8080/cartoon/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkArabic.ae@SD" tvg-name="Cartoon Network Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",Cartoon Network Arabic [720p HD]
 #EXTGRP:Kids
 http://149.100.11.252:8000/play/a056/index.m3u8
@@ -193,7 +187,7 @@ http://41.180.140.146:4202/bysid/6972
 http://antm.dynu.net:14285/rtp/232.84.3.200:11122
 #EXTINF:-1 tvg-id="CCTV14.cn@HD" tvg-name="CCTV-14 HD (1080p)" tvg-logo="https://i.imgur.com/c5SXW7i.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",CCTV-14 HD (1080p) [1080p FHD]
 #EXTGRP:Kids
-http://107.150.50.82:81/live/cctv14.m3u8?tm=1798866219&key=185ba3425291cb788bc2f04a7a90fdf6
+http://107.150.50.82:81/live/cctv14.m3u8?tm=1798895311&key=cd07521218e4ffd82aa228f09f2d28bc
 #EXTINF:-1 tvg-id="Chikitoonz.pe@SD" tvg-name="Chikitoonz (1080p)" tvg-logo="https://chikitoonz.com/site/wp-content/uploads/2024/08/logochikitoonz2.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Chikitoonz (1080p) [1080p FHD]
 #EXTGRP:Kids
 http://45.70.201.81:8000/play/a00p/index.m3u8
@@ -242,9 +236,9 @@ http://88.212.15.50/live/test_disney/playlist.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.pl@HD" tvg-name="Disney Channel (Poland) HD (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Disney Channel (Poland) HD (1080p) [1080p FHD]
 #EXTGRP:Kids
 http://185.227.34.179:8080/disney-channel-hd/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.us@East" tvg-name="Disney Channel (United States) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",Disney Channel (United States) (720p) [720p HD]
+#EXTINF:-1 tvg-id="DisneyChannel.us@East" tvg-name="Disney Channel (United States) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Disney Channel (United States) (1080p) [1080p FHD]
 #EXTGRP:Kids
-https://sxcce.dpdns.org/live/31962.m3u8
+https://sxcce.dpdns.org/live/31955.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="Disney Channel Latin America (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Disney Channel Latin America (1080p) [1080p FHD]
 #EXTGRP:Kids
 http://38.250.174.39:8199/play/a03h/index.m3u8
@@ -257,6 +251,9 @@ http://45.166.93.156:9999/play/a0f3/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@North" tvg-name="Disney Channel Latin America North (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Kids" tvg-country="INT" tvg-quality="SD",Disney Channel Latin America North (576p) [SD]
 #EXTGRP:Kids
 http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
+#EXTINF:-1 tvg-id="DisneyInternationalHD.in@SD" tvg-name="Disney International HD (1080p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_INTERNATIONAL_HD/images/LOGO_HD/image.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Disney International HD (1080p) [1080p FHD]
+#EXTGRP:Kids
+http://58.147.140.106:8000/play/a0bi/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@North" tvg-name="Disney Jr. Latin America (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Disney Jr. Latin America (1080p) [1080p FHD]
 #EXTGRP:Kids
 http://190.14.10.19:16000/play/a02d/index.m3u8
@@ -275,15 +272,12 @@ http://85.237.89.70:9590/uk-s/Disney-Junior-HD/index.m3u8
 #EXTINF:-1 tvg-id="DisneyXD.pl@SD" tvg-name="Disney XD (Poland) (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg" group-title="Kids" tvg-country="INT" tvg-quality="SD",Disney XD (Poland) (576p) [SD]
 #EXTGRP:Kids
 http://185.227.34.179:8080/disney-xd/index.m3u8
-#EXTINF:-1 tvg-id="DisneyXD.us@East" tvg-name="Disney XD (United States) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",Disney XD (United States) (720p) [720p HD]
+#EXTINF:-1 tvg-id="DisneyXD.us@East" tvg-name="Disney XD (United States) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Disney XD (United States) (1080p) [1080p FHD]
 #EXTGRP:Kids
-http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
+https://sxcce.dpdns.org/live/31960.m3u8
 #EXTINF:-1 tvg-id="DoveChannel.us@SD" tvg-name="Dove Channel (1080p)" tvg-logo="" group-title="Kids" tvg-country="US" tvg-quality="1080p FHD",Dove Channel (1080p) [1080p FHD]
 #EXTGRP:Kids
 https://linear-896.frequency.stream/dist/cineverse/896/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="DrakeJosh.de@DACH" tvg-name="Drake & Josh" tvg-logo="https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoPNG.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",Drake & Josh [720p HD]
-#EXTGRP:Kids
-https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/65a67c494a10d800085cab06/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjE4MWEyNGM2LWFkMjItNGYwOS04MWZjLWQyY2U5NzU1MjEyNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI5MWY0ZTMyMC0wNjJhLTExZjItYmJiNS1jZWJmZWJiODUyNTEiLCJjbGllbnRJUCI6IjIxNy45NC4xODQuNjYiLCJjaXR5IjoiRHJhZ2UiLCJwb3N0YWxDb2RlIjoiMjE0MjMiLCJjb3VudHJ5IjoiREUiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkRFIiwiZGV2aWNlTGF0Ijo1My4zNjAwMDA2MTAzNTE1NiwiZGV2aWNlTG9uIjoxMC4yMjAwMDAyNjcwMjg4MDksInByZWZlcnJlZExhbmd1YWdlIjoiZW4iLCJkZXZpY2VUeXBlIjoid2ViIiwiZGV2aWNlVmVyc2lvbiI6IjEyMi4wLjAiLCJkZXZpY2VNYWtlIjoiY2hyb21lIiwiZGV2aWNlTW9kZWwiOiJ3ZWIiLCJhcHBOYW1lIjoid2ViIiwiYXBwVmVyc2lvbiI6IjkuMjAuMC04OTI1ODI5MDI2NDgzODUxNWUyNjRmNWIwNTFiN2MxNjAyYTU4NDgyIiwiY2xpZW50SUQiOiJmMDBjNDQwMy1kNjI4LTQ2NmItOGFhMy05YzJiNjZjOTI2NjciLCJjbUF1ZGllbmNlSUQiOiIiLCJpc0NsaWVudEROVCI6ZmFsc2UsInVzZXJJRCI6IiIsImxvZ0xldmVsIjoiREVGQVVMVCIsInRpbWVab25lIjoiRXVyb3BlL0JlcmxpbiIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVyQWRTZXNzaW9uRXZlbnQiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVyRGFzaE5nIjp7ImppdFBhY2siOiJyZXBhY2tKaXQsZGVjcnlwdCJ9LCJzdGl0Y2hlckhsc05nIjp7ImRlbXV4ZWRBdWRpbyI6ImppdCJ9LCJzdGl0Y2hlckhsc05nVmxsIjp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckhsc05nVm9kIjp7ImVuYWJsZWQiOnRydWV9fSwiZm1zUGFyYW1zIjp7ImZ3VmNJRDIiOiJmMDBjNDQwMy1kNjI4LTQ2NmItOGFhMy05YzJiNjZjOTI2NjciLCJmd1ZjSUQyQ29wcGEiOiJmMDBjNDQwMy1kNjI4LTQ2NmItOGFhMy05YzJiNjZjOTI2NjciLCJjdXN0b21QYXJhbXMiOnsiZm1zX2xpdmVyYW1wX2lkbCI6IiIsImZtc19lbWFpbGhhc2giOiIiLCJmbXNfc3Vic2NyaWJlcmlkIjoiIiwiZm1zX2lmYSI6IiIsImZtc19pZGZ2IjoiIiwiZm1zX3VzZXJpZCI6ImYwMGM0NDAzLWQ2MjgtNDY2Yi04YWEzLTljMmI2NmM5MjY2NyIsImZtc192Y2lkMnR5cGUiOiJ1c2VyaWQiLCJmbXNfcmFtcF9pZCI6IiIsImZtc19oaF9yYW1wX2lkIjoiIiwiZm1zX2JpZGlkdHlwZSI6IiIsIl9md18zUF9VSUQiOiIiLCJmbXNfcnVsZWlkIjoiMTAwMDAsMTAwMTMsMTAwMTYsMTAwMTUsMTAwMjAsMTAwMjIsMTAwMjMsMTAwMjUsMTAwMDksMTAwMTQsMTAwMjEifX0sInNlc3Npb25TdGFydFRpbWUiOjE3OTg4MzkwMzA5MDQsImlzcyI6ImJvb3QucGx1dG8udHYiLCJzdWIiOiJwcmk6djE6cGx1dG86ZGV2aWNlczpERTpaakF3WXpRME1ETXRaRFl5T0MwME5qWmlMVGhoWVRNdE9XTXlZalkyWXpreU5qWTMiLCJhdWQiOiIqLnBsdXRvLnR2IiwiZXhwIjoxNzk4OTI1NDMwLCJpYXQiOjE3OTg4MzkwMzAsImp0aSI6IjU0NDZhZGFjLTBmOWYtNDhkYy04Nzg4LTIxZDIzYTc0YjQ0MiJ9.yni1OzpD6acOXZ9kkmxUNfolO-YyLA6kaMQtfk-kdzI&includeExtendedEvents=true
 #EXTINF:-1 tvg-id="DuckTV.ro@SD" tvg-name="Duck TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Duck_TV.svg/revision/latest?cb=20191212111607" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",Duck TV [720p HD]
 #EXTGRP:Kids
 http://91.235.165.117:8002/play/a014/index.m3u8
@@ -314,18 +308,12 @@ https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist
 #EXTINF:-1 tvg-id="FunBox.cl@SD" tvg-name="FunBox (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfA8c7azvObSS8VcFnd-xuHh3mcXezXPqgz5R0BFtxuZhYQ8Kovg5DMsY&s=10" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",FunBox (1080p) [1080p FHD]
 #EXTGRP:Kids
 http://186.148.196.100:8000/play/a00d
-#EXTINF:-1 tvg-id="GarfieldandFriends.us@US" tvg-name="Garfield and Friends" tvg-logo="https://i.imgur.com/evzfe9C.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",Garfield and Friends [720p HD]
-#EXTGRP:Kids
-https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/677f927554f43dad4b3258aa/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjE4MWEyNGM2LWFkMjItNGYwOS04MWZjLWQyY2U5NzU1MjEyNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJlOTdmZDZiMC0wNjViLTExZjItOGNhMC1hZTFiMTE0YjRkYjciLCJjbGllbnRJUCI6IjE5Mi4yMDYuMTUxLjEzMSIsImNpdHkiOiJUb3JvbnRvIiwicG9zdGFsQ29kZSI6Im01diAwczgiLCJjb3VudHJ5IjoiQ0EiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkNBIiwiZGV2aWNlTGF0Ijo0My42NTAwMDE1MjU4Nzg5MDYsImRldmljZUxvbiI6LTc5LjM3OTk5NzI1MzQxNzk3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiY2M3ODY2ZGQtMGRkZS00YTQxLTljZWItYjdlOGI0MjQzMmJhIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvVG9yb250byIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6ImNjNzg2NmRkLTBkZGUtNGE0MS05Y2ViLWI3ZThiNDI0MzJiYSIsImZ3VmNJRDJDb3BwYSI6ImNjNzg2NmRkLTBkZGUtNGE0MS05Y2ViLWI3ZThiNDI0MzJiYSIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiY2M3ODY2ZGQtMGRkZS00YTQxLTljZWItYjdlOGI0MjQzMmJhIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSwxMDM1LDEwMTUiLCJfZndfM1BfVUlEIjoiSURMOkFsa0ktTUktbmpVRldnN1Nkcm9OM2tlWHVRRW13dVd1bnI1YmtWSFQySEE0NHVsQTRMYnFxV3UySURyVUFabzN6SVRFeVpmSG9TeG9EaGh6WEh6dkkxcnJtc1JkSkhyZFZzSjdIc01JbzBJX1pqR2hLYVo1OU05MWZPaUJqdHAxSmxLUmVPdEhHQzFtN3ZCQ0p3aUJHUUkwalhiQUpPU3R6UXNZU0FxMk85S0x6bm5ZaEd6VjFJUHp4aTFVU2l6eG81Wk96MjRiV2FkeEtUczV4Rk5qV2Fpa1gyOFlVcjQ2QXE2RUVGdWNwejFHTHlSWjdmQ1R5c0FYdHA2LUtNSVE4MUxMT1YxajFUN1VZSXdzV0h6TWJTMmZ2T25yTlNVbms0d25jTWJ3Y0dmVG84M09FLXJvNDM0OWJQRHY1RGp5SUItbGlBQ21xV2FMUXBLXzg1Nm1PMWVmdjdRX2Z4RG50Q181NDZjbkhnLGNvbm5lY3RpZDpWYkRhSEJMUDRtZDJhVWlZUU1sdG9LdDFrVmZDci1CMU0yaEZDTzAyaXZlZUpyNklaazNjcGNsa3dsbU5ObVo3MWF4QkZGNGh2U19kQXZwcEhKZmFVdyxVSUQyOkE0QUFBRk56WEJVN3NGaGdTa21leDNTanoxUEU3NGRuY2dDNUhPYzFsRV9xUjJ3ZC1QdGw2R3E0NlcyMUdZNy1VX21DQk5pdmx6ZE1FNW83YVB3a19nWXBzaGNWTnBiMElrWVJ6aUxxOWUtRGdPS0F4eFlvYVZCR08wSXV1SFhnTXlMeTkxbldQV3kzenZzMUphU1RiUzh6M0IzbUlyYkdncUYyTmVxQ2FwRnZrTWZhYnZ5VWx6X2t6U3p3cnlLcV84LXRUaE9GTEdNdl9lUzJxUkZ2MTQ4QVFBIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4ODYwMjIzMTE2LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6Q0E6WTJNM09EWTJaR1F0TUdSa1pTMDBZVFF4TFRsalpXSXRZamRsT0dJME1qUXpNbUpoIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODk0NjYyMywiaWF0IjoxNzk4ODYwMjIzLCJqdGkiOiJjZWJhNjE4MS0yNjE1LTQ5YjEtYWM1Yy01ZWI1NGIwMzAxY2IifQ.AcYqt9nfhNaRB_4wodbbBDZwUCpzCC6QiXjvuXRTUe0&includeExtendedEvents=true
 #EXTINF:-1 tvg-id="GikTVMX.mx@SD" tvg-name="GikTVMX (720p)" tvg-logo="https://i.imgur.com/Gwz78jZ.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",GikTVMX (720p) [720p HD]
 #EXTGRP:Kids
 https://pistream.ddns.net/hls/stream.m3u8
 #EXTINF:-1 tvg-id="GreenGoldTV.in@India" tvg-name="Green Gold TV (1080p)" tvg-logo="https://i.ibb.co/TDPsPVkT/Greengoldtv.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Green Gold TV (1080p) [1080p FHD]
 #EXTGRP:Kids
 https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8
-#EXTINF:-1 tvg-id="HallmarkChannel.us@East" tvg-name="Hallmark Channel (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Hallmark_Channel.svg/960px-Hallmark_Channel.svg.png" group-title="Kids" tvg-country="US" tvg-quality="1080p FHD",Hallmark Channel (1080p) [1080p FHD]
-#EXTGRP:Kids
-http://23.237.104.27:8080/USA_HALLMARK/index.m3u8
 #EXTINF:-1 tvg-id="HappyKids.us@SD" tvg-name="HappyKids (1080p)" tvg-logo="https://i.imgur.com/cPrUCFw.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",HappyKids (1080p) [1080p FHD]
 #EXTGRP:Kids
 https://dil9xdvretp0f.cloudfront.net/index.m3u8
@@ -337,16 +325,16 @@ https://amg02713-amg02713c11-amgplt0852.playout.now3.amagi.tv/ts-us-e2-n2/playli
 https://edge1-us-miami.picarto.tv/stream/hls/golive%2BXSTUDIOCODE/0_1/index.m3u8
 #EXTINF:-1 tvg-id="IRIBOmid.ir@SD" tvg-name="IRIB Omid (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/500px-IRIB_Omid.svg.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",IRIB Omid (1080p) [1080p FHD]
 #EXTGRP:Kids
-https://live-aburayhan1101.telewebion.ir/ek/omid/live/playlist.m3u8?isp=NA&city=NA
+https://live-aburayhan1107.telewebion.ir/ek/omid/live/playlist.m3u8?isp=NA&city=NA
 #EXTINF:-1 tvg-id="IuniorTV.it@SD" tvg-name="Iunior TV (1080p)" tvg-logo="https://i.imgur.com/FBOJnfT.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Iunior TV (1080p) [1080p FHD]
 #EXTGRP:Kids
 https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/chunklist_w774879328.m3u8
-#EXTINF:-1 tvg-id="JimJam.hu@Czechia" tvg-name="JimJam Czechia" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",JimJam Czechia [720p HD]
+#EXTINF:-1 tvg-id="JimJam.hu@Czechia" tvg-name="JimJam (Hungary) Czechia" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",JimJam (Hungary) Czechia [720p HD]
 #EXTGRP:Kids
 http://88.212.15.50/live/test_jim_jam/playlist.m3u8
-#EXTINF:-1 tvg-id="JimJamEurope.uk@SD" tvg-name="JimJam Europe (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",JimJam Europe (720p) [Geo-blocked] [720p HD]
+#EXTINF:-1 tvg-id="JimJam.ro@SD" tvg-name="JimJam (Romania) (576i)" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",JimJam (Romania) (576i) [720p HD]
 #EXTGRP:Kids
-http://212.5.144.156:8080/jimjam/index.m3u8
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444222
 #EXTINF:-1 tvg-id="JimJamMEA.uk@SD" tvg-name="JimJam MEA" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",JimJam MEA [720p HD]
 #EXTGRP:Kids
 http://204.152.198.164:520/stream/pruebas/jimjamme/master.m3u8
@@ -383,7 +371,7 @@ https://dltiqboxjw21d.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJunior.cz@SD" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids",Disney Junior (Czech Republic)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids",Disney Junior (Czech Republic) [720p HD]
 #EXTGRP:Kids
 http://88.212.15.50/live/test_disney_junior/playlist.m3u8
-#EXTINF:-1 tvg-id="JimJam.hu@SD" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids",JimJam" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids",JimJam [720p HD]
+#EXTINF:-1 tvg-id="JimJam.hu@SD" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids",JimJam (Hungary)" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids",JimJam (Hungary) [720p HD]
 #EXTGRP:Kids
 http://88.212.7.14/live/jim_jam_hun/index.m3u8
 #EXTINF:-1 tvg-id="Kolyokklub.hu@SD" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids",Kolyokklub" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/K%C3%B6ly%C3%B6kklub_II.svg/1920px-K%C3%B6ly%C3%B6kklub_II.svg.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids",Kolyokklub [720p HD]
@@ -437,9 +425,6 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3
 #EXTINF:-1 tvg-id="MinikaGo.tr@SD" tvg-name="Minika Go (720p)" tvg-logo="https://i.imgur.com/qIoipDq.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",Minika Go (720p) [720p HD]
 #EXTGRP:Kids
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
-#EXTINF:-1 tvg-id="Minimax.pk@SD" tvg-name="Minimax (Pakistan) (360p)" tvg-logo="https://i.imgur.com/TJvf8vd.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",Minimax (Pakistan) (360p) [720p HD]
-#EXTGRP:Kids
-https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8
 #EXTINF:-1 tvg-id="MrBeanAnimated.uk@English" tvg-name="Mr Bean Animated (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Mr Bean Animated (1080p) [1080p FHD]
 #EXTGRP:Kids
 https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
@@ -461,12 +446,6 @@ https://toy.vcdn.fyi/placid/index.m3u8
 #EXTINF:-1 tvg-id="PlimPlim.ar@SD" tvg-name="Plim Plim (1080p)" tvg-logo="https://i.imgur.com/MYc8srh.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Plim Plim (1080p) [1080p FHD]
 #EXTGRP:Kids
 http://38.250.174.39:8199/play/a03l/index.m3u8
-#EXTINF:-1 tvg-id="PlutoTVAnimation.de@GB" tvg-name="Pluto TV Animation" tvg-logo="https://images.pluto.tv/channels/612f761008a9e50007984ba0/colorLogoPNG.png" group-title="Kids" tvg-country="UK" tvg-quality="720p HD",Pluto TV Animation [720p HD]
-#EXTGRP:Kids
-https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/612f761008a9e50007984ba0/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjE4MWEyNGM2LWFkMjItNGYwOS04MWZjLWQyY2U5NzU1MjEyNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJlNjgxODViMy0wNjViLTExZjItOTU1Mi00NjMyMTQzNzcwNjYiLCJjbGllbnRJUCI6Ijg0LjE3LjUwLjE3MyIsImNpdHkiOiJMb25kb24iLCJwb3N0YWxDb2RlIjoiZWMybiAzYXIiLCJjb3VudHJ5IjoiR0IiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkdCIiwiZGV2aWNlTGF0Ijo1MS41MDk5OTgzMjE1MzMyLCJkZXZpY2VMb24iOi0wLjA3OTk5OTk5ODIxMTg2MDY2LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiNWNiZjU3NzQtOTFjZS00ZGY4LTliMWEtMjc3Mjc4NmMwNjUyIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkV1cm9wZS9Mb25kb24iLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJIbHNOZ1ZvZCI6eyJlbmFibGVkIjp0cnVlfX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiNWNiZjU3NzQtOTFjZS00ZGY4LTliMWEtMjc3Mjc4NmMwNjUyIiwiZndWY0lEMkNvcHBhIjoiNWNiZjU3NzQtOTFjZS00ZGY4LTliMWEtMjc3Mjc4NmMwNjUyIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiI1Y2JmNTc3NC05MWNlLTRkZjgtOWIxYS0yNzcyNzg2YzA2NTIiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDIyLDEwMDIzLDEwMDA5LDEwMDEzLDEwMDE0LDEwMDE1LDEwMDIwLDEwMDI1LDEwMDAwLDEwMDE2LDEwMDIxIn19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4ODYwMjE4MDk0LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6R0I6TldOaVpqVTNOelF0T1RGalpTMDBaR1k0TFRsaU1XRXRNamMzTWpjNE5tTXdOalV5IiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODk0NjYxOCwiaWF0IjoxNzk4ODYwMjE4LCJqdGkiOiIyZDhhODAzNi1kOWUxLTRjYTYtYWQwMy0xNmExOTAzMWNhYTIifQ.MSvjlNWuuUmfEC_Anm7pan-Mcf71xh4DjaWpt8JvPZA&includeExtendedEvents=true
-#EXTINF:-1 tvg-id="PlutoTVRetroToons.de@FR" tvg-name="Pluto TV Retro Toons" tvg-logo="https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoPNG.png" group-title="Kids" tvg-country="INT" tvg-quality="720p HD",Pluto TV Retro Toons [720p HD]
-#EXTGRP:Kids
-https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/611e6a9b4bb5790007a6f0f8/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjE4MWEyNGM2LWFkMjItNGYwOS04MWZjLWQyY2U5NzU1MjEyNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI1M2E0NTU0MC0wNjVjLTExZjItOTZmMS05YTIwMTIyNjE0NDkiLCJjbGllbnRJUCI6IjE3Ni4zMS44NC4yNDkiLCJjaXR5IjoiUm91YmFpeCIsInBvc3RhbENvZGUiOiI1OTEwMCIsImNvdW50cnkiOiJGUiIsImRtYSI6MCwiYWN0aXZlUmVnaW9uIjoiRlIiLCJkZXZpY2VMYXQiOjUwLjY4OTk5ODYyNjcwODk4NCwiZGV2aWNlTG9uIjozLjE4MDAwMDA2Njc1NzIwMiwicHJlZmVycmVkTGFuZ3VhZ2UiOiJlbiIsImRldmljZVR5cGUiOiJ3ZWIiLCJkZXZpY2VWZXJzaW9uIjoiMTIyLjAuMCIsImRldmljZU1ha2UiOiJjaHJvbWUiLCJkZXZpY2VNb2RlbCI6IndlYiIsImFwcE5hbWUiOiJ3ZWIiLCJhcHBWZXJzaW9uIjoiOS4yMC4wLTg5MjU4MjkwMjY0ODM4NTE1ZTI2NGY1YjA1MWI3YzE2MDJhNTg0ODIiLCJjbGllbnRJRCI6IjhkN2ZlYmJhLWFhMzUtNDMwMS04ZWVmLWM0MTg2OWM0N2M2YSIsImNtQXVkaWVuY2VJRCI6IiIsImlzQ2xpZW50RE5UIjpmYWxzZSwidXNlcklEIjoiIiwibG9nTGV2ZWwiOiJERUZBVUxUIiwidGltZVpvbmUiOiJFdXJvcGUvUGFyaXMiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJIbHNOZ1ZvZCI6eyJlbmFibGVkIjp0cnVlfX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiOGQ3ZmViYmEtYWEzNS00MzAxLThlZWYtYzQxODY5YzQ3YzZhIiwiZndWY0lEMkNvcHBhIjoiOGQ3ZmViYmEtYWEzNS00MzAxLThlZWYtYzQxODY5YzQ3YzZhIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiI4ZDdmZWJiYS1hYTM1LTQzMDEtOGVlZi1jNDE4NjljNDdjNmEiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDIzLDEwMDA5LDEwMDEzLDEwMDE0LDEwMDE2LDEwMDE1LDEwMDI1LDEwMDAwLDEwMDIwLDEwMDIxLDEwMDIyIn19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4ODYwNDAxMTk0LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6RlI6T0dRM1ptVmlZbUV0WVdFek5TMDBNekF4TFRobFpXWXRZelF4T0RZNVl6UTNZelpoIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODk0NjgwMSwiaWF0IjoxNzk4ODYwNDAxLCJqdGkiOiI0YTIxZWY0Ni03YmFhLTQ4OTQtYTczMS02YzdmZDY2YTNjZDMifQ.teTwk5sEFdsr0DicJJuRw1G8LBaKmydcYeq0fhJew5g&includeExtendedEvents=true
 #EXTINF:-1 tvg-id="PositivTV.us@SD" tvg-name="Positiv TV (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0VIzSua00Fkp3YfEiAsIKjZ6qSysSCEp8Ng&s" group-title="Kids" tvg-country="US" tvg-quality="1080p FHD",Positiv TV (1080p) [1080p FHD]
 #EXTGRP:Kids
 https://livecdn.use1-0004.jwplive.com/live/sites/fGLyccP5/media/FoWynVnP/live.isml/.m3u8
@@ -538,7 +517,7 @@ http://api.toonamiaftermath.com:3000/est/playlist.m3u8
 http://api.toonamiaftermath.com:3000/pst/playlist.m3u8
 #EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-name="Tooncast (1080p)" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Kids" tvg-country="INT" tvg-quality="1080p FHD",Tooncast (1080p) [1080p FHD]
 #EXTGRP:Kids
-http://45.184.109.11/auth/w-1_RAWwjCF_LdQtYWBaTL28oLruxgUFEf_tkBC-JpZZa4xbmwszH-fJo7BLbTzvoPHrDIiqL16mEbJ7CqrgBQLPqKGPiZ67DJ37Z1KQDPbTNt9ci7ibyvmXIiyIdTVrac9iZbb0OXg-UlIpfGDzZSyEDgyCwunhC7eS_QeZesXjfAxBwD55ZgDOrXwFUMYNSquPP5O9RjyPBUMkI50y0jrGiu0YMMWDehLhs5ZMZRSrGTNZ3G63IyJNws-uAx3QWB2h4fEc1BPTu8CPR4uzdDb1kCP758X5V5vH9lp5fRY7IQkKGKLCraVAI5TTIwKlmfngOiOaclK3s4X1NhfmehThzVaIznsYWSc9R4_-Vi2iuUpOHMZb3zKMmTJJjv-n9Uhtt_7-I-RMrajrcSD6_uZubUtzrOJId3y1cP8bOG8-c0x1REIFsEGuEVOEdMCFS_07pkDMhdZJrA3pgVAqL0qMTJgwYPzaNAc_vTtIjoFJiDzwGmi4bEJ-v-uwTZFBZWCbuLqq2Y2ZUre7eNAPo2FSHVUaFazB8KKqFeyq7rEA5h3CmHtfFZxx2a-oq3P9JEbuXcJQTo0szu6zt49ohMJWQ-gi1ErutoLjnlEyxqo
+http://45.184.109.11/auth/w-1_RAWwjCF_LdQtYWBaTL28oLruxgUFEf_tkBC-JpZZa4xbmwszH-fJo7BLbTzvoPHrDIiqL16mEbJ7CqrgBQLPqKGPiZ67DJ37Z1KQDPYq7zq1ZDgUdeo7z2Fatxs6pnupng9FQCubznZ0crFkTr5eQVTDCH6iBTaLNpNF5EdfUMoTZEKpIDu9M0HgvNqu3bfLgdiYXeS6AEKO7ESoR_Q4JavFKxWBbhfXncto4fLNOmTkUkv8Gk-GIbJ53ncahgtXRKU7UyXiMgeTXLo8q6CPFlMRK3dW102fKbxMZybzx42dT7EIAFQlZqNwSnV2N_XY-i04Uocl0vtlk1Bm1RjxBF2u6lBbptyNi1IYomJ_hu6HzSD4TGVazToUvWlH2HcbnpCOXNLm_wXoisDb5F4NlqAd_jcraX2jJBY6fWqv80L_uGjpMZAw4jXG3MjtZeAvXS28V0kwLX3LyKK4tvrjWY9_0mb7NqeOcRuHISUCZEi_doh-253saVoG2VJ1LqZoEqlW7nLEuuV-HKY5XktebYm6B2o9Zk7S9iJ_nHBRnvVewKG4Dnti_DJ1Sj60An7TRsOPGbJ9H15QxWRzeDeJ2iz07aFxzcTJbIPjf8IJlJiiYkXvGlGwtaf6Sukb
 #EXTINF:-1 tvg-id="TVSFamilyChannel.us@SD" tvg-name="TVS Family Channel (360p)" tvg-logo="https://i.imgur.com/Y3EV3DL.png" group-title="Kids" tvg-country="US" tvg-quality="720p HD",TVS Family Channel (360p) [720p HD]
 #EXTGRP:Kids
 https://rpn.bozztv.com/gusa/gusa-TVSFamilyChannel/index.m3u8
